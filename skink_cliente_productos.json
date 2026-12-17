@@ -50,7 +50,7 @@
       "Hidratación Profunda",
       "Manchas e Hiperpigmentación"
     ],
-    "ficha": "img/fichas/TOCOBO8.jpg",
+    "ficha": "img/fichas/TOCOBO8.png",
     "mas_vendido": false,
     "preventa": false
   },
@@ -78,7 +78,7 @@
   {
     "id": "TOCOBO54",
     "referencia": "TOCOBO54",
-    "nombre": "Cica Calming Aqua Toner 30ml",
+    "nombre": "[Deluxe] Cica Calming Aqua Toner 12ml",
     "marca": "TOCOBO",
     "categoria": "Tónico",
     "descripcion": "Un tónico vegano calmante e hidratante formulado especialmente para pieles sensibles e irritadas. Enriquecido con ingredientes que suavizan, hidratan y mejoran la textura de la piel, Cica Calming Aqua Toner proporciona una sensación refrescante sin dejar sensación pesada. Ingredientes claves: Ceramida, semilla de camelia, extracto de mansanilla, lavanda, centella asiática.",
@@ -96,10 +96,10 @@
   {
     "id": "TOCOBO53",
     "referencia": "TOCOBO53",
-    "nombre": "Cica Calming Gel Cream 5ml",
+    "nombre": "[Deluxe] Cica Calming Serum 5ml",
     "marca": "TOCOBO",
-    "categoria": "Hidratación",
-    "descripcion": "Gel crema ligero de rápida absorción que calma y refresca la piel sensible o irritada, la hidrata y ayuda a fortalecer la barrera cutánea, sin sensación pegajosa. Ingredientes claves: Centella asiática y complejo de cica fermentada, ácido hialurónico, árbol de té, niacinamida, pantenol, ceramida NP.",
+    "categoria": "Sérum",
+    "descripcion": "Sérum de textura ligera y acuosa que calma rápidamente la piel irritada, sensible o enrojecida por el calor, con efecto refrescante, y la hidrata. Apto para todo tipo de piel, incluso con tendencia al acné. Ingredientes claves: Centella asiática fermentada, extracto de árbol de té, ácido hialurónico de varios pesos moleculares.",
     "imagen": "img/skink/TOCOBO53.webp",
     "agotado": true,
     "nuevo": false,
@@ -127,16 +127,16 @@
       "Piel Sensible y Calmante"
     ],
     "mas_vendido": false,
-    "preventa": true,
+    "preventa": false,
     "ficha": "img/fichas/TOCOBO52.png",
     "video": "img/videos/TOCOBO52.mp4"
   },
   {
     "id": "TOCOBO43",
     "referencia": "TOCOBO43",
-    "nombre": "Double Cleansing Duo (200ml x2)",
+    "nombre": "Double Cleansing Duo",
     "marca": "TOCOBO",
-    "categoria": "Primera Limpieza",
+    "categoria": "Sets y Kits",
     "descripcion": "Este dúo une el poder del Calamine Pore Control Cleansing Oil, que disuelve maquillaje y elimina puntos negros, con el Coconut Clay Cleansing Foam, una espuma hidratante que limpia profundamente los poros con microburbujas suaves y calmantes. Ingredientes claves: aceite de oliva, calamina, extracto de arroz, extracto de harina de avena, extracto de soja.",
     "imagen": "img/skink/TOCOBO43.webp",
     "agotado": true,
@@ -171,7 +171,7 @@
   {
     "id": "TOCOBO42",
     "referencia": "TOCOBO42",
-    "nombre": "Cica Calming Sun Serum Deluxe SPF50+ 10ml Keyring",
+    "nombre": "Cica Calming Sun Serum Deluxe SPF50+ PA++++ Keyring",
     "marca": "TOCOBO",
     "categoria": "Protección Solar",
     "descripcion": "Presentación mini (10 ml) del protector solar en sérum SPF50+ PA++++ de la línea Cica Calming. Textura ligera y húmeda de rápida absorción, sin residuo pegajoso, que además calma y refresca la piel irritada por el sol. No comedogénico, vegano, apto para piel sensible o con tendencia al acné. Ingredientes claves: Complejo de centella fermentada, 10 tipos de ácido hialurónico, aloe vera, niacinamida.",
@@ -186,12 +186,12 @@
       "Protección Solar"
     ],
     "mas_vendido": false,
-    "preventa": true
+    "preventa": false
   },
   {
     "id": "TOCOBO41",
     "referencia": "TOCOBO41",
-    "nombre": "Bio Watery Sun Cream Deluxe SPF50+ Star Keyring 10ml",
+    "nombre": "Bio Watery Sun Cream Deluxe SPF50+ PA++++ Star Keyring",
     "marca": "TOCOBO",
     "categoria": "Protección Solar",
     "descripcion": "Ultra ligero y cómodo, este protector solar con textura refrescante de suero hidrata tu piel y la protege de los rayos UVA y UVB con FPS50+ PA++++. Es indetectable sobre la piel y se absorbe fácilmente, así que no debes preocuparte por residuos blancos o grasosos. Ingredientes claves: Niacinamida, extracto de algodón, extracto de flor y corteza. BIO WATERY SUN CREAM DELUXE SPF50+ PA++++ STAR KEYRING (Protector)",
@@ -208,7 +208,7 @@
   {
     "id": "TOCOBO31",
     "referencia": "TOCOBO31",
-    "nombre": "Cotton Soft Sun Stick SPF50+ PA++++ 19g",
+    "nombre": "Cotton Soft Sun Stick SPF50+ PA++++",
     "marca": "TOCOBO",
     "categoria": "Protección Solar",
     "descripcion": "Protector solar en barra SPF50+ PA++++ con filtros químicos y minerales, de acabado mate, fino y transparente, no pegajoso. Ayuda a controlar la grasa, calma la piel y funciona como prebase de maquillaje; su formato facilita aplicarlo en nariz, mejillas y orejas. Ingredientes claves: Centella asiática, extracto de algodón, dióxido de titanio, vitamina E.",
@@ -229,7 +229,7 @@
   {
     "id": "TOCOBO32",
     "referencia": "TOCOBO32",
-    "nombre": "Cica Cooling Sun Stick SPF50+ PA++++ 19g",
+    "nombre": "Cica Cooling Sun Stick SPF50+ PA++++",
     "marca": "TOCOBO",
     "categoria": "Protección Solar",
     "descripcion": "El Tocobo Cica Cooling Sun Stick ofrece protección solar mineral SPF50+ PA++++ en un formato en barra de rápida aplicación. Combina óxido de zinc y dióxido de titanio micronizados para brindar cobertura de amplio espectro, mientras un complejo de centella asiática y mentol natural proporciona efecto refrescante inmediato. Ingredientes claves: Extracto de té verde, niacinamida, extracto de centella, ácido hialurónico.",
@@ -244,13 +244,13 @@
     ],
     "ficha": "img/fichas/TOCOBO32.png",
     "video": "img/videos/TOCOBO32.mp4",
-    "mas_vendido": true,
+    "mas_vendido": false,
     "preventa": false
   },
   {
     "id": "TOCOBO39",
     "referencia": "TOCOBO39",
-    "nombre": "Cotton Airy Sun Stick Mini 19g",
+    "nombre": "Mini Cotton Soft Sun Stick",
     "marca": "TOCOBO",
     "categoria": "Protección Solar",
     "descripcion": "Un protector solar en barra que no solo protege tu piel de los daños causados por los rayos UVA y UVB con FPS50+ PA++++, sino que también la calma y controla la producción de sebo gracias a sus complejos herbales. Su aplicación suave y fácil te permite retocar tu protección solar durante el día.",
@@ -262,7 +262,7 @@
       "Piel Sensible y Calmante",
       "Protección Solar"
     ],
-    "mas_vendido": false,
+    "mas_vendido": true,
     "preventa": false,
     "ficha": "img/fichas/TOCOBO39.png",
     "video": "img/videos/TOCOBO39.mp4"
@@ -270,12 +270,12 @@
   {
     "id": "TOCOBO38",
     "referencia": "TOCOBO38",
-    "nombre": "Cica Cooling Sun Stick Mini 19g",
+    "nombre": "Cica Cooling Sun Stick Mini",
     "marca": "TOCOBO",
     "categoria": "Protección Solar",
     "descripcion": "El Tocobo Cica Cooling Sun Stick ofrece protección solar mineral SPF50+ PA++++ en un formato en barra de rápida aplicación. Combina óxido de zinc y dióxido de titanio micronizados para brindar cobertura de amplio espectro, mientras un complejo de centella asiática y mentol natural proporciona efecto refrescante inmediato. Ingredientes claves: Extracto de té verde, niacinamida, extracto de centella, ácido hialurónico. CICA COOLING SUN STICK MINI (Barra solar refrescante mini)",
     "imagen": "img/skink/TOCOBO38.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Hidratación Profunda",
@@ -407,7 +407,7 @@
   {
     "id": "TOCOBO37",
     "referencia": "TOCOBO37",
-    "nombre": "Cica Calming Travel Kit 4 productos",
+    "nombre": "Cica Calming Travel Kit",
     "marca": "TOCOBO",
     "categoria": "Sets y Kits",
     "descripcion": "Un set de viaje ideal para pieles sensibles o con tendencia a irritarse. Formulado con Centella Asiática y otros ingredientes calmantes, este kit ayuda a reducir la inflamación, hidratar, proteger del sol y fortalecer la barrera cutánea. (Contiene tónico, serum, crema y protector). Ingredientes claves: Centella asiática, ácido hialurónico, aloe vera, pantenol, ceramida.",
@@ -425,7 +425,7 @@
   {
     "id": "TOCOBO48",
     "referencia": "TOCOBO48",
-    "nombre": "Mini Sun Stick Keyring 11g (colores)",
+    "nombre": "Mini Sun Stick Key Ring (colores)",
     "marca": "TOCOBO",
     "categoria": "Protección Solar",
     "descripcion": "El Tocobo Mini Sun Stick + Keyring es la solución ideal para llevar protección solar a todas partes. Este producto combina la efectividad de los populares sun sticks de TOCOBO en formato miniatura (11g) con un práctico llavero (keyring) que permite sujetarlo fácilmente a bolsos, mochilas o estuches. Ideal para la reaplicación. Ingredientes claves: zinc, ácido madecásico, asiaticósido, ácido asiático, centella asiática. MINI SUN STICK KEY RING (Mini charm para barra protector solar)",
@@ -444,7 +444,7 @@
     ],
     "ficha": "img/fichas/TOCOBO48.png",
     "video": "img/videos/TOCOBO48.mp4",
-    "mas_vendido": false,
+    "mas_vendido": true,
     "preventa": false
   },
   {
@@ -467,7 +467,7 @@
     "nombre": "Hair Scrunch (4 colores)",
     "marca": "TOCOBO",
     "categoria": "Accesorios",
-    "descripcion": "Tocobo Hair Scrunch en tono rojo, un accesorio esencial para tu rutina de hairstyling. Confeccionado en suave tejido de satén y elástico resistente forrado, este coletero combina funcionalidad y estética en un diseño encantador y duradero. Gracias a su goma flexible y suave en contacto con el cabello, reduce la tensión, evita marcas y evita enredos.",
+    "descripcion": "Tocobo Hair Scrunch, un accesorio esencial para tu rutina de hairstyling. Confeccionado en suave tejido de satén y elástico resistente forrado, este coletero combina funcionalidad y estética en un diseño encantador y duradero. Gracias a su goma flexible y suave en contacto con el cabello, reduce la tensión, evita marcas y evita enredos.",
     "imagen": "img/skink/TOCOBO50_1.webp",
     "agotado": false,
     "nuevo": false,
@@ -484,7 +484,7 @@
   {
     "id": "TOCOBO44",
     "referencia": "TOCOBO44",
-    "nombre": "Blur Finish Sun Cushion 00 Pure 15g",
+    "nombre": "Blur Finish Sun Cushion 00 Pure",
     "marca": "TOCOBO",
     "categoria": "Maquillaje",
     "descripcion": "Protector solar en formato cushion compacto, con SPF50+ PA++++, pensado para brindar una defensa muy alta contra rayos UVA/UVB y, al mismo tiempo, aportar un acabado soft-matte y blur que unifica la piel. La versión 00 Pure es translúcida/neutra, diseñada para quienes buscan protección y un efecto de piel perfeccionada. Ingredientes claves: alantoína, hierba de sauce, agua de glaciar y extractos de semillas de algodón.",
@@ -501,7 +501,7 @@
   {
     "id": "TOCOBO45",
     "referencia": "TOCOBO45",
-    "nombre": "Blur Finish Sun Cushion 01 Cotton Blue 15g",
+    "nombre": "Blur Finish Sun Cushion 01 Cotton Blue",
     "marca": "TOCOBO",
     "categoria": "Maquillaje",
     "descripcion": "Protector solar en formato cushion compacto, con SPF50+ PA++++, pensado para brindar una defensa muy alta contra rayos UVA/UVB y, al mismo tiempo, aportar un acabado soft-matte y blur que unifica la piel. Tono 01 Cotton Blue. Ingredientes claves: alantoína, hierba de sauce, agua de glaciar y extractos de semillas de algodón.",
@@ -550,10 +550,10 @@
   {
     "id": "TOCOBO25",
     "referencia": "TOCOBO25",
-    "nombre": "Powder Cream Lip Balm 033 Carrot Cake",
+    "nombre": "Juicy Berry Plumping Lip Oil Glam Max 00 Frozen Berry",
     "marca": "TOCOBO",
     "categoria": "Labial",
-    "descripcion": "Bálsamo labial cremoso con color intenso y construible y acabado mate empolvado de efecto difuminado. Se desliza con suavidad e hidrata, dejando los labios suaves sin sensación pesada. Tono 033 Carrot Cake. Ingredientes claves: escualano, aceite de macadamia y aceite de almendras dulces.",
+    "descripcion": "",
     "imagen": "img/skink/TOCOBO25.webp",
     "agotado": true,
     "nuevo": false,
@@ -566,10 +566,10 @@
   {
     "id": "TOCOBO22",
     "referencia": "TOCOBO22",
-    "nombre": "Glass Tinted Lip Balm 013 Tangerine Red",
+    "nombre": "Powder Cream Lip Balm 032 Rose Petal",
     "marca": "TOCOBO",
     "categoria": "Labial",
-    "descripcion": "Bálsamo labial con color jugoso y acabado tipo vidrio que hidrata, suaviza y realza la textura natural de los labios sin sentirse pesado ni pegajoso. El color se puede construir por capas. Tono 013 Tangerine Red: rojo anaranjado. Ingredientes claves: aceites de girasol, oliva y jojoba.",
+    "descripcion": "Bálsamo labial cremoso con color intenso y construible y acabado mate empolvado de efecto difuminado. Se desliza con suavidad e hidrata, dejando los labios suaves sin sensación pesada. Tono 032 Rose Petal. Ingredientes claves: escualano, aceite de macadamia y aceite de almendras dulces.",
     "imagen": "img/skink/TOCOBO22.webp",
     "agotado": true,
     "nuevo": false,
@@ -587,7 +587,7 @@
     "categoria": "Protección Solar",
     "descripcion": "Ultra ligero y cómodo, este protector solar con textura refrescante de suero hidrata tu piel y la protege de los rayos UVA y UVB con FPS50+ PA++++. Es indetectable sobre la piel y se absorbe fácilmente, así que no debes preocuparte por residuos blancos o grasosos. Ingredientes claves: Niacinamida, extracto de algodón, extracto de flor y corteza.",
     "imagen": "img/skink/TOCOBO14.jpg",
-    "agotado": true,
+    "agotado": false,
     "nuevo": false,
     "tipos_piel": [
       "Protección Solar"
@@ -644,7 +644,7 @@
     "tipos_piel": [
       "Piel Sensible y Calmante"
     ],
-    "ficha": "img/fichas/TOCOBO47.jpg",
+    "ficha": "img/fichas/TOCOBO47.png",
     "mas_vendido": false,
     "preventa": false
   },
@@ -656,7 +656,7 @@
     "categoria": "Hidratación",
     "descripcion": "Crema hidratante vegana y sin PEG que hidrata en profundidad, fortalece la barrera de la piel y mejora la elasticidad; ayuda con la resequedad, la falta de luminosidad y la pérdida de firmeza. Textura ligera tipo sorbete que se funde en la piel sin sensación grasosa. Ingredientes claves: ceramidas, escualano, manteca de karité, varios tipos de ácido hialurónico, extracto de chlorella y betaglucano.",
     "imagen": "img/skink/TOCOBO51.jpg",
-    "agotado": true,
+    "agotado": false,
     "nuevo": false,
     "tipos_piel": [
       "Hidratación Profunda"
@@ -701,9 +701,9 @@
   {
     "id": "TOCOBO62",
     "referencia": "TOCOBO62",
-    "nombre": "Double Cleanser Mini Duo (15ml + 20ml)",
+    "nombre": "Double Cleansing Mini Duo (15ml + 20ml)",
     "marca": "TOCOBO",
-    "categoria": "Maquillaje",
+    "categoria": "Sets y Kits",
     "descripcion": "Set de viaje para la doble limpieza. Incluye el Calamine Pore Control Cleansing Oil (20 ml), que disuelve maquillaje y suciedad, y el Coconut Clay Cleansing Foam (15 ml), que retira las impurezas restantes. Ingredientes claves: aceite de oliva, aceite de coco, extracto de arroz, calamina y arcilla bentonita.",
     "imagen": "img/skink/TOCOBO62.webp",
     "agotado": false,
@@ -728,7 +728,7 @@
       "Capilar"
     ],
     "mas_vendido": false,
-    "preventa": true
+    "preventa": false
   },
   {
     "id": "TOCOBO65",
@@ -788,14 +788,14 @@
     "categoria": "Primera Limpieza",
     "descripcion": "Aceite limpiador ligero que retira maquillaje, protector solar e impurezas sin dejar película grasosa ni resecar. Apto para todo tipo de piel, apoya la barrera y aporta antioxidantes de sus extractos fermentados. Ingredientes claves: soya, granada, cebada y pera fermentadas, y aceites de soya, jojoba y girasol.",
     "imagen": "img/skink/MIXSOON1.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Piel Grasa y Poros"
     ],
     "ficha": "img/fichas/MIXSOON1.jpg",
     "mas_vendido": false,
-    "preventa": true
+    "preventa": false
   },
   {
     "id": "MIXSOON31",
@@ -857,7 +857,7 @@
   {
     "id": "MIXSOON39",
     "referencia": "MIXSOON39",
-    "nombre": "PDRN Collagen Gel Cleanser 100ml",
+    "nombre": "PDRN Collagen Gel Cleanser",
     "marca": "MIXSOON",
     "categoria": "Segunda Limpieza",
     "descripcion": "Un limpiador facial que limpia eficazmente a la vez que proporciona hidratación y nutrientes a la piel. Formulado con PDRN vegetal derivado del arroz para nutrir y fortalecer la barrera cutánea. Contiene colágeno de bajo peso molecular y péptidos liposomales que se absorben fácilmente y mejoran su elasticidad. Ingredientes claves: Extracto de arroz, ácido hialurónico, colágeno, fermento de soja, péptidos.",
@@ -899,7 +899,7 @@
   {
     "id": "MIXSOON37",
     "referencia": "MIXSOON37",
-    "nombre": "PDRN Collagen Eye Serum 20ml",
+    "nombre": "PDRN Collagen Eye Serum",
     "marca": "MIXSOON",
     "categoria": "Contorno de Ojos",
     "descripcion": "es un sérum hidratante y reafirmante que combina PDRN vegetal, colágeno y péptidos para ayudar a restaurar la elasticidad y vitalidad de la piel. Esta fórmula de triple función proporciona una hidratación profunda, a la vez que refuerza la barrera cutánea y refina su textura. Ingredientes claves: Extracto de centella asiática, niacinamida, péptidos, ácido hialurónico.",
@@ -1093,7 +1093,7 @@
   {
     "id": "MIXSOON34",
     "referencia": "MIXSOON34",
-    "nombre": "Daisy Essence 100ml",
+    "nombre": "Daisy Essence 30ml",
     "marca": "MIXSOON",
     "categoria": "Esencia",
     "descripcion": "Extractos naturales 100% de margarita que brindan hidratacion efectiva e iluminan el tono de la piel, creando un brillo saludable y suave.",
@@ -1105,19 +1105,19 @@
       "Manchas e Hiperpigmentación",
       "Piel Sensible y Calmante"
     ],
-    "ficha": "img/fichas/MIXSOON34.jpg",
+    "ficha": "img/fichas/MIXSOON34.png",
     "mas_vendido": false,
     "preventa": false
   },
   {
     "id": "MIXSOON35",
     "referencia": "MIXSOON35",
-    "nombre": "Peptide Cica Hyalshot 150 Serum 50ml",
+    "nombre": "Peptide Cica Hyalshot 150 50ml",
     "marca": "MIXSOON",
     "categoria": "Sérum",
     "descripcion": "Sérum con microespículas recubiertas de ácido hialurónico, pensado para piel sensible, que calma la irritación, mejora la elasticidad, hidrata y apoya la barrera. Se aplica después del tónico con suaves toques; hacer prueba de parche antes del primer uso. Ingredientes claves: Centella asiática (madecasósido, asiaticósido), péptidos, adenosina, ácido hialurónico, niacinamida.",
     "imagen": "img/skink/MIXSOON35.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -1134,7 +1134,7 @@
   {
     "id": "MIXSOON36",
     "referencia": "MIXSOON36",
-    "nombre": "PDRN Collagen Cream 50ml",
+    "nombre": "PDRN Collagen Cream",
     "marca": "MIXSOON",
     "categoria": "Hidratación",
     "descripcion": "Crema hidratante y nutritiva de textura gel ligera y acuosa que hidrata las capas profundas dejando la piel fresca. Ayuda a apoyar la barrera y mejorar la elasticidad, con efecto iluminador. Ingredientes claves: PDRN vegetal de arroz, colágeno de bajo peso molecular, péptidos liposomados, filtrado fermentado de arroz, ácido hialurónico y niacinamida.",
@@ -1209,7 +1209,7 @@
     "referencia": "MIXSOON25",
     "nombre": "Bean Stick Balm 11.5ml",
     "marca": "MIXSOON",
-    "categoria": "Primera Limpieza",
+    "categoria": "Hidratación",
     "descripcion": "La crema hidratante en barra se siente ligera en la piel y se absorbe rápidamente en la piel, sin dejar sensaciones pegajosas. Se puede aplicar varias capas para obtener efectos humectantes aún mayores. Perfecto para nutrir y reforzar la barrera cutánea sobre la marcha. Ingredientes claves: Aceite de girasol, manteca de karité, aceite de ricino, extracto de soja.",
     "imagen": "img/skink/MIXSOON25.webp",
     "agotado": true,
@@ -1244,7 +1244,7 @@
   {
     "id": "MIXSOON29",
     "referencia": "MIXSOON29",
-    "nombre": "Collagen Toner Pad 110 unidades",
+    "nombre": "Collagen Toner Pad",
     "marca": "MIXSOON",
     "categoria": "Tónico",
     "descripcion": "Tónicos reafirmantes en formato de almohadillas, enriquecidos con colágeno para ayudar a mejorar la elasticidad de la piel. Formulados con colágeno derivado del hongo enoki para hidratar y rejuvenecer la piel. Ingredientes claves: Ácido hialurónico, extracto de maiz, ácido cítrico, PDRN de salmón, colágeno hidrolizado.",
@@ -1303,7 +1303,7 @@
   {
     "id": "MIXSOON16",
     "referencia": "MIXSOON16",
-    "nombre": "Centella Sun Cream 50ml",
+    "nombre": "Centella Sun Cream 50g",
     "marca": "MIXSOON",
     "categoria": "Protección Solar",
     "descripcion": "Este protector solar con máxima protección UVA y UVB se caracteriza por su consistencia ligera que se absorbe rápidamente, sin dejar sensación grasosa. Formulado con centella asiática, brinda un efecto calmante a la piel, al mismo tiempo que la nutre e hidrata mientras la protege de los rayos solares. Ingredientes claves: ácido palmítico, extracto de centella, aceite de Lavanda.",
@@ -1339,7 +1339,7 @@
   {
     "id": "MIXSOON30",
     "referencia": "MIXSOON30",
-    "nombre": "Pure Glow Essentials Set (5 productos)",
+    "nombre": "Pure Glow Essentials Set",
     "marca": "MIXSOON",
     "categoria": "Sets y Kits",
     "descripcion": "Set de rutina de 5 pasos que limpia, hidrata, ilumina y fortalece la barrera: Bean Cleansing Oil (20 ml), Centella Cleansing Foam (20 ml), Centella Asiática Toner (30 ml), Bean Essence (50 ml) y Bean Cream (15 ml).",
@@ -1384,7 +1384,7 @@
     "categoria": "Mascarillas",
     "descripcion": "Esta mascarilla de extracto de bífida repone la humedad de la piel y ayuda a eliminar las células muertas viejas de la piel para mantener el tono de la piel limpio, lo que ayuda a mejorar la salud de la piel debilitada. Ingredientes claves: Pantenol, fermento de bífida.",
     "imagen": "img/skink/MIXSOON21.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Hidratación Profunda"
@@ -1396,7 +1396,7 @@
   {
     "id": "MIXSOON22",
     "referencia": "MIXSOON22",
-    "nombre": "Daily Mask Weekly Care Set 7 mascarillas",
+    "nombre": "Daily Mask Weekly Care Set",
     "marca": "MIXSOON",
     "categoria": "Mascarillas",
     "descripcion": "Mascarillas de tejido con abundante esencia para diferentes afecciones de la piel que completan la rutina de una semana. Lámina de celulosa suave de origen vegetal con tan solo 0,2 mm de grosor que se adhiere perfectamente a la piel sin dejar espacios para distribuir los ingredientes activos. Superada la prueba de irritación cutánea. Ingredientes claves: Niacinamida, pantenol, ácido hialurónico, retinol, ceramida.",
@@ -1416,7 +1416,7 @@
   {
     "id": "MIXSOON23",
     "referencia": "MIXSOON23",
-    "nombre": "Bean Collagen Hydrogel Mask Pack 25g",
+    "nombre": "Bean Collagen Hydrogel Mask Pack",
     "marca": "MIXSOON",
     "categoria": "Mascarillas",
     "descripcion": "Mascarilla con una potente mezcla de soja fermentada, cebada, extracto de pera y granada que proporciona hidratación y firmeza duraderas, manteniendo la piel fresca y joven. Enriquecido con colágeno vegetal para mejorar la elasticidad, restaurar la suavidad de la piel y nutrir profundamente para una apariencia más firme y saludable. Ingredientes claves: Niacinamida, colágeno hidrolizado, extracto de soja, semilla de cebada.",
@@ -1433,12 +1433,12 @@
   {
     "id": "MIXSOON49",
     "referencia": "MIXSOON49",
-    "nombre": "Bean Cream Miniature 20ml",
+    "nombre": "Bean Cream Miniature 15ml",
     "marca": "MIXSOON",
     "categoria": "Hidratación",
     "descripcion": "Crema rica pero ligera, no grasosa y de rápida absorción, que hidrata intensamente, fortalece la barrera, calma la irritación y ayuda a prevenir la pérdida de humedad, además de mejorar la textura y la luminosidad. Ideal para piel seca, deshidratada o áspera; apta para todo tipo de piel. Ingredientes claves: Extracto de soya fermentada, fermento de cebada, fermento de granada, fermento de jugo de pera.",
     "imagen": "img/skink/MIXSOON49.jpg",
-    "agotado": true,
+    "agotado": false,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -1488,49 +1488,55 @@
   {
     "id": "MIXSOON52",
     "referencia": "MIXSOON52",
-    "nombre": "Centella Toner 30ml",
+    "nombre": "(Sample) PDRN Collagen Tinted Moisturizer 23 1ml",
     "marca": "MIXSOON",
-    "categoria": "Tónico",
-    "descripcion": "Tónico vegano sin alcohol elaborado con centella asiática de Jeju. Hidrata, calma la piel sensible o irritada, mejora la textura y refuerza la barrera, preparando la piel para absorber los siguientes pasos. Ingredientes claves: extracto de centella asiática.",
+    "categoria": "Maquillaje",
+    "descripcion": "",
     "imagen": "img/skink/MIXSOON52.jpg",
-    "agotado": true,
-    "nuevo": false,
+    "agotado": false,
+    "nuevo": true,
     "tipos_piel": [
-      "Manchas e Hiperpigmentación",
-      "Piel Sensible y Calmante"
+      "Anti-edad",
+      "Hidratación Profunda"
     ],
     "mas_vendido": false,
-    "preventa": false
+    "preventa": false,
+    "ficha": "img/fichas/MIXSOON52.png"
   },
   {
     "id": "MIXSOON53",
     "referencia": "MIXSOON53",
-    "nombre": "9 Step Trial Kit",
+    "nombre": "(Sample) Bean Essence 1.5ml + Bean Cream 1ml",
     "marca": "MIXSOON",
     "categoria": "Sets y Kits",
-    "descripcion": "Kit de prueba con nueve sachets para probar una rutina completa Mixsoon, desde la doble limpieza hasta la hidratación. Incluye: Bean Cleansing Oil, Centella Cleansing Foam, Centella Asiática Toner, Galactomyces Essence, Bífida Essence, Centella Asiática Essence, Bean Essence, Bean Cream y Centella Sun Cream.",
+    "descripcion": "",
     "imagen": "img/skink/MIXSOON53.webp",
-    "agotado": true,
-    "nuevo": false,
+    "agotado": false,
+    "nuevo": true,
     "tipos_piel": [
-      "Universal"
+      "Hidratación Profunda",
+      "Brillo y Luminosidad"
     ],
     "mas_vendido": false,
-    "preventa": false
+    "preventa": false,
+    "ficha": "img/fichas/MIXSOON53.png"
   },
   {
     "id": "MIXSOON54",
     "referencia": "MIXSOON54",
-    "nombre": "Smile Eco Bag",
+    "nombre": "(Sample) Glacier Water Hyaluronic Acid Serum 1ml",
     "marca": "MIXSOON",
-    "categoria": "Accesorios",
+    "categoria": "Sérum",
     "descripcion": "",
     "imagen": "img/skink/MIXSOON54.jpg",
-    "agotado": true,
-    "nuevo": false,
-    "tipos_piel": [],
+    "agotado": false,
+    "nuevo": true,
+    "tipos_piel": [
+      "Hidratación Profunda"
+    ],
     "mas_vendido": false,
-    "preventa": false
+    "preventa": false,
+    "ficha": "img/fichas/MIXSOON54.png"
   },
   {
     "id": "MIXSOON20",
@@ -1546,6 +1552,78 @@
       "Piel Sensible y Calmante"
     ],
     "ficha": "img/fichas/MIXSOON20.jpg",
+    "mas_vendido": false,
+    "preventa": false
+  },
+  {
+    "id": "MIXSOON55",
+    "referencia": "MIXSOON55",
+    "nombre": "(Sample) PDRN Collagen Tinted Moisturizer 30 1ml",
+    "marca": "MIXSOON",
+    "categoria": "Maquillaje",
+    "descripcion": "",
+    "imagen": "img/skink/MIXSOON55.webp",
+    "agotado": false,
+    "nuevo": true,
+    "tipos_piel": [
+      "Anti-edad",
+      "Hidratación Profunda"
+    ],
+    "ficha": "img/fichas/MIXSOON55.png",
+    "mas_vendido": false,
+    "preventa": false
+  },
+  {
+    "id": "MIXSOON56",
+    "referencia": "MIXSOON56",
+    "nombre": "(Sample) PDRN Collagen Tinted Moisturizer 40 1ml",
+    "marca": "MIXSOON",
+    "categoria": "Maquillaje",
+    "descripcion": "",
+    "imagen": "img/skink/MIXSOON56.webp",
+    "agotado": false,
+    "nuevo": true,
+    "tipos_piel": [
+      "Anti-edad",
+      "Hidratación Profunda"
+    ],
+    "ficha": "img/fichas/MIXSOON56.png",
+    "mas_vendido": false,
+    "preventa": false
+  },
+  {
+    "id": "MIXSOON57",
+    "referencia": "MIXSOON57",
+    "nombre": "(Sample) PDRN Collagen Tinted Moisturizer 45 1ml",
+    "marca": "MIXSOON",
+    "categoria": "Maquillaje",
+    "descripcion": "",
+    "imagen": "img/skink/MIXSOON57.webp",
+    "agotado": false,
+    "nuevo": true,
+    "tipos_piel": [
+      "Anti-edad",
+      "Hidratación Profunda"
+    ],
+    "ficha": "img/fichas/MIXSOON57.png",
+    "mas_vendido": false,
+    "preventa": false
+  },
+  {
+    "id": "MIXSOON58",
+    "referencia": "MIXSOON58",
+    "nombre": "(Sample) PDRN Collagen Tinted Moisturizer 60 1ml",
+    "marca": "MIXSOON",
+    "categoria": "Maquillaje",
+    "descripcion": "",
+    "imagen": "img/skink/MIXSOON58.webp",
+    "agotado": false,
+    "nuevo": true,
+    "tipos_piel": [
+      "Anti-edad",
+      "Hidratación Profunda"
+    ],
+    "ficha": "img/fichas/MIXSOON58.png",
     "mas_vendido": false,
     "preventa": false
   },
@@ -1579,7 +1657,7 @@
     "categoria": "Primera Limpieza",
     "descripcion": "Aceite limpiador ligero que disuelve maquillaje, protector solar, grasa e impurezas en un solo paso, sin dejar residuo graso. Se masajea sobre la piel seca, se emulsiona con agua y se enjuaga antes del segundo limpiador. Baja irritación y no comedogénico, apto para todo tipo de piel, incluso sensible o con tendencia al acné. Ingredientes claves: Extracto de hoja de corazón, aceites de girasol, macadamia, oliva, jojoba y semilla de uva, vitamina E.",
     "imagen": "img/skink/ANUA7.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Acné",
@@ -1617,7 +1695,7 @@
   {
     "id": "ANUA3",
     "referencia": "ANUA3",
-    "nombre": "Heartleaf Quercetinol Pore Cleansing Foam 150ml",
+    "nombre": "Heartleaf Quercetinol Pore Deep Cleansing Foam 150ml",
     "marca": "ANUA",
     "categoria": "Segunda Limpieza",
     "descripcion": "Espuma limpiadora de textura rica que elimina impurezas y exceso de grasa, exfolia suavemente la zona de la nariz y las mejillas, y calma la piel estresada dejándola hidratada. No comedogénica y de baja irritación. Ingredientes claves: Agua y polvo de hoja de corazón, quercetina, ácido hialurónico, betaína salicilato, glicerina.",
@@ -1659,12 +1737,12 @@
   {
     "id": "ANUA4",
     "referencia": "ANUA4",
-    "nombre": "Hyaluronic Acid Hydrating Gentle Foaming Cleanser 150ml",
+    "nombre": "8 Hyaluronic Acid Hydrating Gentle Foaming Cleanser 150ml",
     "marca": "ANUA",
     "categoria": "Segunda Limpieza",
     "descripcion": "Limpiador facial en espuma cremosa y ligera que retira los residuos sin resecar, ayuda a mantener el equilibrio de hidratación y a controlar la grasa. Se usa como segundo paso después del aceite limpiador. Baja irritación y sin fragancia, para todo tipo de piel. Ingredientes claves: Ácido hialurónico (8 tipos), glicerina, pantenol, PCA de zinc.",
     "imagen": "img/skink/ANUA4.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Hidratación Profunda",
@@ -1674,7 +1752,7 @@
     "ficha": "img/fichas/ANUA4.png",
     "video": "img/videos/Anua4.mp4",
     "mas_vendido": false,
-    "preventa": true
+    "preventa": false
   },
   {
     "id": "ANUA5",
@@ -1764,14 +1842,14 @@
     "categoria": "Sérum",
     "descripcion": "Sérum formulado con un 10% de Niacinamida, 4% de Ácido Tranexámico y 2% de Arbutina, ideal para quienes desean aclarar todo tipo de manchas y unificar el tono de la piel, logrando una piel hidratada y luminosa. La Niacinamida al 10% ayuda a fortalecer la barrera de la piel y mejorar su textura.",
     "imagen": "img/skink/ANUA16.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Hidratación Profunda",
       "Manchas e Hiperpigmentación"
     ],
     "ficha": "img/fichas/ANUA16.png",
-    "mas_vendido": true,
+    "mas_vendido": false,
     "preventa": false
   },
   {
@@ -1791,7 +1869,7 @@
     ],
     "ficha": "img/fichas/ANUA2.png",
     "video": "img/videos/Anua2.mp4",
-    "mas_vendido": true,
+    "mas_vendido": false,
     "preventa": false
   },
   {
@@ -1881,7 +1959,7 @@
     "categoria": "Hidratación",
     "descripcion": "Crema hidratante diseñada para reparar y fortalecer la barrera de la piel seca, tirante o irritada. Su fórmula con pantenol y tres tipos de ceramidas ayuda a retener la humedad y a calmar el enrojecimiento. Sin fragancia ni alcohol. Ingredientes claves: Pantenol, ceramidas NP, AP y EOP, ácido hialurónico, ectoína, extracto de centella asiática.",
     "imagen": "img/skink/ANUA8.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Acné",
@@ -1914,7 +1992,7 @@
   {
     "id": "ANUA25",
     "referencia": "ANUA25",
-    "nombre": "Heartleaf Silky Moisture Sunscreen 50ml",
+    "nombre": "Heartleaf Silky Moisture Suncream 50ml",
     "marca": "ANUA",
     "categoria": "Protección Solar",
     "descripcion": "Crema protectora enriquecida con extracto de hoja de corazón y ácido hialurónico, esta fórmula ligera e hidratante se aplica con suavidad y deja la piel hidratada, a la vez que ayuda a mantener el equilibrio de hidratación.",
@@ -1934,7 +2012,7 @@
   {
     "id": "ANUA17",
     "referencia": "ANUA17",
-    "nombre": "Heartleaf Pore Clay Pack Mascarilla 100ml",
+    "nombre": "Heartleaf Pore Clay Pack 100ml",
     "marca": "ANUA",
     "categoria": "Mascarillas",
     "descripcion": "Mascarilla de arcilla de enjuague que absorbe el exceso de grasa, ayuda a afinar los poros y exfolia suavemente, mientras calma e hidrata la piel. Ingredientes claves: Caolín (20%), bentonita, extracto de hoja de corazón (10%), centella asiática, ácido hialurónico, pantenol, ceramida NP.",
@@ -1976,7 +2054,7 @@
   {
     "id": "ANUA20",
     "referencia": "ANUA20",
-    "nombre": "PDRN Hyaluron 100 Serum Mask 35g",
+    "nombre": "PDRN Hyaluron 100 Serum Mask 1 unidad",
     "marca": "ANUA",
     "categoria": "Mascarillas",
     "descripcion": "Mascarilla de hidrogel ultrafina que aporta hidratación y un aspecto más relleno sin dejar residuo pegajoso. Se puede usar a diario o como mascarilla de noche. Ideal para piel seca o mixta. Ingredientes claves: PDRN (ADN de sodio), colágeno hidrolizado, 8 tipos de ácido hialurónico, niacinamida, pantenol, glutatión.",
@@ -1997,7 +2075,7 @@
   {
     "id": "ANUA21",
     "referencia": "ANUA21",
-    "nombre": "Heartleaf 77% Soothing Sheet Mask 35g",
+    "nombre": "Heartleaf 77% Soothing Sheet Mask 1 unidad",
     "marca": "ANUA",
     "categoria": "Mascarillas",
     "descripcion": "Mascarilla en tela de microfibra de origen vegetal empapada en esencia que calma la piel irritada, ayuda a mantener la barrera de hidratación, reduce el enrojecimiento y controla la grasa. No comedogénica, para todo tipo de piel, especialmente sensible o con tendencia al acné. Ingredientes claves: Extracto de hoja de corazón (77%), centella asiática, hialuronato de sodio, ceramida NP, escualano.",
@@ -2018,7 +2096,7 @@
   {
     "id": "ANUA22",
     "referencia": "ANUA22",
-    "nombre": "Peach 70 Niacin Serum Mask 35g",
+    "nombre": "Peach 70 Niacin Serum Mask 25ml",
     "marca": "ANUA",
     "categoria": "Mascarillas",
     "descripcion": "Mascarilla en tela con esencia que ilumina y unifica el tono, combate la opacidad, suaviza la textura áspera e hidrata sin sensación pesada, mientras apoya la barrera cutánea. Para todo tipo de piel, incluso con tendencia al acné. Ingredientes claves: Extracto de durazno (70%), niacinamida, complejo de yogur de durazno, ácido hialurónico, vitamina B12, pantenol.",
@@ -2047,14 +2125,14 @@
       "Hidratación Profunda",
       "Manchas e Hiperpigmentación"
     ],
-    "ficha": "img/fichas/ANUA23.jpg",
+    "ficha": "img/fichas/ANUA23.png",
     "mas_vendido": false,
     "preventa": false
   },
   {
     "id": "ANUA29",
     "referencia": "ANUA29",
-    "nombre": "Heartleaf 70 Soothing Collagen Mask 38g",
+    "nombre": "Heartleaf 70 Soothing Collagen Mask 1 unidad",
     "marca": "ANUA",
     "categoria": "Mascarillas",
     "descripcion": "La Mascarilla Calmante de Colágeno Anua Heartleaf 70 está formulada para calmar y aliviar la piel irritada, a la vez que refuerza la barrera de hidratación cutánea. Es una mascarilla hidratante enriquecida con 2000 ppm de extracto de colágeno. Ingredientes claves: agua de flor, hoja y tallo de Houttuynia Cordata y extracto de hoja de Aloe, ácido hialurónico.",
@@ -2075,7 +2153,7 @@
   {
     "id": "ANUA30",
     "referencia": "ANUA30",
-    "nombre": "Peach 70 Niacin Brightening Collagen Mask 38g",
+    "nombre": "Peach 70 Niacin Brightening Collagen Mask 1 unidad",
     "marca": "ANUA",
     "categoria": "Mascarillas",
     "descripcion": "Mascarilla de hidrogel de 1 mm con extracto de durazno y colágeno que hidrata en profundidad, mejora la textura y deja la piel luminosa. Se vuelve transparente a medida que la piel absorbe los ingredientes y es lo bastante ligera para dejarla puesta toda la noche. Ingredientes claves: Extracto de durazno fermentado, niacinamida, colágeno de bajo peso molecular, adenosina, vitamina B12, ácido hialurónico.",
@@ -2107,7 +2185,7 @@
       "Piel Grasa y Poros",
       "Piel Sensible y Calmante"
     ],
-    "ficha": "img/fichas/ANUA9.jpg",
+    "ficha": "img/fichas/ANUA9.png",
     "mas_vendido": false,
     "preventa": false
   },
@@ -2149,7 +2227,7 @@
   {
     "id": "ANUA36",
     "referencia": "ANUA36",
-    "nombre": "Rice 70 Glow Collagen Mask x4",
+    "nombre": "Rice 70 Glow Collagen Mask 1 unidad",
     "marca": "ANUA",
     "categoria": "Mascarillas",
     "descripcion": "Mascarillas de hidrogel de 1 mm que aportan hidratación, un brillo sutil y una piel de aspecto más firme, reduciendo la resequedad. Se vuelven transparentes a medida que la piel absorbe los ingredientes. Ingredientes claves: Agua de arroz (70%), colágeno de bajo peso molecular, ceramida.",
@@ -2202,7 +2280,7 @@
   {
     "id": "ABIB2",
     "referencia": "ABIB2",
-    "nombre": "Collagen Gel Mask Heartleaf Jelly (4 unidades)",
+    "nombre": "Collagen Gel Mask Heartleaf Jelly 1 unidad",
     "marca": "ABIB",
     "categoria": "Mascarillas",
     "descripcion": "Esta mascarilla de tejido está impregnada con hidrogel y se adhiere al rostro para proporcionar ricos nutrientes y humedad, también alimentada con ceramidas. Contiene extracto de colágeno vegano, que mejora la elasticidad de la piel. Ingredientes claves: Niacinamida, pantenol, ácido hialurónico, tripéptido.",
@@ -2220,7 +2298,7 @@
   {
     "id": "ABIB3",
     "referencia": "ABIB3",
-    "nombre": "Collagen Gel Mask Sedum Jelly (4 unidades)",
+    "nombre": "Collagen Gel Mask Sedum Jelly 1 unidad",
     "marca": "ABIB",
     "categoria": "Mascarillas",
     "descripcion": "Mascarilla de hidrogel restaura fácilmente el brillo y la elasticidad de la piel cansada, sin brillo o envejecida. presenta ingredientes adicionales de extracto de jalea de rosa Jericho y ceramida para aumentar los niveles de humedad, fortalecer la barrera de la piel. Ingredientes claves: Niacinamida, pantenol, ácido hialurónico, tripéptido.",
@@ -2276,19 +2354,19 @@
   {
     "id": "ABIB6",
     "referencia": "ABIB6",
-    "nombre": "Airy Sunstick Smoothing Bar SPF50+ PA++++ 23g",
+    "nombre": "Airy Sunstick Smoothing Bar 23g",
     "marca": "ABIB",
     "categoria": "Protección Solar",
     "descripcion": "Esta barra solar orgánica defiende fácilmente los rayos UV mientras calma y fortalece la piel. La fórmula resistente al agua. Diseño curvo que se adhiere perfectamente a la cara para una mejor aplicación. Formulado con ingredientes naturales para hidratar y calmar tu piel para una tez suave. Ingredientes claves: Aceite vegetal, semilla de camelia, semilla de girasol.",
     "imagen": "img/skink/ABIB6.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Piel Sensible y Calmante",
       "Protección Solar"
     ],
     "mas_vendido": false,
-    "preventa": true
+    "preventa": false
   },
   {
     "id": "ABIB7",
@@ -2374,7 +2452,7 @@
     "referencia": "BEAUTY5",
     "nombre": "Glow Replenishing Rice Milk 150ml",
     "marca": "BEAUTY OF JOSEON",
-    "categoria": "Sérum",
+    "categoria": "Tónico",
     "descripcion": "Tónico bifásico que hidrata con extracto de arroz y equilibra el exceso de grasa para una piel luminosa sin brillo graso; también ayuda a afinar la apariencia de los poros. Agitar antes de usar. Para todo tipo de piel. Ingredientes claves: Extracto de arroz, aminoácidos de arroz, complejo de polvos equilibrantes de grasa, pantenol, hialuronato de sodio, ceramida NP.",
     "imagen": "img/skink/BEAUTY5.webp",
     "agotado": false,
@@ -2617,7 +2695,7 @@
     "categoria": "Mascarillas",
     "descripcion": "Mascarilla de hidrogel hecha de esencia solidificada, sin tela, pensada para la deshidratación crónica y la barrera comprometida; ideal para piel seca o sensible. Se vuelve transparente a medida que la piel absorbe la esencia y se deja de 3 a 4 horas o toda la noche. Ingredientes claves: complejo Cera-nol (ceramidas, ácido hialurónico oligo y D-pantenol), agua glaciar y fermentado de galactomyces.",
     "imagen": "img/skink/BIODANCE1.webp",
-    "agotado": true,
+    "agotado": false,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -2633,12 +2711,12 @@
   {
     "id": "BIODANCE2",
     "referencia": "BIODANCE2",
-    "nombre": "Bio-Collagen Real Deep Mask 34g",
+    "nombre": "Bio-Collagen Real Deep Mask",
     "marca": "BIODANCE",
     "categoria": "Mascarillas",
     "descripcion": "Mascarilla de hidrogel hecha de esencia solidificada, sin tela, que se adapta al rostro y se vuelve transparente a medida que la piel absorbe la esencia. Ayuda con poros dilatados, pérdida de elasticidad y textura áspera; apta para todo tipo de piel, incluida la sensible. Se deja de 3 a 4 horas o toda la noche. Ingredientes claves: colágeno de ultra bajo peso molecular, ácido hialurónico, filtrado fermentado de galactomyces y probióticos.",
     "imagen": "img/skink/BIODANCE2.webp",
-    "agotado": true,
+    "agotado": false,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -2649,7 +2727,7 @@
     ],
     "ficha": "img/fichas/BIODANCE2.png",
     "video": "img/videos/BIODANCE2.mp4",
-    "mas_vendido": false,
+    "mas_vendido": true,
     "preventa": false
   },
   {
@@ -2660,7 +2738,7 @@
     "categoria": "Mascarillas",
     "descripcion": "Mascarilla de hidrogel con niacinamida que mejora el tono, la textura y la luminosidad de la piel. Ingredientes claves: niacinamida, agua de piña, ácido hialurónico, extracto de pera, agua de rosas.",
     "imagen": "img/skink/BIODANCE3.webp",
-    "agotado": true,
+    "agotado": false,
     "nuevo": false,
     "tipos_piel": [
       "Brillo y Luminosidad",
@@ -2680,7 +2758,7 @@
     "categoria": "Mascarillas",
     "descripcion": "Mascarilla de hidrogel hecha de esencia solidificada, sin tela, que ayuda a equilibrar grasa e hidratación y a calmar la piel. Ideal para piel grasa, con tendencia acneica o enrojecimiento; no comedogénica. Se deja de 3 a 4 horas o toda la noche. Ingredientes claves: algas marinas (kelp) fermentadas 10%, agua de mar profundo y fermentado de galactomyces.",
     "imagen": "img/skink/BIODANCE4.webp",
-    "agotado": true,
+    "agotado": false,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -2696,12 +2774,12 @@
   {
     "id": "BIODANCE5",
     "referencia": "BIODANCE5",
-    "nombre": "Rejuvenating Caviar PDRN Real Deep Mask 34g",
+    "nombre": "Rejuvenating Caviar PDRN Real Deep Mask",
     "marca": "BIODANCE",
     "categoria": "Mascarillas",
     "descripcion": "Mascarilla de hidrogel hecha de esencia solidificada, sin tela, enfocada en la regeneración y el antienvejecimiento, incluidas las líneas finas y la recuperación de la piel dañada. Se vuelve transparente a medida que la piel absorbe la esencia y se deja de 3 a 4 horas o toda la noche. Ingredientes claves: complejo de caviar (agua y extracto de caviar, extracto de hueva de salmón y PDRN), colágeno de bajo peso molecular y galactomyces.",
     "imagen": "img/skink/BIODANCE5.jpg",
-    "agotado": true,
+    "agotado": false,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -2710,7 +2788,7 @@
       "Manchas e Hiperpigmentación",
       "Protección Solar"
     ],
-    "mas_vendido": false,
+    "mas_vendido": true,
     "preventa": false
   },
   {
@@ -2721,7 +2799,7 @@
     "categoria": "Primera Limpieza",
     "descripcion": "Aceite Limpiador Profundo Todo en Uno: Disuelve el sebo, los puntos negros y el maquillaje en un solo paso. Ingredientes especializados actúan sobre el sebo y ayudan a eliminar las impurezas endurecidas dentro de los poros. Ingredientes claves: Aceite de soja, aceite de jojoba, ácido salicílico, extracto de fruta, extracto de macadamia.",
     "imagen": "img/skink/MEDICUBE45.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Acné",
@@ -2782,7 +2860,7 @@
     "categoria": "Segunda Limpieza",
     "descripcion": "Limpiador en espuma de base acuosa para uso diario, pensado para piel grasa, sensible o con tendencia a brotes. Ayuda a destapar los poros, controlar el sebo y calmar el enrojecimiento. Ingredientes claves: ácido salicílico, niacinamida, ácido azelaico, glutatión, ceramidas, ácido hialurónico y centella asiática.",
     "imagen": "img/skink/MEDICUBE57.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Manchas e Hiperpigmentación",
@@ -2802,7 +2880,7 @@
     "categoria": "Tónico",
     "descripcion": "Un tónico compuesto por Ácido Hialurónico y AHA, BHA, PHA que ofrece una hidratación profunda con exfoliación y cuidado de los poros. Fórmula 2 en 1 para controlar el exceso de grasa y cuidar los poros. Ingredientes claves: Niacinamida, ácido citrico, aceite de romero, pantenol, berenjena.",
     "imagen": "img/skink/MEDICUBE58.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Acné",
@@ -2874,7 +2952,7 @@
     ],
     "ficha": "img/fichas/MEDICUBE1.png",
     "video": "img/videos/Medicube1.mp4",
-    "mas_vendido": true,
+    "mas_vendido": false,
     "preventa": false
   },
   {
@@ -2987,7 +3065,7 @@
     "categoria": "Sérum",
     "descripcion": "Sérum bifásico (capa de aceite y capa hidratante; agitar antes de usar) que mejora la hidratación y la elasticidad para una piel más rellena, suave y luminosa, y ayuda a unificar el tono. Textura ligera de rápida absorción. Ideal para piel seca o deshidratada. Ingredientes claves: Ácido hialurónico, PDRN de salmón, péptidos.",
     "imagen": "img/skink/MEDICUBE49.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -3051,7 +3129,7 @@
     "categoria": "Hidratación",
     "descripcion": "Crema hidratante para refinar los poros y que se vean más pequeños, apta para todo tipo de piel. Su fórmula fresca y no pegajosa ayuda a controlar el exceso de grasa, la textura irregular y los puntos negros. Ingredientes claves: pantenol, ácido salicílico y niacinamida.",
     "imagen": "img/skink/MEDICUBE44.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Acné",
@@ -3093,7 +3171,7 @@
     "categoria": "Protección Solar",
     "descripcion": "El Zero Pore Moisture Sun Serum de Medicube combina lo mejor de un protector solar y un sérum hidratante en una fórmula ultraligera y no pegajosa. Proporciona hidratación intensa y calma inmediata, mientras regula el exceso de sebo y protege eficazmente contra los rayos UV. Ingredientes claves: Niacinamida, extracto hoja de Melia, pantenol, extracto de berenjena, semilla de jojoba, cúrcuma.",
     "imagen": "img/skink/MEDICUBE54.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Acné",
@@ -3115,7 +3193,7 @@
     "categoria": "Mascarillas",
     "descripcion": "Mascarilla en tela de la línea Zero Pore enfocada en el cuidado de los poros. Su ingrediente refrescante sin alcohol calma y baja la temperatura de la piel sin irritarla, y su lámina de Cupra Tencel aporta hidratación. Ingredientes claves: niacinamida, adenosina, palmitoil tripéptido-5, alantoína y rutina.",
     "imagen": "img/skink/MEDICUBE30.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Acné",
@@ -3124,7 +3202,7 @@
       "Piel Sensible y Calmante"
     ],
     "mas_vendido": false,
-    "preventa": true
+    "preventa": false
   },
   {
     "id": "MEDICUBE36",
@@ -3215,7 +3293,7 @@
     "categoria": "Contorno de Ojos",
     "descripcion": "Gel sérum para el contorno de ojos que ilumina y desinflama durante el día, atacando bolsas, ojeras y apariencia apagada. Textura ligera, de rápida absorción y no pegajosa, con sensación refrescante; también ayuda a suavizar líneas finas. Ingredientes claves: ácido kójico, cúrcuma, vitamina C, retinol, cafeína, ácido hialurónico y pantenol.",
     "imagen": "img/skink/MEDICUBE78.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -3230,7 +3308,7 @@
   {
     "id": "MEDICUBE13",
     "referencia": "MEDICUBE13",
-    "nombre": "Red Acne Body Peeling Shot 2.0 110ml",
+    "nombre": "Red Acne Body Peeling Shot 2.0 110g",
     "marca": "MEDICUBE",
     "categoria": "Exfoliante",
     "descripcion": "Exfoliante corporal en spray para acné corporal, puntos negros y poros obstruidos; retira células muertas y regula el exceso de sebo. Se aplica una o dos veces por semana y se enjuaga después de un minuto. Ingredientes claves: ácido glicólico, ácido láctico, ácido salicílico, gluconolactona, ácido succínico, agua de árbol de té, pantenol y centella.",
@@ -3254,7 +3332,7 @@
     "referencia": "MEDICUBE12",
     "nombre": "Deep Lifting Peptide Eyecream for Face 30ml",
     "marca": "MEDICUBE",
-    "categoria": "Hidratación",
+    "categoria": "Contorno de Ojos",
     "descripcion": "Crema antiedad para contorno de ojos y todo el rostro que ayuda con arrugas, líneas finas y pérdida de firmeza, mientras hidrata de forma prolongada. Apta para piel sensible; se aplica como último paso de la rutina, dando toques suaves. Ingredientes claves: complejo de péptidos, 7 tipos de ácido hialurónico, niacinamida, adenosina, pantenol y ceramida NP.",
     "imagen": "img/skink/MEDICUBE12.webp",
     "agotado": true,
@@ -3277,7 +3355,7 @@
     "categoria": "Tónico",
     "descripcion": "Tónico iluminador para manchas, tono irregular y piel apagada, que además hidrata y mejora la elasticidad. Apto para piel sensible y dermatológicamente probado. Ingredientes claves: glutatión, niacinamida, alfa-arbutina, adenosina, biotina y péptidos.",
     "imagen": "img/skink/MEDICUBE69.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -3335,7 +3413,7 @@
     "categoria": "Sérum",
     "descripcion": "Ampolla iluminadora de uso mañana y noche que ayuda a atenuar manchas y pigmentación para un tono más uniforme. Textura ligera, no pegajosa y de rápida absorción. La vitamina C puede causar un leve hormigueo; en ese caso, empezar usándola día de por medio. Ingredientes claves: Vitamina C pura (25%), derivado de vitamina C (2%), vitamina B5 (2%), ácido ferúlico, vitamina E, adenosina.",
     "imagen": "img/skink/MEDICUBE41.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -3373,7 +3451,7 @@
     "categoria": "Sérum",
     "descripcion": "Ampolla de vitamina C de base acuosa en presentación de tres frascos de 10 g. Ayuda a reducir la apariencia de manchas e hiperpigmentación, unificar el tono y aportar luminosidad, además de mejorar la firmeza. Hipoalergénica y libre de crueldad animal. Ingredientes claves: vitamina C (ácido ascórbico) 14,5%, alfa-bisabolol y pantenol.",
     "imagen": "img/skink/MEDICUBE24.png",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Brillo y Luminosidad",
@@ -3425,12 +3503,12 @@
   {
     "id": "MEDICUBE19",
     "referencia": "MEDICUBE19",
-    "nombre": "AGE-R Glutathione Glow Serum 30ml",
+    "nombre": "AGE-R Glutathione Glow Serum 30g",
     "marca": "MEDICUBE",
     "categoria": "Sérum",
     "descripcion": "Sérum potenciador con alto contenido de glutatión que ilumina la piel, ayuda a atenuar manchas y pigmentación y suaviza la apariencia de líneas de expresión. Diseñado para usarse con los dispositivos de la marca, aunque es apto para uso diario. Ingredientes claves: Glutatión, niacinamida, adenosina, fermento de lactobacilos, colágeno.",
     "imagen": "img/skink/MEDICUBE19.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -3464,7 +3542,7 @@
   {
     "id": "MEDICUBE77",
     "referencia": "MEDICUBE77",
-    "nombre": "Kojic Acid Turmeric Vita Capsule Cream 50ml",
+    "nombre": "Kojic Acid Turmeric Vita Capsule Cream",
     "marca": "MEDICUBE",
     "categoria": "Hidratación",
     "descripcion": "Es una crema facial de tratamiento diseñada para mejorar el tono desigual, reducir la apariencia de manchas oscuras y revitalizar la piel apagada, con una combinación de ácido kójico, extracto de cúrcuma y antioxidantes estabilizados. Ingredientes claves: Cúrcuma, ácido kójico, raíz japónica, aceite de ricino, extracto de fresa, ácido ascórbico, ceramida.",
@@ -3506,7 +3584,7 @@
     "categoria": "Hidratación",
     "descripcion": "Este producto se centra en mejorar la luminosidad y elasticidad de la piel. Esta crema contiene un 99,4% de glutatión puro, un potente antioxidante que ayuda a igualar el tono de la piel y a reducir las manchas oscuras, lo que proporciona a la piel un brillo radiante.",
     "imagen": "img/skink/MEDICUBE40.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -3603,7 +3681,7 @@
     "categoria": "Segunda Limpieza",
     "descripcion": "Es un limpiador en espuma que combina las propiedades regeneradoras del PDRN con los beneficios unificadores de tono de la niacinamida. Su textura única, permite usarlo como limpiador diario o como una mascarilla purificante. Ingredientes claves: Extracto de fruta, ácido hialurónico, PDRN de salmón, niacinamida, pantenol.",
     "imagen": "img/skink/MEDICUBE68.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -3623,7 +3701,7 @@
     "categoria": "Segunda Limpieza",
     "descripcion": "Limpiador facial en crema que se convierte en espuma de microburbujas, con cápsulas rosadas de PDRN y glutatión. Elimina impurezas, ayuda a limpiar los poros, refina la textura y aporta luminosidad, sin dejar la piel tirante. Ingredientes claves: Niacinamida, glutatión, PDRN de salmón, colágeno hidrolizado.",
     "imagen": "img/skink/MEDICUBE79.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -3639,7 +3717,7 @@
   {
     "id": "MEDICUBE17",
     "referencia": "MEDICUBE17",
-    "nombre": "Triple Collagen Toner 140ml",
+    "nombre": "Triple Collagen Toner 4.0 140ml",
     "marca": "MEDICUBE",
     "categoria": "Tónico",
     "descripcion": "Tónico de rápida absorción pensado como primer paso de hidratación para piel seca y mixta. Ayuda a combatir la resequedad, la falta de luminosidad, la pérdida de elasticidad y las líneas finas, dejando un acabado jugoso. Ingredientes claves: triple colágeno (hidrolizado, atelocolágeno y colágeno soluble).",
@@ -3673,7 +3751,7 @@
     ],
     "ficha": "img/fichas/MEDICUBE22.png",
     "video": "img/videos/Medicube22.mp4",
-    "mas_vendido": true,
+    "mas_vendido": false,
     "preventa": false
   },
   {
@@ -3684,7 +3762,7 @@
     "categoria": "Tónico",
     "descripcion": "Un tónico lechoso enriquecido con PDRN que ayuda a que la piel hidratada y húmeda adquiera un brillo rosado. Hace que brille la piel y se enfoca en el tono desigual, el péptido ayuda a mejorar la elasticidad de la piel, logra una piel suave con una tez saludable, mejora el brillo y la firmeza de la piel. Ingredientes claves: Niacinamida, extracto de arroz, pantenol, centella asiática, extracto de fruta, ceramida.",
     "imagen": "img/skink/MEDICUBE59.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -3770,7 +3848,7 @@
     ],
     "ficha": "img/fichas/MEDICUBE18.png",
     "video": "img/videos/MEDICUBE18.mp4",
-    "mas_vendido": true,
+    "mas_vendido": false,
     "preventa": false
   },
   {
@@ -3836,7 +3914,7 @@
   {
     "id": "MEDICUBE31",
     "referencia": "MEDICUBE31",
-    "nombre": "PDRN Pink One Day Serum 22g",
+    "nombre": "PDRN Pink One Day Serum",
     "marca": "MEDICUBE",
     "categoria": "Sérum",
     "descripcion": "Sérum intensivo en viales de un solo uso, inspirados en las gotas para los ojos, para una concentración estable en cada aplicación. Enfocado en la pérdida de firmeza, la resequedad, la piel apagada y el tono irregular; se absorbe con mínimo residuo. Ingredientes claves: PDRN de salmón, colágeno de 285 Da, glutatión, extracto de hueva de salmón, ácido hialurónico y elastina.",
@@ -3907,7 +3985,7 @@
     ],
     "ficha": "img/fichas/MEDICUBE21.png",
     "video": "img/videos/MEDICUBE21.mp4",
-    "mas_vendido": true,
+    "mas_vendido": false,
     "preventa": false
   },
   {
@@ -3939,7 +4017,7 @@
     "categoria": "Hidratación",
     "descripcion": "Crema de textura acuosa que se absorbe fácilmente y aporta hidratación duradera con acabado jugoso; ayuda a suavizar la apariencia de la piel y a unificar el tono. Funciona bien debajo del protector solar y el maquillaje. Para piel normal, mixta o seca. Ingredientes claves: PDRN de salmón, complejo de ácido hialurónico, niacinamida, ceramidas, péptidos, pantenol.",
     "imagen": "img/skink/MEDICUBE25.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -3954,7 +4032,7 @@
   {
     "id": "MEDICUBE48",
     "referencia": "MEDICUBE48",
-    "nombre": "Collagen Jelly Cream 50ml",
+    "nombre": "Collagen Jelly Cream 110ml",
     "marca": "MEDICUBE",
     "categoria": "Hidratación",
     "descripcion": "Crema en gel transparente que ayuda a definir el contorno, aportar firmeza y dar un acabado luminoso tipo glass skin, dejando la piel con apariencia más tensa, luminosa y rellena. Ingredientes claves: varios tipos de colágeno, hialuronato, escualano, adenosina, elastina, proteoglicano y vitamina E.",
@@ -4070,7 +4148,7 @@
     "categoria": "Mascarillas",
     "descripcion": "Mascarilla de gel tipo gelatina que pasa de rosada a transparente a medida que la piel la absorbe. Ayuda con la elasticidad, la hidratación y la luminosidad, y calma la irritación. Se puede usar de noche o de día. Ingredientes claves: PDRN de salmón, colágeno hidrolizado, niacinamida, péptidos, adenosina, pantenol.",
     "imagen": "img/skink/MEDICUBE16.webp",
-    "agotado": true,
+    "agotado": false,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -4088,7 +4166,7 @@
     "referencia": "MEDICUBE81",
     "nombre": "Hypochlorous Acid Daily Facial Spray 50ml",
     "marca": "MEDICUBE",
-    "categoria": "Sérum",
+    "categoria": "Bruma",
     "descripcion": "Tónico en spray que calma y purifica la piel con tendencia al acné o con enrojecimiento. Se puede usar después de la limpieza, sobre el maquillaje o en cualquier momento del día para refrescar la piel. Ingredientes claves: Ácido hipocloroso (150 ppm), citrato de sodio, alantoína, pantenol, niacinamida.",
     "imagen": "img/skink/MEDICUBE81.webp",
     "agotado": true,
@@ -4136,7 +4214,7 @@
     ],
     "ficha": "img/fichas/MEDICUBE26.png",
     "video": "img/videos/Medicube26.mp4",
-    "mas_vendido": true,
+    "mas_vendido": false,
     "preventa": false
   },
   {
@@ -4157,7 +4235,7 @@
     ],
     "ficha": "img/fichas/MEDICUBE27.png",
     "video": "img/videos/Medicube27.mp4",
-    "mas_vendido": true,
+    "mas_vendido": false,
     "preventa": false
   },
   {
@@ -4188,7 +4266,7 @@
     "categoria": "Sérum",
     "descripcion": "Enriquecido con un 99 % de PDRN y un rosa en gel se funde en la piel para una reparación profunda: piel firme y elástica sin sensación pegajosa. Clínicamente probado para resultados visibles. Ingredientes claves: Extracto de PDRN, colágeno, Niacinamida, ácido hialurónico, ceramidas.",
     "imagen": "img/skink/MEDICUBE80.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -4257,7 +4335,7 @@
   {
     "id": "MEDICUBE38",
     "referencia": "MEDICUBE38",
-    "nombre": "PDRN Lip Sleeping Mask 10g",
+    "nombre": "PDRN Lip Sleeping Mask",
     "marca": "MEDICUBE",
     "categoria": "Labial",
     "descripcion": "Una mascarilla labial de noche con PDRN que proporciona un brillo intenso e hidratación duradera para unos labios voluminosos. Poder hidratante de 24 horas que dura incluso con una sola aplicación. Ingredientes claves: Manteca de Karité, ácido esteárico, aceite de semilla de camelia.",
@@ -4274,7 +4352,7 @@
   {
     "id": "MEDICUBE5",
     "referencia": "MEDICUBE5",
-    "nombre": "Beauty Device AGE-R Booster Pro EX (dispositivo)",
+    "nombre": "Beauty Device AGE-R Booster Pro EX",
     "marca": "MEDICUBE",
     "categoria": "Accesorios",
     "descripcion": "Dispositivo facial para uso en casa que combina electroporación, microcorriente, EMS, luz LED y vibración sónica. Tiene cuatro modos: Air Shot para limpiar y afinar poros sobre piel seca, Booster para potenciar la absorción del sérum, MC para dar volumen con la crema y Derma Shot para mejorar la elasticidad. Apto para todo tipo de piel.",
@@ -4316,7 +4394,7 @@
   {
     "id": "MEDICUBE3",
     "referencia": "MEDICUBE3",
-    "nombre": "Collagen Jelly Cream 50ml (nueva ref)",
+    "nombre": "Collagen Jelly Cream 50ml",
     "marca": "MEDICUBE",
     "categoria": "Hidratación",
     "descripcion": "Crema en gel transparente que ayuda a definir el contorno, aportar firmeza y dar un acabado luminoso tipo glass skin, dejando la piel con apariencia más tensa, luminosa y rellena. Ingredientes claves: varios tipos de colágeno, hialuronato, escualano, adenosina, elastina, proteoglicano y vitamina E.",
@@ -4340,7 +4418,7 @@
     "categoria": "Capilar",
     "descripcion": "Acondicionador ligero para cuero cabelludo y medios a puntas, ideal para cabello fino, seco o débil. Hidrata y fortalece, desenreda sin apelmazar y realza el volumen, la suavidad y el brillo; también ayuda con la descamación y la quiebra. Ingredientes claves: romero, PDRN y complejo de 19 aminoácidos.",
     "imagen": "img/skink/MEDICUBE83.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Capilar"
@@ -4372,7 +4450,7 @@
     "categoria": "Parches",
     "descripcion": "Parches de hidrogel para el contorno de ojos que se adaptan a la zona y dan sensación refrescante. Ayudan a disimular ojeras y bolsas, a desinflamar y a mejorar la apariencia de firmeza y suavidad. Aptos para todo tipo de piel. Ingredientes claves: PDRN de salmón, cafeína, retinol y colágeno.",
     "imagen": "img/skink/MEDICUBE85.jpg",
-    "agotado": true,
+    "agotado": false,
     "nuevo": false,
     "tipos_piel": [
       "Acné",
@@ -4460,12 +4538,12 @@
     "categoria": "Hidratación",
     "descripcion": "Crema hidratante en gel para rostro y escote que cuida la barrera de la piel; apta para todo tipo de piel. Ayuda con la resequedad, la deshidratación y la pérdida de elasticidad, dejando la piel más rellena. Textura rica pero ligera, de rápida absorción y sin sensación grasosa ni pegajosa. Ingredientes claves: 10 tipos de ácido hialurónico, cinco ceramidas y péptidos.",
     "imagen": "img/skink/MEDICUBE92.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Hidratación Profunda"
     ],
-    "ficha": "img/fichas/MEDICUBE92.jpg",
+    "ficha": "img/fichas/MEDICUBE92.png",
     "video": "img/videos/Medicube92.mp4",
     "mas_vendido": false,
     "preventa": false
@@ -4491,15 +4569,15 @@
     "referencia": "MEDICUBE94",
     "nombre": "PDRN Pink Collagen Volume Multi Balm 10g",
     "marca": "MEDICUBE",
-    "categoria": "Primera Limpieza",
+    "categoria": "Hidratación",
     "descripcion": "Bálsamo multiusos en barra para rostro y cuerpo que se derrite sobre la piel sin sensación pegajosa ni pesada, fácil de reaplicar durante el día. Pensado para zonas que lucen hundidas como ojeras, pómulos y líneas de expresión, ayudando con la resequedad, arrugas y líneas finas. Ingredientes claves: Volufiline, PDRN, NAD, cafeína, colágeno, péptidos, retinol y vitamina E.",
     "imagen": "img/skink/MEDICUBE94.jpg",
-    "agotado": true,
+    "agotado": false,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad"
     ],
-    "mas_vendido": false,
+    "mas_vendido": true,
     "preventa": false,
     "ficha": "img/fichas/MEDICUBE94.png",
     "video": "img/videos/MEDICUBE94.mp4"
@@ -4512,7 +4590,7 @@
     "categoria": "Sérum",
     "descripcion": "Sérum calmante para piel con tendencia acneica y grasa que ayuda a calmar el enrojecimiento, controlar el exceso de sebo y refinar la textura. Textura ligera y no pegajosa; puede dejar un leve residuo blanco, lo cual es normal. Ingredientes claves: complejo de ácido azelaico, niacinamida, ácido pantoténico, pantenol y alantoína.",
     "imagen": "img/skink/MEDICUBE95.jpg",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Manchas e Hiperpigmentación",
@@ -4524,9 +4602,9 @@
   {
     "id": "MEDICUBE96",
     "referencia": "MEDICUBE96",
-    "nombre": "AGE-R Booster Cleanser Head (Pink)",
+    "nombre": "AGE-R Booster Cleanser Head",
     "marca": "MEDICUBE",
-    "categoria": "Segunda Limpieza",
+    "categoria": "Accesorios",
     "descripcion": "",
     "imagen": "img/skink/MEDICUBE96.webp",
     "agotado": false,
@@ -4545,7 +4623,7 @@
     "categoria": "Sérum",
     "descripcion": "Sérum diario que refina los poros y equilibra la grasa. Ayuda con poros dilatados, exceso de sebo, textura áspera y pérdida de firmeza alrededor de los poros. Textura ligera y acuosa, de rápida absorción, que deja una base no pegajosa para el maquillaje. Ingredientes claves: complejo de péptidos, ácidos AHA, BHA y PHA, niacinamida, retinal y bakuchiol.",
     "imagen": "img/skink/MEDICUBE97.jpg",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Acné",
@@ -4565,7 +4643,7 @@
     "categoria": "Capilar",
     "descripcion": "Sérum para el cuero cabelludo sin enjuague que ayuda a que el cabello luzca más grueso y con más densidad. Calma el cuero cabelludo estresado y ayuda con raíces débiles, descamación y cabello sin volumen. Textura ligera y no grasosa con sensación refrescante; incluye un aplicador tipo gua sha para masajear. Ingredientes claves: romero, PDRN y cafeína.",
     "imagen": "img/skink/MEDICUBE98.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Capilar"
@@ -4633,12 +4711,12 @@
   {
     "id": "SKIN1004-2",
     "referencia": "SKIN1004-2",
-    "nombre": "Madagascar Centella Tea-Trica Cleansing Foam",
+    "nombre": "Madagascar Centella Tea-Trica BHA Foam 125ml",
     "marca": "SKIN 1004",
     "categoria": "Segunda Limpieza",
     "descripcion": "Espuma limpiadora profunda para piel con tendencia al acné que destapa los poros y exfolia suavemente las células muertas, con efecto calmante. Fórmula cremosa con un toque de aroma a árbol de té que forma una espuma densa y suave. Para piel normal, mixta o grasa. Ingredientes claves: Centella asiática, agua de hoja de árbol de té, ácido salicílico (BHA), extracto de hoja de pino.",
     "imagen": "img/skink/SKIN1004-2.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Acné",
@@ -4646,14 +4724,14 @@
       "Piel Sensible y Calmante"
     ],
     "mas_vendido": false,
-    "preventa": true
+    "preventa": false
   },
   {
     "id": "SKIN1004-13",
     "referencia": "SKIN1004-13",
     "nombre": "Madagascar Centella Tea-Trica Purifying Toner 210ml",
     "marca": "SKIN 1004",
-    "categoria": "Segunda Limpieza",
+    "categoria": "Tónico",
     "descripcion": "Tónico para pieles grasas o propensas al acné, que buscan una piel purificada y equilibrada. Purifica y limpia, calma y reduce la inflamación. Ingredientes claves: Extracto de flor de Lavanda, agua hoja de té, ácido cítrico.",
     "imagen": "img/skink/SKIN1004-13.webp",
     "agotado": true,
@@ -4669,9 +4747,9 @@
   {
     "id": "SKIN1004-11",
     "referencia": "SKIN1004-11",
-    "nombre": "Madagascar Centella Calming Active Toner 210ml",
+    "nombre": "Madagascar Centella Tea-Trica Relief Ampoule 100ml",
     "marca": "SKIN 1004",
-    "categoria": "Tónico",
+    "categoria": "Sérum",
     "descripcion": "",
     "imagen": "img/skink/SKIN1004-11.webp",
     "agotado": true,
@@ -4689,7 +4767,7 @@
     "referencia": "SKIN1004-66",
     "nombre": "Madagascar Centella Tea-Trica Relief Ampoule 30ml",
     "marca": "SKIN 1004",
-    "categoria": "Tónico",
+    "categoria": "Sérum",
     "descripcion": "Ampolla no comedogénica para piel con tendencia acneica, grasa y sensible, que ayuda a calmar la irritación y la inflamación. Ingredientes claves: extracto de centella asiática, agua de hoja de árbol de té, extracto de hoja de pino, extracto de onagra, agua de ciprés y complejo Anti-Sebum P.",
     "imagen": "img/skink/skin1004-66.webp",
     "agotado": true,
@@ -4709,7 +4787,7 @@
     "referencia": "SKIN1004-44",
     "nombre": "Madagascar Centella Tea-Trica B5 Cream 75ml",
     "marca": "SKIN 1004",
-    "categoria": "Sérum",
+    "categoria": "Hidratación",
     "descripcion": "Esta hidratante en crema, aparte de ser vegana, combina un 5% de vitamina B5, con extractos de árbol del té y centella asiática, con lo cual proporciona una hidratación profunda, fortalece la barrera cutánea, calma la piel irritada, y controla la producción de grasa. Ingredientes claves: Extracto de centella, niacinamida, extracto árbol de té.",
     "imagen": "img/skink/SKIN1004-44.webp",
     "agotado": true,
@@ -4728,10 +4806,10 @@
     "referencia": "SKIN1004-36",
     "nombre": "Madagascar Centella Tea-Trica Soothing Sun Milk 50ml",
     "marca": "SKIN 1004",
-    "categoria": "Sérum",
+    "categoria": "Protección Solar",
     "descripcion": "Madagascar Centella tea-trica soothing sun milk (leche solar calmante té y centella). Ingredientes claves: Extracto de centella, hojas de pino, calamina.",
     "imagen": "img/skink/SKIN1004-36.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Acné",
@@ -4740,14 +4818,14 @@
       "Protección Solar"
     ],
     "mas_vendido": false,
-    "preventa": true
+    "preventa": false
   },
   {
     "id": "SKIN1004-34",
     "referencia": "SKIN1004-34",
     "nombre": "Madagascar Centella Tea-Trica Spot Cream 20ml",
     "marca": "SKIN 1004",
-    "categoria": "Protección Solar",
+    "categoria": "Hidratación",
     "descripcion": "Crema antigranos que combate el acné incipiente Infundida con agua de hojas de árbol de té, para calmar intensamente la piel sensible e irritada. La calamina en la fórmula absorbe el exceso de sebo y favorece la limpieza de la piel. La textura en gel se absorbe rápidamente en la piel sin dejar sensación pegajosa. Ingredientes claves: Extracto de centella, hojas de pino, calamina.",
     "imagen": "img/skink/SKIN1004-34.webp",
     "agotado": true,
@@ -4765,10 +4843,10 @@
   {
     "id": "SKIN1004-61",
     "referencia": "SKIN1004-61",
-    "nombre": "Madagascar Centella Probio-Cica Bakuchiol Eye Cream 30ml",
+    "nombre": "Spot Cover Patch 22 unidades",
     "marca": "SKIN 1004",
-    "categoria": "Contorno de Ojos",
-    "descripcion": "Crema de ojos reafirmante para piel seca y normal que ayuda a suavizar la apariencia de líneas finas y arrugas del contorno. Calma, hidrata y aporta firmeza; textura rica de rápida absorción incluso en la piel delgada de los ojos. Ingredientes claves: centella fermentada, extracto de centella asiática, bakuchiol, madecasósido, asiaticósido y ceramida NP.",
+    "categoria": "Parches",
+    "descripcion": "",
     "imagen": "img/skink/SKIN1004-61.webp",
     "agotado": true,
     "nuevo": false,
@@ -4787,7 +4865,7 @@
     "referencia": "SKIN1004-74",
     "nombre": "Madagascar Centella Tea-Trica Mild Peeling Gel 125ml",
     "marca": "SKIN 1004",
-    "categoria": "Hidratación",
+    "categoria": "Exfoliante",
     "descripcion": "Un gel exfoliante que ofrece un cuidado exfoliante suave para eliminar puntos negros, puntos blancos y células muertas de la piel. La hoja de árbol de té y la celulosa proporcionan un doble efecto peeling para eliminar las impurezas de la piel. Ingredientes claves: Extracto de té verde, agua hoja de té, pantenol, ácido salicílico.",
     "imagen": "img/skink/SKIN1004-74.webp",
     "agotado": false,
@@ -4799,7 +4877,7 @@
       "Piel Sensible y Calmante"
     ],
     "mas_vendido": false,
-    "preventa": true
+    "preventa": false
   },
   {
     "id": "SKIN1004-8",
@@ -4807,9 +4885,9 @@
     "nombre": "Madagascar Centella Tone Brightening Cleansing Gel Foam 125ml",
     "marca": "SKIN 1004",
     "categoria": "Segunda Limpieza",
-    "descripcion": "Limpiador facial todo en uno de exfoliación profunda para piel grasa, mixta y sensible. Su textura en pasta cremosa se convierte en una espuma rica que absorbe impurezas, exceso de sebo y restos de protector solar, con una exfoliación suave. Ingredientes claves: extracto de centella asiática, sal rosa del Himalaya, caolín, papaína y extracto de manzana.",
+    "descripcion": "",
     "imagen": "img/skink/SKIN1004-8.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Acné",
@@ -4818,14 +4896,14 @@
       "Piel Sensible y Calmante"
     ],
     "mas_vendido": false,
-    "preventa": true
+    "preventa": false
   },
   {
     "id": "SKIN1004-20",
     "referencia": "SKIN1004-20",
     "nombre": "Madagascar Centella Tone Brightening Boosting Toner 210ml",
     "marca": "SKIN 1004",
-    "categoria": "Contorno de Ojos",
+    "categoria": "Tónico",
     "descripcion": "Tónico de doble acción formulado con extractos de manzana, papaya, uva y durazno, y un derivado estable y poco irritante de vitamina C, para una piel radiante, luminosa, flexible y juvenil. Ingredientes claves: Extracto de centella asiática, niacinamida, pantenol, extracto de fruta.",
     "imagen": "img/skink/SKIN1004-20.webp",
     "agotado": false,
@@ -4843,9 +4921,9 @@
   {
     "id": "SKIN1004-53",
     "referencia": "SKIN1004-53",
-    "nombre": "Madagascar Centella Probio-Cica Cleansing Foam 120ml",
+    "nombre": "Madagascar Centella Tone Brightening Capsule Ampoule 30ml",
     "marca": "SKIN 1004",
-    "categoria": "Segunda Limpieza",
+    "categoria": "Sérum",
     "descripcion": "",
     "imagen": "img/skink/SKIN1004-53.webp",
     "agotado": true,
@@ -4865,10 +4943,10 @@
     "referencia": "SKIN1004-42",
     "nombre": "Madagascar Centella Tone Brightening Capsule Cream 75ml",
     "marca": "SKIN 1004",
-    "categoria": "Tónico",
+    "categoria": "Hidratación",
     "descripcion": "Crema equilibrante del tono que hidrata y ayuda a mejorar la apariencia del tono desigual para un cutis más luminoso. Textura de ligera a media que se absorbe rápido y deja un acabado suave, no pegajoso. Para piel seca, normal o mixta. Ingredientes claves: Centella asiática, niacinamida, ácido tranexámico, madecasósido, pantenol, bisabolol.",
     "imagen": "img/skink/SKIN1004-42.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Hidratación Profunda",
@@ -4881,9 +4959,9 @@
   {
     "id": "SKIN1004-51",
     "referencia": "SKIN1004-51",
-    "nombre": "Madagascar Centella Calming Active Skin Booster 75ml",
+    "nombre": "Madagascar Centella Tone Brightening Capsule Ampoule 100ml",
     "marca": "SKIN 1004",
-    "categoria": "Tónico",
+    "categoria": "Sérum",
     "descripcion": "",
     "imagen": "img/skink/SKIN1004-51.webp",
     "agotado": true,
@@ -4899,10 +4977,10 @@
   {
     "id": "SKIN1004-3",
     "referencia": "SKIN1004-3",
-    "nombre": "Madagascar Centella Ampoule Mini 30ml",
+    "nombre": "Madagascar Centella Tone Brightening Capsule Ampoule 50ml",
     "marca": "SKIN 1004",
     "categoria": "Sérum",
-    "descripcion": "Ampolla calmante todoterreno elaborada con extracto de centella asiática de Madagascar. Ayuda a calmar el enrojecimiento visible, reconforta la piel sensible e hidrata mientras apoya la barrera natural de la piel. Apta para todo tipo de piel, especialmente seca y delicada. Ingredientes claves: extracto de centella asiática y glicerina.",
+    "descripcion": "",
     "imagen": "img/skink/SKIN1004-3.webp",
     "agotado": true,
     "nuevo": false,
@@ -4919,10 +4997,10 @@
     "referencia": "SKIN1004-37",
     "nombre": "Madagascar Centella Tone Brightening Tone-Up Sunscreen 50ml",
     "marca": "SKIN 1004",
-    "categoria": "Sérum",
+    "categoria": "Protección Solar",
     "descripcion": "Protector solar con color durazno SPF50+ PA++++ de filtros híbridos, para usar solo o bajo el maquillaje. Ilumina la piel apagada y ayuda a unificar el tono irregular, las manchas y el enrojecimiento, con un acabado ligero e hidratante. Ingredientes claves: niacinamida, ácido tranexámico, centella asiática, madecasósido y hialuronato de sodio.",
     "imagen": "img/skink/SKIN1004-37.webp",
-    "agotado": true,
+    "agotado": false,
     "nuevo": false,
     "tipos_piel": [
       "Acné",
@@ -4938,9 +5016,9 @@
   {
     "id": "SKIN1004-47",
     "referencia": "SKIN1004-47",
-    "nombre": "Madagascar Centella Calming Serum 55ml",
+    "nombre": "Madagascar Centella Tone Brightening Glow Mask 25ml 1 unidad",
     "marca": "SKIN 1004",
-    "categoria": "Sérum",
+    "categoria": "Mascarillas",
     "descripcion": "",
     "imagen": "img/skink/SKIN1004-47.webp",
     "agotado": true,
@@ -4958,7 +5036,7 @@
     "referencia": "SKIN1004-29",
     "nombre": "Madagascar Centella Hyalu-Cica Water-Fit Sun Serum 100ml",
     "marca": "SKIN 1004",
-    "categoria": "Sérum",
+    "categoria": "Protección Solar",
     "descripcion": "",
     "imagen": "img/skink/SKIN1004-29.webp",
     "agotado": false,
@@ -4966,15 +5044,15 @@
     "tipos_piel": [
       "Piel Sensible y Calmante"
     ],
-    "mas_vendido": false,
-    "preventa": true
+    "mas_vendido": true,
+    "preventa": false
   },
   {
     "id": "SKIN1004-40",
     "referencia": "SKIN1004-40",
     "nombre": "Madagascar Centella Poremizing Clear Toner 210ml",
     "marca": "SKIN 1004",
-    "categoria": "Hidratación",
+    "categoria": "Tónico",
     "descripcion": "Un tónico especialmente diseñado para pieles grasas y para minimizar la apariencia de poros dilatados debido a la secreción excesiva de sebo. La sal rosada con ricos minerales ayuda a eliminar las células muertas de la piel y los desechos de los poros mientras revitaliza la piel. Ingredientes claves: extracto de centella, extracto de lavanda, ácido glicólico.",
     "imagen": "img/skink/SKIN1004-40.webp",
     "agotado": true,
@@ -4991,25 +5069,25 @@
     "referencia": "SKIN1004-14",
     "nombre": "Madagascar Centella Poremizing Deep Cleansing Foam 125ml",
     "marca": "SKIN 1004",
-    "categoria": "Tónico",
-    "descripcion": "",
+    "categoria": "Segunda Limpieza",
+    "descripcion": "Limpiador facial todo en uno de exfoliación profunda para piel grasa, mixta y sensible. Su textura en pasta cremosa se convierte en una espuma rica que absorbe impurezas, exceso de sebo y restos de protector solar, con una exfoliación suave. Ingredientes claves: extracto de centella asiática, sal rosa del Himalaya, caolín, papaína y extracto de manzana.",
     "imagen": "img/skink/SKIN1004-14.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Manchas e Hiperpigmentación",
       "Piel Grasa y Poros",
       "Piel Sensible y Calmante"
     ],
-    "mas_vendido": false,
-    "preventa": true
+    "mas_vendido": true,
+    "preventa": false
   },
   {
     "id": "SKIN1004-6",
     "referencia": "SKIN1004-6",
     "nombre": "Madagascar Centella Poremizing Light Gel Cream 75ml",
     "marca": "SKIN 1004",
-    "categoria": "Tónico",
+    "categoria": "Hidratación",
     "descripcion": "",
     "imagen": "img/skink/SKIN1004-6.webp",
     "agotado": true,
@@ -5026,9 +5104,9 @@
   {
     "id": "SKIN1004-54",
     "referencia": "SKIN1004-54",
-    "nombre": "Madagascar Centella Calming Active Skin Booster 210ml",
+    "nombre": "Madagascar Centella Poremizing Fresh Ampoule 50ml",
     "marca": "SKIN 1004",
-    "categoria": "Tónico",
+    "categoria": "Sérum",
     "descripcion": "",
     "imagen": "img/skink/SKIN1004-54.webp",
     "agotado": true,
@@ -5046,7 +5124,7 @@
   {
     "id": "SKIN1004-4",
     "referencia": "SKIN1004-4",
-    "nombre": "Madagascar Centella Air Fit Soothing Gel 100ml",
+    "nombre": "Madagascar Centella Poremizing Fresh Ampoule 100ml",
     "marca": "SKIN 1004",
     "categoria": "Sérum",
     "descripcion": "",
@@ -5065,7 +5143,7 @@
     "referencia": "SKIN1004-75",
     "nombre": "Madagascar Centella Poremizing Velvet Finish Sunscreen 50ml",
     "marca": "SKIN 1004",
-    "categoria": "Hidratación",
+    "categoria": "Protección Solar",
     "descripcion": "Ofrece una alta protección SPF50+ PA++++, mientras suaviza visiblemente la textura de la piel gracias al extracto puro de Centella de Madagascar y un complejo de ingredientes que ayudan a minimizar poros y controlar el exceso de sebo. Ingredientes claves: Niacinamida, extracto de centella asiática, extracto de semillas, sal marina, glicerina.",
     "imagen": "img/skink/SKIN1004-75.webp",
     "agotado": true,
@@ -5088,7 +5166,7 @@
     "categoria": "Sets y Kits",
     "descripcion": "Kit de viaje con la rutina de 4 pasos para el cuidado de los poros: Poremizing Deep Cleansing Foam (20 ml), Poremizing Clear Toner (30 ml), Poremizing Fresh Ampoule (30 ml) y Poremizing Light Gel Cream (30 ml). Pensado para poros dilatados, exceso de grasa y textura irregular.",
     "imagen": "img/skink/SKIN1004-84.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Brillo y Luminosidad",
@@ -5100,14 +5178,14 @@
     ],
     "ficha": "img/fichas/SKIN1004-84.png",
     "mas_vendido": false,
-    "preventa": true
+    "preventa": false
   },
   {
     "id": "SKIN1004-28",
     "referencia": "SKIN1004-28",
     "nombre": "Madagascar Centella Poremizing Quick Clay Stick Mask 27g",
     "marca": "SKIN 1004",
-    "categoria": "Hidratación",
+    "categoria": "Mascarillas",
     "descripcion": "",
     "imagen": "img/skink/SKIN1004-28.webp",
     "agotado": false,
@@ -5121,8 +5199,8 @@
       "Piel Grasa y Poros",
       "Piel Sensible y Calmante"
     ],
-    "mas_vendido": false,
-    "preventa": true
+    "mas_vendido": true,
+    "preventa": false
   },
   {
     "id": "SKIN1004-46",
@@ -5132,7 +5210,7 @@
     "categoria": "Mascarillas",
     "descripcion": "",
     "imagen": "img/skink/SKIN1004-46.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Acné",
@@ -5143,14 +5221,14 @@
       "Piel Sensible y Calmante"
     ],
     "mas_vendido": false,
-    "preventa": true
+    "preventa": false
   },
   {
     "id": "SKIN1004-45",
     "referencia": "SKIN1004-45",
-    "nombre": "Madagascar Centella Hyalu-Cica Sun Serum SPF50+ 50ml",
+    "nombre": "Madagascar Centella Hyalu-Cica Cloudy Mist 120ml (2024)",
     "marca": "SKIN 1004",
-    "categoria": "Protección Solar",
+    "categoria": "Bruma",
     "descripcion": "Bruma facial ultrafina que hidrata y deja la piel con acabado jugoso y luminoso, con un efecto refrescante. Se puede usar en cualquier momento del día. Ingredientes claves: Extracto de centella asiática, ácido hialurónico, agua de hoja de té verde, xilitol, ceramida NP.",
     "imagen": "img/skink/SKIN1004-45.webp",
     "agotado": true,
@@ -5171,7 +5249,7 @@
     "referencia": "SKIN1004-70",
     "nombre": "Madagascar Centella Hyalu-Cica Gentle Cleansing Milk 200ml",
     "marca": "SKIN 1004",
-    "categoria": "Sérum",
+    "categoria": "Segunda Limpieza",
     "descripcion": "Leche limpiadora de pH ligeramente ácido que retira maquillaje, suciedad y exceso de grasa sin resecar. Hidrata, apoya la barrera y calma el enrojecimiento y la irritación. Apta para piel sensible, seca, normal y todo tipo de piel. Ingredientes claves: Centella asiática, ácido hialurónico hidrolizado, ceramidas, pantenol, betaglucano, ectoína.",
     "imagen": "img/skink/SKIN1004-70.webp",
     "agotado": true,
@@ -5188,10 +5266,10 @@
     "referencia": "SKIN1004-23",
     "nombre": "Madagascar Centella Hyalu-Cica Brightening Toner 210ml",
     "marca": "SKIN 1004",
-    "categoria": "Sérum",
+    "categoria": "Tónico",
     "descripcion": "Tónico hidratante con exfoliación suave (AHA y LHA) que calma, ilumina, mejora la textura, mientras apoya la barrera de la piel. Ingredientes claves: Agua de hoja de centella asiática, ácido hialurónico, ceramida NP, ácido cítrico, ácido capriloil salicílico.",
     "imagen": "img/skink/SKIN1004-23.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Brillo y Luminosidad",
@@ -5218,7 +5296,7 @@
       "Piel Sensible y Calmante"
     ],
     "mas_vendido": false,
-    "preventa": true
+    "preventa": false
   },
   {
     "id": "SKIN1004-19",
@@ -5246,7 +5324,7 @@
     "referencia": "SKIN1004-62",
     "nombre": "Madagascar Centella Hyalu-Cica Moisture Cream 75ml",
     "marca": "SKIN 1004",
-    "categoria": "Tónico",
+    "categoria": "Hidratación",
     "descripcion": "Crema hidratante ligera que calma la piel y aporta hidratación hasta por 100 horas. Para piel normal, seca o mixta. Ingredientes claves: Extracto de centella asiática, 5 tipos de ácido hialurónico, colágeno hidrolizado.",
     "imagen": "img/skink/SKIN1004-62.webp",
     "agotado": true,
@@ -5265,10 +5343,10 @@
     "referencia": "SKIN1004-52",
     "nombre": "Madagascar Centella Hyalu-Cica Silky-Fit Sun Stick 7g",
     "marca": "SKIN 1004",
-    "categoria": "Tónico",
+    "categoria": "Protección Solar",
     "descripcion": "",
     "imagen": "img/skink/SKIN1004-52.webp",
-    "agotado": true,
+    "agotado": false,
     "nuevo": false,
     "tipos_piel": [
       "Hidratación Profunda",
@@ -5281,9 +5359,9 @@
   {
     "id": "SKIN1004-38",
     "referencia": "SKIN1004-38",
-    "nombre": "Madagascar Centella Air Fit Soothing Gel Toner 210ml",
+    "nombre": "Madagascar Centella Hyalu-Cica Silky-Fit Sun Stick 20g",
     "marca": "SKIN 1004",
-    "categoria": "Tónico",
+    "categoria": "Protección Solar",
     "descripcion": "",
     "imagen": "img/skink/SKIN1004-38.webp",
     "agotado": true,
@@ -5332,15 +5410,15 @@
       "Piel Sensible y Calmante"
     ],
     "video": "img/videos/SKIN1004-49.mp4",
-    "mas_vendido": false,
-    "preventa": true
+    "mas_vendido": true,
+    "preventa": false
   },
   {
     "id": "SKIN1004-48",
     "referencia": "SKIN1004-48",
-    "nombre": "Madagascar Centella Calming Active Toner 75ml",
+    "nombre": "Madagascar Centella Hyalu-Cica Hydrating Mask 23ml 1 unidad",
     "marca": "SKIN 1004",
-    "categoria": "Tónico",
+    "categoria": "Mascarillas",
     "descripcion": "",
     "imagen": "img/skink/SKIN1004-48.webp",
     "agotado": true,
@@ -5357,9 +5435,9 @@
   {
     "id": "SKIN1004-15",
     "referencia": "SKIN1004-15",
-    "nombre": "Madagascar Centella Sun Cream SPF50+ PA++++ 50ml",
+    "nombre": "Madagascar Centella Hyalu-Cica Sleeping Pack 100ml",
     "marca": "SKIN 1004",
-    "categoria": "Protección Solar",
+    "categoria": "Mascarillas",
     "descripcion": "",
     "imagen": "img/skink/SKIN1004-15.webp",
     "agotado": true,
@@ -5378,7 +5456,7 @@
     "referencia": "SKIN1004-25",
     "nombre": "Madagascar Centella Toning Toner 210ml",
     "marca": "SKIN 1004",
-    "categoria": "Protección Solar",
+    "categoria": "Tónico",
     "descripcion": "Tónico exfoliante suave de uso diario con PHA que alisa la superficie de la piel, retira el exceso de grasa y las células muertas, calma y aporta luminosidad. Textura ligera y acuosa. No comedogénico, apto para todo tipo de piel, incluso sensible o con imperfecciones. Ingredientes claves: Extracto de centella asiática, gluconolactona (PHA), betaína.",
     "imagen": "img/skink/SKIN1004-25.webp",
     "agotado": false,
@@ -5388,7 +5466,7 @@
       "Piel Sensible y Calmante",
       "Protección Solar"
     ],
-    "ficha": "img/fichas/SKIN1004-25.jpg",
+    "ficha": "img/fichas/SKIN1004-25.png",
     "mas_vendido": false,
     "preventa": false
   },
@@ -5407,16 +5485,17 @@
       "Piel Grasa y Poros",
       "Piel Sensible y Calmante"
     ],
+    "ficha": "img/fichas/SKIN1004-32.jpg",
     "mas_vendido": false,
-    "preventa": true
+    "preventa": false
   },
   {
     "id": "SKIN1004-1",
     "referencia": "SKIN1004-1",
-    "nombre": "Madagascar Centella Ampoule 50ml",
+    "nombre": "Madagascar Centella Ampoule Foam 20ml",
     "marca": "SKIN 1004",
-    "categoria": "Sérum",
-    "descripcion": "Ampolla calmante todoterreno elaborada con extracto de centella asiática de Madagascar. Ayuda a calmar el enrojecimiento visible, reconforta la piel sensible e hidrata mientras apoya la barrera natural de la piel. Apta para todo tipo de piel, especialmente seca y delicada. Ingredientes claves: extracto de centella asiática y glicerina.",
+    "categoria": "Segunda Limpieza",
+    "descripcion": "Limpiador en espuma de pH equilibrado, con tensioactivos derivados del coco y ácido cítrico, que retira maquillaje e impurezas suavemente sin dejar la piel seca ni tirante. Ingredientes claves: centella asiática, ácido cítrico, hialuronato de sodio.",
     "imagen": "img/skink/SKIN1004-1.webp",
     "agotado": true,
     "nuevo": false,
@@ -5435,10 +5514,10 @@
     "referencia": "SKIN1004-33",
     "nombre": "Madagascar Centella Ampoule Foam 125ml",
     "marca": "SKIN 1004",
-    "categoria": "Hidratación",
+    "categoria": "Segunda Limpieza",
     "descripcion": "",
     "imagen": "img/skink/SKIN1004-33.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Brillo y Luminosidad",
@@ -5447,15 +5526,15 @@
     ],
     "ficha": "img/fichas/SKIN1004-33.jpg",
     "mas_vendido": false,
-    "preventa": true
+    "preventa": false
   },
   {
     "id": "SKIN1004-5",
     "referencia": "SKIN1004-5",
-    "nombre": "Madagascar Centella Calming Gel Cream 75ml",
+    "nombre": "Madagascar Centella Ampoule 30ml",
     "marca": "SKIN 1004",
-    "categoria": "Hidratación",
-    "descripcion": "",
+    "categoria": "Sérum",
+    "descripcion": "Ampolla calmante todoterreno elaborada con extracto de centella asiática de Madagascar. Ayuda a calmar el enrojecimiento visible, reconforta la piel sensible e hidrata mientras apoya la barrera natural de la piel. Apta para todo tipo de piel, especialmente seca y delicada. Ingredientes claves: extracto de centella asiática y glicerina.",
     "imagen": "img/skink/SKIN1004-5.webp",
     "agotado": true,
     "nuevo": false,
@@ -5470,10 +5549,10 @@
   {
     "id": "SKIN1004-16",
     "referencia": "SKIN1004-16",
-    "nombre": "Madagascar Centella Hyalu-Cica Moisture Sun Serum SPF50+ 50ml",
+    "nombre": "Madagascar Centella Ampoule 55ml",
     "marca": "SKIN 1004",
-    "categoria": "Protección Solar",
-    "descripcion": "",
+    "categoria": "Sérum",
+    "descripcion": "Ampolla calmante todoterreno elaborada con extracto de centella asiática de Madagascar. Ayuda a calmar el enrojecimiento visible, reconforta la piel sensible e hidrata mientras apoya la barrera natural de la piel. Apta para todo tipo de piel, especialmente seca y delicada. Ingredientes claves: extracto de centella asiática y glicerina.",
     "imagen": "img/skink/SKIN1004-16.webp",
     "agotado": true,
     "nuevo": false,
@@ -5489,10 +5568,10 @@
   {
     "id": "SKIN1004-21",
     "referencia": "SKIN1004-21",
-    "nombre": "Madagascar Centella Hyalu-Cica Watery Gel 80ml",
+    "nombre": "Madagascar Centella Ampoule 100ml",
     "marca": "SKIN 1004",
     "categoria": "Sérum",
-    "descripcion": "",
+    "descripcion": "Ampolla calmante todoterreno elaborada con extracto de centella asiática de Madagascar. Ayuda a calmar el enrojecimiento visible, reconforta la piel sensible e hidrata mientras apoya la barrera natural de la piel. Apta para todo tipo de piel, especialmente seca y delicada. Ingredientes claves: extracto de centella asiática y glicerina.",
     "imagen": "img/skink/SKIN1004-21.webp",
     "agotado": true,
     "nuevo": false,
@@ -5508,7 +5587,7 @@
     "referencia": "SKIN1004-35",
     "nombre": "Madagascar Centella Air-Fit Suncream Light SPF30 PA++++ 50ml",
     "marca": "SKIN 1004",
-    "categoria": "Tónico",
+    "categoria": "Protección Solar",
     "descripcion": "Protector solar físico de uso diario SPF30 PA++++ a base de óxido de zinc no nano, pensado para piel sensible. Su fórmula ligera se extiende sin dejar rastro blanco y calma la piel mientras apoya su barrera protectora. Ingredientes claves: óxido de zinc y extracto de centella asiática.",
     "imagen": "img/skink/SKIN1004-35.webp",
     "agotado": false,
@@ -5519,14 +5598,14 @@
       "Protección Solar"
     ],
     "mas_vendido": false,
-    "preventa": true
+    "preventa": false
   },
   {
     "id": "SKIN1004-18",
     "referencia": "SKIN1004-18",
     "nombre": "Madagascar Centella Cream 75ml",
     "marca": "SKIN 1004",
-    "categoria": "Tónico",
+    "categoria": "Hidratación",
     "descripcion": "Madagascar Centella Cream (crema de centella de madagascar). Ingredientes claves: Extracto de centella, extracto hoja de menta, extracto de cacao, ceramida.",
     "imagen": "img/skink/SKIN1004-18.webp",
     "agotado": true,
@@ -5544,7 +5623,7 @@
     "referencia": "SKIN1004-59",
     "nombre": "Madagascar Centella Soothing Cream 75ml",
     "marca": "SKIN 1004",
-    "categoria": "Segunda Limpieza",
+    "categoria": "Hidratación",
     "descripcion": "Crema calmante en gel, ligera y no pegajosa, para piel normal, sensible y seca. Calma e hidrata, apoya la barrera natural de la piel y aporta una sensación refrescante que ayuda con el enrojecimiento visible. Ingredientes claves: extracto de centella asiática, trehalosa, hialuronato de sodio, ceramida NP y colesterol.",
     "imagen": "img/skink/SKIN1004-59.webp",
     "agotado": true,
@@ -5576,15 +5655,15 @@
       "Piel Sensible y Calmante"
     ],
     "ficha": "img/fichas/SKIN1004-7.png",
-    "mas_vendido": false,
-    "preventa": true
+    "mas_vendido": true,
+    "preventa": false
   },
   {
     "id": "SKIN1004-24",
     "referencia": "SKIN1004-24",
-    "nombre": "Madagascar Centella Calming Toner Mini 75ml",
+    "nombre": "Madagascar Centella Soothing Cream 30ml",
     "marca": "SKIN 1004",
-    "categoria": "Tónico",
+    "categoria": "Hidratación",
     "descripcion": "",
     "imagen": "img/skink/SKIN1004-24.webp",
     "agotado": true,
@@ -5601,7 +5680,7 @@
     "referencia": "SKIN1004-50",
     "nombre": "Madagascar Centella Air-Fit Suncream Plus 50ml",
     "marca": "SKIN 1004",
-    "categoria": "Hidratación",
+    "categoria": "Protección Solar",
     "descripcion": "Protector solar mineral SPF50+ PA++++ con filtros físicos y tono beige, que deja un acabado mate natural con efecto tone-up y mínimo rastro blanco. Ideal para piel grasa y mixta; calma la piel y ayuda a iluminar el tono. Ingredientes claves: extracto de centella asiática, madecasósido, niacinamida, raíz de regaliz y óxido de zinc.",
     "imagen": "img/skink/SKIN1004-50.webp",
     "agotado": false,
@@ -5619,7 +5698,7 @@
     "referencia": "SKIN1004-57",
     "nombre": "Madagascar Centella Double Cleansing Duo (aceite + espuma limpiadora)",
     "marca": "SKIN 1004",
-    "categoria": "Protección Solar",
+    "categoria": "Sets y Kits",
     "descripcion": "Set de limpieza que incluye un Madagascar Centella Light Cleansing Oil y una Madagascar Centella Ampoule Foam, ambos de tamaño completo. El aceite limpiador combina aceite MCT derivado del coco y extracto de cica para ofrecer un acabado refrescante. La espuma limpiadora está formulada con bicarbonato de sodio para una limpieza profunda. Ingredientes claves: extracto de centella, aceite de girasol, aceite de oliva, extracto de cacao.",
     "imagen": "img/skink/SKIN1004-57.webp",
     "agotado": false,
@@ -5630,15 +5709,15 @@
       "Piel Sensible y Calmante",
       "Protección Solar"
     ],
-    "mas_vendido": false,
-    "preventa": true
+    "mas_vendido": true,
+    "preventa": false
   },
   {
     "id": "SKIN1004-58",
     "referencia": "SKIN1004-58",
-    "nombre": "Madagascar Centella Calming Active Cream Miniature 30ml",
+    "nombre": "Madagascar Centella Light Cleansing Oil 30ml",
     "marca": "SKIN 1004",
-    "categoria": "Hidratación",
+    "categoria": "Primera Limpieza",
     "descripcion": "",
     "imagen": "img/skink/SKIN1004-58.webp",
     "agotado": true,
@@ -5708,7 +5787,7 @@
     "referencia": "SKIN1004-41",
     "nombre": "Madagascar Centella Probio-Cica Intensive Ampoule 95ml",
     "marca": "SKIN 1004",
-    "categoria": "Tónico",
+    "categoria": "Sérum",
     "descripcion": "Ampolla formulada con una alta concentración de extracto de Centella Asiática de Madagascar, reconocida por sus propiedades calmantes y curativas que reparan la piel dañada y disminuyen la irritación. Ingredientes claves: Extracto de centella fermentada, ceramidas, pantenol.",
     "imagen": "img/skink/SKIN1004-41.webp",
     "agotado": true,
@@ -5725,9 +5804,9 @@
   {
     "id": "SKIN1004-12",
     "referencia": "SKIN1004-12",
-    "nombre": "Madagascar Centella Calming Ampoule 30ml",
+    "nombre": "Madagascar Centella Probio-Cica Enrich Cream 50ml",
     "marca": "SKIN 1004",
-    "categoria": "Sérum",
+    "categoria": "Hidratación",
     "descripcion": "",
     "imagen": "img/skink/SKIN1004-12.webp",
     "agotado": true,
@@ -5767,10 +5846,10 @@
     "referencia": "SKIN1004-82",
     "nombre": "Madagascar Centella Teca Cream 75ml",
     "marca": "SKIN 1004",
-    "categoria": "Sérum",
+    "categoria": "Hidratación",
     "descripcion": "Gel crema que apoya el equilibrio de la piel y la calma, ayuda con el calor y el enrojecimiento visibles, las marcas posteriores a la irritación y el tono desigual, y sella la hidratación sin dejar brillo. Para piel sensible, normal o mixta. Ingredientes claves: Centella TECA, niacinamida, alfa-arbutina, ectoína, adenosina y extracto de corteza de pino.",
     "imagen": "img/skink/SKIN1004-82.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Brillo y Luminosidad",
@@ -5787,7 +5866,7 @@
     "categoria": "Tónico",
     "descripcion": "Tónico exfoliante suave con LHA. Ayuda con la irritación, la resequedad interna y el desequilibrio de hidratación, y mejora la absorción de los siguientes pasos. Apto para todo tipo de piel, especialmente grasa, mixta o con imperfecciones. Ingredientes claves: Centella TECA (madecasósido, asiaticósido, ácido madecásico y ácido asiático), PDRN vegetal, niacinamida y zinc PCA.",
     "imagen": "img/skink/SKIN1004-81.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Hidratación Profunda",
@@ -5801,7 +5880,7 @@
   {
     "id": "SKIN1004-26",
     "referencia": "SKIN1004-26",
-    "nombre": "Zombie Beauty Bloody Peel AHA 17% 30ml",
+    "nombre": "Zombie Beauty Bloody Peel 30ml",
     "marca": "SKIN 1004",
     "categoria": "Exfoliante",
     "descripcion": "Exfoliante químico líquido para todo tipo de piel que retira las células muertas de la superficie y de los poros. Su color rojo proviene de extractos de tomate, remolacha, páprika y frutos rojos. Se deja actuar máximo un minuto y se usa una o dos veces por semana. Ingredientes claves: ácido glicólico 17%, ácido salicílico y extracto de manzana.",
@@ -5900,7 +5979,7 @@
     "nombre": "Madagascar Centella Even Tone Kit (BOX_EN)",
     "marca": "SKIN 1004",
     "categoria": "Sets y Kits",
-    "descripcion": "Kit de viaje con la rutina de 4 pasos para el cuidado de los poros: Poremizing Deep Cleansing Foam (20 ml), Poremizing Clear Toner (30 ml), Poremizing Fresh Ampoule (30 ml) y Poremizing Light Gel Cream (30 ml). Pensado para poros dilatados, exceso de grasa y textura irregular.",
+    "descripcion": "",
     "imagen": "img/skink/SKIN1004-83.webp",
     "agotado": true,
     "nuevo": false,
@@ -5948,8 +6027,8 @@
       "Piel Sensible y Calmante"
     ],
     "ficha": "img/fichas/SKIN1004-87.png",
-    "mas_vendido": false,
-    "preventa": true
+    "mas_vendido": true,
+    "preventa": false
   },
   {
     "id": "SKIN1004-73",
@@ -5975,7 +6054,7 @@
     "categoria": "Protección Solar",
     "descripcion": "",
     "imagen": "img/skink/SKIN1004-68.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Protección Solar",
@@ -5984,7 +6063,7 @@
     ],
     "ficha": "img/fichas/SKIN1004-68.png",
     "mas_vendido": false,
-    "preventa": true
+    "preventa": false
   },
   {
     "id": "SKIN1004-101",
@@ -6000,6 +6079,80 @@
       "Piel Sensible y Calmante"
     ],
     "ficha": "img/fichas/SKIN1004-101.png",
+    "mas_vendido": false,
+    "preventa": false
+  },
+  {
+    "id": "SKIN1004-102",
+    "referencia": "SKIN1004-102",
+    "nombre": "(Sachet) Madagascar Centella Ampoule 1.5ml",
+    "marca": "SKIN 1004",
+    "categoria": "Sérum",
+    "descripcion": "",
+    "imagen": "img/skink/SKIN1004-102.webp",
+    "agotado": false,
+    "nuevo": true,
+    "tipos_piel": [
+      "Brillo y Luminosidad",
+      "Hidratación Profunda",
+      "Piel Sensible y Calmante"
+    ],
+    "ficha": "img/fichas/SKIN1004-102.png",
+    "mas_vendido": false,
+    "preventa": false
+  },
+  {
+    "id": "SKIN1004-55",
+    "referencia": "SKIN1004-55",
+    "nombre": "(Sachet) Madagascar Centella Probio-Cica Bakuchiol Eye Cream 1.5ml",
+    "marca": "SKIN 1004",
+    "categoria": "Contorno de Ojos",
+    "descripcion": "",
+    "imagen": "img/skink/SKIN1004-55.jpg",
+    "agotado": false,
+    "nuevo": true,
+    "tipos_piel": [
+      "Contorno de Ojos",
+      "Hidratación Profunda",
+      "Piel Sensible y Calmante"
+    ],
+    "ficha": "img/fichas/SKIN1004-55.png",
+    "mas_vendido": false,
+    "preventa": false
+  },
+  {
+    "id": "SKIN1004-93",
+    "referencia": "SKIN1004-93",
+    "nombre": "(Sachet) Madagascar Centella Ampoule Foam 1.5ml",
+    "marca": "SKIN 1004",
+    "categoria": "Segunda Limpieza",
+    "descripcion": "",
+    "imagen": "img/skink/SKIN1004-93.webp",
+    "agotado": false,
+    "nuevo": true,
+    "tipos_piel": [
+      "Hidratación Profunda",
+      "Piel Sensible y Calmante"
+    ],
+    "ficha": "img/fichas/SKIN1004-93.png",
+    "mas_vendido": false,
+    "preventa": false
+  },
+  {
+    "id": "SKIN1004-103",
+    "referencia": "SKIN1004-103",
+    "nombre": "(Sachet) Madagascar Centella Toning Toner 1.5ml",
+    "marca": "SKIN 1004",
+    "categoria": "Tónico",
+    "descripcion": "",
+    "imagen": "img/skink/SKIN1004-103.webp",
+    "agotado": false,
+    "nuevo": true,
+    "tipos_piel": [
+      "Hidratación Profunda",
+      "Piel Sensible y Calmante"
+    ],
+    "ficha": "img/fichas/SKIN1004-103.png",
     "mas_vendido": false,
     "preventa": false
   },
@@ -6046,7 +6199,7 @@
     "referencia": "AXIS-Y3",
     "nombre": "Glass Skin Duo Set (Glow Serum + Eye Serum)",
     "marca": "AXIS-Y",
-    "categoria": "Contorno de Ojos",
+    "categoria": "Sets y Kits",
     "descripcion": "Set de dos pasos para una piel más luminosa, hidratada y descansada. Incluye el Dark Spot Correcting Glow Serum (50 ml), sérum con niacinamida que ilumina el tono irregular y atenúa las manchas, y el Vegan Collagen Eye Serum (10 ml), que ayuda con la hinchazón y las líneas finas del contorno de ojos.",
     "imagen": "img/skink/AXIS-Y3.webp",
     "agotado": true,
@@ -6062,7 +6215,7 @@
   {
     "id": "DR-ALTHEA8",
     "referencia": "DR-ALTHEA8",
-    "nombre": "Gentle Pore Cleansing Oil 150ml",
+    "nombre": "Gentle Pore Vegan Cleansing Oil 150ml",
     "marca": "DR-ALTHEA",
     "categoria": "Primera Limpieza",
     "descripcion": "Un aceite limpiador vegano proporciona una limpieza suave y profunda del maquillaje, las impurezas de la piel y los contaminantes externos como el polvo fino. La textura ligera proporciona una limpieza sin dejar sensación grasosa ni pegajosa. Ingredientes claves: Semilla de cártamo, agua de romero, aceite de naranja, extracto de cúrcuma, semilla de jojoba ceramida. Gentle Pore Cleansing Oil (Aceite limpiador suave de poros)",
@@ -6143,7 +6296,7 @@
     "categoria": "Segunda Limpieza",
     "descripcion": "Limpiador líquido exfoliante de textura acuosa que retira el exceso de grasa, ayuda a destapar los poros y a prevenir los puntos negros, con acabado fresco y no pegajoso. Se deja un algodón empapado 15 a 20 minutos sobre la zona con grasa, se retiran los puntos negros con un copito y se enjuaga. Para todo tipo de piel, especialmente grasa o con poros dilatados. Ingredientes claves: Hamamelis, corteza de sauce, raíz de escutelaria, pantenol, glicirricinato dipotásico.",
     "imagen": "img/skink/DR-ALTHEA24.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Hidratación Profunda",
@@ -6240,7 +6393,7 @@
     "categoria": "Sérum",
     "descripcion": "Sérum de alta concentración de niacinamida y zinc que unifica e ilumina la piel apagada o irregular, ayuda a reducir manchas, refinar la textura, regular el sebo y calmar la irritación. Textura ligera de rápida absorción, apta para todo tipo de piel, incluida la sensible. Ingredientes claves: niacinamida 15%, zinc PCA y complejo Melacut.",
     "imagen": "img/skink/DR-ALTHEA16.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -6248,9 +6401,9 @@
       "Manchas e Hiperpigmentación",
       "Piel Grasa y Poros"
     ],
-    "ficha": "img/fichas/DR-ALTHEA16.jpg",
+    "ficha": "img/fichas/DR-ALTHEA16.png",
     "mas_vendido": false,
-    "preventa": true
+    "preventa": false
   },
   {
     "id": "DR-ALTHEA25",
@@ -6373,13 +6526,13 @@
     ],
     "ficha": "img/fichas/DR-ALTHEA4.png",
     "video": "img/videos/DR-ALTHEA4.mp4",
-    "mas_vendido": true,
+    "mas_vendido": false,
     "preventa": false
   },
   {
     "id": "DR-ALTHEA26",
     "referencia": "DR-ALTHEA26",
-    "nombre": "Aqua Marine Deep Serum 30ml",
+    "nombre": "Aqua Marine Deep Serum",
     "marca": "DR-ALTHEA",
     "categoria": "Sérum",
     "descripcion": "Sérum ligero vegano de color azul natural que aporta hidratación profunda y duradera, apoya la barrera, calma la irritación y deja un acabado jugoso. Se absorbe rápido sin dejar sensación pegajosa. Para todo tipo de piel, incluso sensible o deshidratada. Ingredientes claves: Agua de bambú (70%), ácido hialurónico, pantenol, guaiazuleno, niacinamida, centella asiática, PDRN vegano.",
@@ -6403,7 +6556,7 @@
     "categoria": "Hidratación",
     "descripcion": "Es una crema gel hidratante coreana con una fórmula rica en extractos marinos, complejo avanzado de ácido hialurónico y agua de bambú. Su textura ligera tipo “water-cream” aporta hidratación profunda, calma la piel y fortalece la barrera sin dejar sensación grasosa. Ingredientes claves: Ácido hialurónico, pantenol, agua de bambusa, extracto de fruta. Aqua Marine Watery Cream (Crema acuosa)",
     "imagen": "img/skink/DR-ALTHEA17.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Hidratación Profunda"
@@ -6446,7 +6599,7 @@
       "Hidratación Profunda",
       "Piel Sensible y Calmante"
     ],
-    "ficha": "img/fichas/DR-ALTHEA19.jpg",
+    "ficha": "img/fichas/DR-ALTHEA19.png",
     "mas_vendido": false,
     "preventa": false
   },
@@ -6467,8 +6620,8 @@
     ],
     "ficha": "img/fichas/DR-ALTHEA1.png",
     "video": "img/videos/DR-ALTHEA1.mp4",
-    "mas_vendido": true,
-    "preventa": true
+    "mas_vendido": false,
+    "preventa": false
   },
   {
     "id": "DR-ALTHEA21",
@@ -6488,13 +6641,13 @@
     ],
     "ficha": "img/fichas/DR-ALTHEA21.png",
     "video": "img/videos/Dr-Althea21.mp4",
-    "mas_vendido": true,
+    "mas_vendido": false,
     "preventa": false
   },
   {
     "id": "DR-ALTHEA11",
     "referencia": "DR-ALTHEA11",
-    "nombre": "Aqua Glowing Sunscreen SPF50+ 45ml",
+    "nombre": "Aqua Glowing Sunscreen 45ml",
     "marca": "DR-ALTHEA",
     "categoria": "Protección Solar",
     "descripcion": "es un protector solar hidratante con SPF50+ PA++++, diseñado para brindar una protección eficaz contra los rayos UV mientras deja la piel con un acabado luminoso y saludable. Su fórmula tipo esencia es ligera, se absorbe rápidamente y proporciona un efecto glow natural. Ingredientes claves: Extracto de flor de loto, niacinamida, ácido hialurónico, adenosina.",
@@ -6515,7 +6668,7 @@
   {
     "id": "DR-ALTHEA12",
     "referencia": "DR-ALTHEA12",
-    "nombre": "Green Tea Fresh Sunscreen SPF50+ 45ml",
+    "nombre": "Green Tea Fresh Sunscreen 45ml",
     "marca": "DR-ALTHEA",
     "categoria": "Protección Solar",
     "descripcion": "es un protector solar ligero y refrescante que ofrece una alta protección solar con SPF50+ PA++++. Enriquecido con extracto de té verde, ayuda a calmar la piel y controlar el exceso de sebo, lo que lo convierte en una excelente opción para pieles grasas o con tendencia al acné. Ingredientes claves: Extracto de centella asiática, Extracto té verde, niacinamida, adenosina. Green Tea Fresh Sunscreen (Protector solar té verde)",
@@ -6581,7 +6734,7 @@
     "categoria": "Bruma",
     "descripcion": "Sérum en spray bifásico de base oleosa que hidrata y deja un acabado luminoso. Se puede usar antes o después del maquillaje para ayudar a que no se cuartee. Dermatológicamente probado y no comedogénico. Ingredientes claves: Trufa blanca con vitamina E, mezcla de 8 aceites (aguacate, girasol, soya), niacinamida, ácido hialurónico, adenosina.",
     "imagen": "img/skink/D-ALBA3.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Manchas e Hiperpigmentación"
@@ -6594,12 +6747,12 @@
   {
     "id": "D-ALBA4",
     "referencia": "D-ALBA4",
-    "nombre": "Waterfull Tone-Up Sun Cream SPF50+ 50ml",
+    "nombre": "Waterfull Tone-Up Sun Cream 50ml",
     "marca": "D'ALBA",
     "categoria": "Protección Solar",
     "descripcion": "Protector solar SPF50+ PA++++ con tono verde que neutraliza el enrojecimiento y aporta luminosidad; también sirve como prebase de maquillaje. Textura ligera, no grasosa ni pegajosa, sin residuo blanco. Vegano. Ingredientes claves: Trufa blanca con vitamina E, centella asiática, niacinamida, agua de árbol de té, ácido hialurónico, dióxido de titanio.",
     "imagen": "img/skink/D-ALBA4.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Hidratación Profunda",
@@ -6613,12 +6766,12 @@
   {
     "id": "D-ALBA5",
     "referencia": "D-ALBA5",
-    "nombre": "Vita Toning Capsule Cream 55ml",
+    "nombre": "Vita Toning Capsule Cream 55g",
     "marca": "D'ALBA",
     "categoria": "Hidratación",
     "descripcion": "Crema ligera de rápida absorción y no grasosa que aporta luminosidad, hidrata en profundidad, unifica el tono y apoya la elasticidad, con un suave aroma cítrico. Apta para todo tipo de piel, incluso sensible. Ingredientes claves: Trufa blanca italiana, vitamina C, glutatión, cápsulas de vitaminas E y K con ceramidas veganas, espino amarillo, niacinamida.",
     "imagen": "img/skink/D-ALBA5.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Hidratación Profunda",
@@ -6634,10 +6787,10 @@
     "referencia": "D-ALBA8",
     "nombre": "White Truffle Double Serum and Cream 70g",
     "marca": "D'ALBA",
-    "categoria": "Sérum",
+    "categoria": "Hidratación",
     "descripcion": "Producto facial vegano 2 en 1 con un sérum acuoso que hidrata y calma y una crema intensa que nutre y reafirma. Se pueden usar juntos o por separado para ajustar la consistencia a lo que la piel necesita cada día. No comedogénico, para todo tipo de piel. Ingredientes claves: Trufa blanca del Piamonte con vitamina E, ceramida NP, centella asiática, pantenol, colágeno vegano.",
     "imagen": "img/skink/D-ALBA8.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -6832,7 +6985,7 @@
   {
     "id": "COSRX1",
     "referencia": "COSRX1",
-    "nombre": "Advanced Snail 92 All In One Cream 100ml",
+    "nombre": "Advanced Snail 92 All In One Cream 100g",
     "marca": "COSRX",
     "categoria": "Hidratación",
     "descripcion": "Crema en gel ligera para todo tipo de piel, especialmente sensible o seca, que ayuda a reparar la barrera estresada, mejorar la elasticidad, hidratar en profundidad, calmar el enrojecimiento y suavizar la textura. Ingredientes claves: filtrado de secreción de caracol 92%, ácido hialurónico, betaína, alantoína, pantenol y adenosina.",
@@ -6905,12 +7058,12 @@
   {
     "id": "COSRX3",
     "referencia": "COSRX3",
-    "nombre": "Aloe Soothing Sun Cream SPF50+ 50ml",
+    "nombre": "Aloe Soothing Sun Cream 50ml",
     "marca": "COSRX",
     "categoria": "Protección Solar",
     "descripcion": "Protector solar híbrido físico y químico ofrece protección solar de SPF50+ PA+++ junto con beneficios hidratantes y calmantes con ingredientes como extracto de hoja de aloe y glicerina. En una textura de crema ligera, la fórmula se absorbe rápidamente en la piel sin dejar un acabado grasoso o blanco. Ingredientes claves: Extracto de hoja de aloe, ácido esteárico, ácido sulfónico.",
     "imagen": "img/skink/COSRX3.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Hidratación Profunda",
@@ -6948,7 +7101,7 @@
     "categoria": "Capilar",
     "descripcion": "Un tratamiento de salón diseñado para reparar instantáneamente todo tipo de cabello dañado. Rellena los enlaces rotos y cubre el cabello con aceites vegetales para retener la humedad. Su textura sedosa en crema se absorbe rápidamente dejando el cabello suave, brillante y sin encrespamiento. Ingredientes claves: Colágeno, aminoácidos, péptidos, biotina, pantenol, niacinamida.",
     "imagen": "img/skink/COSRX9.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -6968,7 +7121,7 @@
     "categoria": "Capilar",
     "descripcion": "Sérum de aceite capilar ligero que fortalece y sella las hebras dañadas, controla el frizz y aporta brillo y suavidad sin dejar residuo. Se aplica de medios a puntas sobre el cabello húmedo o seco; para cualquier nivel de daño, incluso químico. Ingredientes claves: PEPTIDE-132 (tripéptido-132), vitamina E, aceites de oliva, argán, camelia, jojoba, salvado de arroz, macadamia y semilla de uva.",
     "imagen": "img/skink/COSRX7.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -6983,7 +7136,7 @@
   {
     "id": "VT-COS1",
     "referencia": "VT-COS1",
-    "nombre": "Reedle Shot 100 50ml",
+    "nombre": "Reedle Shot 100",
     "marca": "VT COSMETICS",
     "categoria": "Sérum",
     "descripcion": "VT Cosmetics Reedle Shot 100 es una ampolla de cuidado de la piel de última generación con pequeñas microagujas que penetran profundamente en la piel para exfoliar suavemente, minimizar los poros y mejorar la textura de la piel para una tez más suave y saludable. Ingredientes claves: Niacinamida, semilla de macadamia, ácido madecásico, extracto de centella.",
@@ -7002,7 +7155,7 @@
   {
     "id": "VT-COS3",
     "referencia": "VT-COS3",
-    "nombre": "Reedle Shot 700 50ml",
+    "nombre": "Reedle Shot 700",
     "marca": "VT COSMETICS",
     "categoria": "Sérum",
     "descripcion": "Tratamiento nocturno en crema blanca de la línea Reedle Shot, con función iluminadora y de mejora de arrugas, pensado como cuidado especial semanal (una vez cada 7 días). Si se siente muy intenso, se puede mezclar con la rutina habitual o aplicar solo en zonas puntuales y calmar con una crema de cica. Ingredientes claves: Niacinamida, centella asiática, adenosina, extracto de propóleo, elastina hidrolizada, ceramida NP, hialuronato de sodio.",
@@ -7019,7 +7172,7 @@
   {
     "id": "VT-COS2",
     "referencia": "VT-COS2",
-    "nombre": "Reedle Shot 300 50ml",
+    "nombre": "Reedle Shot 300",
     "marca": "VT COSMETICS",
     "categoria": "Sérum",
     "descripcion": "Esencia blanca translúcida de la línea Reedle Shot, con función iluminadora y de mejora de arrugas, pensada como cuidado intensivo en ciclos de 3 días. Se aplica de noche sobre la piel limpia presionando con los dedos y se sigue con un hidratante. Para todo tipo de piel; hacer prueba de parche si la piel es sensible y usar protector solar. Ingredientes claves: Niacinamida, adenosina, centella asiática, extracto de propóleo, hialuronato de sodio, aceite de macadamia.",
@@ -7037,7 +7190,7 @@
   {
     "id": "VT-COS8",
     "referencia": "VT-COS8",
-    "nombre": "Reedle Shot 1000 50ml",
+    "nombre": "Reedle Shot 1000",
     "marca": "VT COSMETICS",
     "categoria": "Sérum",
     "descripcion": "Tratamiento intensivo localizado en crema blanca, el nivel más fuerte de la línea Reedle Shot, con función iluminadora y de mejora de arrugas. Se usa de noche sobre las zonas a tratar, ajustando la frecuencia según la tolerancia de la piel; si se siente muy fuerte, mezclarlo con la rutina habitual o aplicarlo solo en zonas puntuales. Hacer prueba de parche en piel sensible. Ingredientes claves: Niacinamida, adenosina, centella asiática, extracto de ginseng, propóleo, oro, elastina hidrolizada, ceramida NP.",
@@ -7056,7 +7209,7 @@
   {
     "id": "VT-COS9",
     "referencia": "VT-COS9",
-    "nombre": "Collagen Reedle Shot 100 50ml",
+    "nombre": "Collagen Reedle Shot 100",
     "marca": "VT COSMETICS",
     "categoria": "Sérum",
     "descripcion": "Este Collagen Reedle Shot 100 ayuda a estimular y tensar tu piel. El delicado diseño del Cica Reedle de tamaño micro facilita la absorción de la piel y despierta la condición de la piel para restaurar la piel sana. Infundido con ingredientes reafirmantes para la piel. Ingredientes claves: Vitamina E, Colágeno, proteína de leche, centella asiática, ácido hialurónico.",
@@ -7073,7 +7226,7 @@
   {
     "id": "VT-COS10",
     "referencia": "VT-COS10",
-    "nombre": "Collagen Reedle Shot 300 50ml",
+    "nombre": "Collagen Reedle Shot 300",
     "marca": "VT COSMETICS",
     "categoria": "Sérum",
     "descripcion": "Esencia blanca translúcida y elástica de la línea Reedle Shot enfocada en firmeza, con función iluminadora y de mejora de arrugas. Se masajea sobre la piel limpia y se sigue con un hidratante. Para todo tipo de piel; hacer prueba de parche si la piel es sensible. Ingredientes claves: Niacinamida, adenosina, hialuronato de sodio, agua de colágeno, centella asiática, extracto de propóleo, proteína de leche.",
@@ -7091,7 +7244,7 @@
   {
     "id": "VT-COS11",
     "referencia": "VT-COS11",
-    "nombre": "Hydrop Reedle Shot 100 50ml",
+    "nombre": "Hydrop Reedle Shot 100HL",
     "marca": "VT COSMETICS",
     "categoria": "Sérum",
     "descripcion": "Devuelve la vida a tu piel con Hydrop Reedle Shot 100 de VT, un tratamiento intensamente hidratante que empapa la piel de humedad a la vez que fortalece su barrera para una luminosidad duradera. Esta fórmula abre las vías de absorción de la piel, asegurando que cada gota de hidratación penetre profundamente en la piel. Ingredientes claves: Hialuronato de sodio, niacinamida, extracto de berenjena, centella asiática, cúrcuma.",
@@ -7110,7 +7263,7 @@
   {
     "id": "VT-COS19",
     "referencia": "VT-COS19",
-    "nombre": "Hydrop Reedle Shot 300 50ml",
+    "nombre": "Hydrop Reedle Shot 300HL",
     "marca": "VT COSMETICS",
     "categoria": "Sérum",
     "descripcion": "Esencia hidratante de la línea Hydrop Reedle Shot, versión 300HL, que ofrece una hidratación más densa que la 100HL con acabado limpio. Combina ácido hialurónico de bajo peso molecular con micro Cica Reedle que favorece la absorción, para una piel jugosa y menos reseca o descamada. Textura de esencia azul cielo; se aplica después de la limpieza con masajes circulares. Ingredientes claves: ácido hialurónico, ectoína, glucósido de glicerilo, centella asiática, niacinamida y adenosina.",
@@ -7129,7 +7282,7 @@
   {
     "id": "VT-COS20",
     "referencia": "VT-COS20",
-    "nombre": "Hydrop Reedle Shot 700 50ml",
+    "nombre": "Hydrop Reedle Shot 700HL",
     "marca": "VT COSMETICS",
     "categoria": "Sérum",
     "descripcion": "Esencia hidratante de la línea Hydrop Reedle Shot, versión 700HL, la más intensa: además de hidratar forma una barrera que sella la humedad para un acabado jugoso. Combina ácido hialurónico de bajo peso molecular con micro Cica Reedle que favorece la absorción. Textura de esencia azul cielo; se aplica después de la limpieza con masajes circulares. Ingredientes claves: ácido hialurónico, ectoína, escualano, pantenol, centella asiática, niacinamida y adenosina.",
@@ -7147,7 +7300,7 @@
   {
     "id": "VT-COS12",
     "referencia": "VT-COS12",
-    "nombre": "Pro Cica Reedle Shot 100 50ml",
+    "nombre": "Pro Cica Reedle Shot 100",
     "marca": "VT COSMETICS",
     "categoria": "Sérum",
     "descripcion": "Esencia blanca translúcida de la línea Reedle Shot con enfoque calmante, con función iluminadora y de mejora de arrugas. Se masajea sobre la piel limpia y se sigue con un hidratante. Para todo tipo de piel; hacer prueba de parche si la piel es sensible. Ingredientes claves: Niacinamida, adenosina, hialuronato de sodio, centella asiática, betaglucano, árbol de té, alantoína, ceramida NP.",
@@ -7165,7 +7318,7 @@
   {
     "id": "VT-COS13",
     "referencia": "VT-COS13",
-    "nombre": "Pro Cica Reedle Shot 300 50ml",
+    "nombre": "Pro Cica Reedle Shot 300",
     "marca": "VT COSMETICS",
     "categoria": "Sérum",
     "descripcion": "Esencia blanca translúcida de la línea Reedle Shot con enfoque calmante, en una intensidad mayor que la versión 100, con función iluminadora y de mejora de arrugas. Se masajea sobre la piel limpia y se sigue con un hidratante. Hacer prueba de parche si la piel es sensible y no aplicar sobre heridas. Ingredientes claves: Niacinamida, adenosina, hialuronato de sodio, centella asiática, árbol de té, alantoína, betaglucano, ceramida NP.",
@@ -7182,7 +7335,7 @@
   {
     "id": "VT-COS14",
     "referencia": "VT-COS14",
-    "nombre": "Pro Cica Reedle Shot 700 50ml",
+    "nombre": "Vita-Light Reedle Shot 100",
     "marca": "VT COSMETICS",
     "categoria": "Sérum",
     "descripcion": "Esencia amarillo pálido con cápsulas vitamínicas naranjas de la línea Reedle Shot, con función iluminadora y de mejora de arrugas. Se masajea sobre la piel limpia y se sigue con un hidratante. Para todo tipo de piel; hacer prueba de parche si la piel es sensible y usar protector solar. Ingredientes claves: Niacinamida, adenosina, vitamina C, vitamina E, astaxantina, glutatión, espino amarillo, centella asiática.",
@@ -7200,7 +7353,7 @@
   {
     "id": "VT-COS15",
     "referencia": "VT-COS15",
-    "nombre": "Pro Cica Reedle Shot 1000 50ml",
+    "nombre": "Vita-Light Reedle Shot 300",
     "marca": "VT COSMETICS",
     "categoria": "Sérum",
     "descripcion": "",
@@ -7217,10 +7370,10 @@
   {
     "id": "VT-COS5",
     "referencia": "VT-COS5",
-    "nombre": "Cica Reedle Shot 100 50ml",
+    "nombre": "Red Booster Reedle Shot 100",
     "marca": "VT COSMETICS",
     "categoria": "Sérum",
-    "descripcion": "VT Cosmetics Reedle Shot 100 es una ampolla de cuidado de la piel de última generación con pequeñas microagujas que penetran profundamente en la piel para exfoliar suavemente, minimizar los poros y mejorar la textura de la piel para una tez más suave y saludable. Ingredientes claves: Niacinamida, semilla de macadamia, ácido madecásico, extracto de centella.",
+    "descripcion": "",
     "imagen": "img/skink/VT-COS5.webp",
     "agotado": true,
     "nuevo": false,
@@ -7235,7 +7388,7 @@
   {
     "id": "VT-COS6",
     "referencia": "VT-COS6",
-    "nombre": "Cica Reedle Shot 300 50ml",
+    "nombre": "Red Booster Reedle Shot 300",
     "marca": "VT COSMETICS",
     "categoria": "Sérum",
     "descripcion": "Proporciona un cuidado denso y slow-aging con energía roja vibrante para una piel firme y radiante. Ayuda a darle brillo a la piel y mejorar la elasticidad y claridad de la piel. La sinergia potenciadora con pantenol, arbutin, tocopherol y ceramida NP ayuda a crear un cutis firme y resistente. Ingredientes claves: Niacinamida, ceramida, pantenol, ácido asiático, extracto de cacao, moringa.",
@@ -7255,10 +7408,10 @@
   {
     "id": "VT-COS21",
     "referencia": "VT-COS21",
-    "nombre": "Cica Reedle Shot 700 50ml",
+    "nombre": "Reti-A Reedle Shot 300",
     "marca": "VT COSMETICS",
     "categoria": "Sérum",
-    "descripcion": "Tratamiento nocturno en crema blanca de la línea Reedle Shot, con función iluminadora y de mejora de arrugas, pensado como cuidado especial semanal (una vez cada 7 días). Si se siente muy intenso, se puede mezclar con la rutina habitual o aplicar solo en zonas puntuales y calmar con una crema de cica. Ingredientes claves: Niacinamida, centella asiática, adenosina, extracto de propóleo, elastina hidrolizada, ceramida NP, hialuronato de sodio.",
+    "descripcion": "",
     "imagen": "img/skink/VT-COS21.webp",
     "agotado": true,
     "nuevo": false,
@@ -7272,10 +7425,10 @@
   {
     "id": "VT-COS22",
     "referencia": "VT-COS22",
-    "nombre": "Cica Reedle Shot 1000 50ml",
+    "nombre": "Reti-A Reedle Shot 700",
     "marca": "VT COSMETICS",
     "categoria": "Sérum",
-    "descripcion": "Tratamiento intensivo localizado en crema blanca, el nivel más fuerte de la línea Reedle Shot, con función iluminadora y de mejora de arrugas. Se usa de noche una vez cada 7 días; si se siente muy fuerte, mezclarlo con la rutina habitual o aplicarlo solo en zonas puntuales. Hacer prueba de parche en piel sensible. Ingredientes claves: Niacinamida, adenosina, centella asiática, extracto de ginseng rojo, propóleo, oro, elastina hidrolizada, ceramida NP.",
+    "descripcion": "",
     "imagen": "img/skink/VT-COS22.webp",
     "agotado": true,
     "nuevo": false,
@@ -7351,9 +7504,9 @@
   {
     "id": "VT-COS7",
     "referencia": "VT-COS7",
-    "nombre": "Reedle Shot Serum Pro 30ml",
+    "nombre": "PDRN Capsule Cream 100 50ml",
     "marca": "VT COSMETICS",
-    "categoria": "Sérum",
+    "categoria": "Hidratación",
     "descripcion": "",
     "imagen": "img/skink/VT-COS7.webp",
     "agotado": true,
@@ -7371,10 +7524,10 @@
   {
     "id": "VT-COS4",
     "referencia": "VT-COS4",
-    "nombre": "Cica Daily Soothing Mask 1 unidad",
+    "nombre": "Mild Reedle Shot 50 2-Step Mask",
     "marca": "VT COSMETICS",
     "categoria": "Mascarillas",
-    "descripcion": "Mascarilla en tela empapada en una ampolla no pegajosa que calma la piel irritada, suaviza la textura irregular e hidrata. Su lámina delgada se adhiere muy bien al rostro; se deja actuar de 15 a 20 minutos y, si se refrigera antes, potencia su efecto calmante. Ingredientes claves: extracto de centella asiática, madecasósido, asiaticósido, extracto de propóleo, extracto de miel e hialuronato de sodio.",
+    "descripcion": "",
     "imagen": "img/skink/VT-COS4.webp",
     "agotado": true,
     "nuevo": false,
@@ -7406,7 +7559,7 @@
   {
     "id": "APLB-01",
     "referencia": "APLB-01",
-    "nombre": "Collagen EGF Peptide E Beauty Tablet 30 unidades",
+    "nombre": "Collagen EGF Peptide E Beauty Tablet",
     "marca": "APLB",
     "categoria": "Vitaminas",
     "descripcion": "Suplemento de belleza para una piel firme, luminosa e intensamente hidratada desde el interior. Un suplemento oral que actúa desde adentro para mejorar la elasticidad, firmeza e hidratación de la piel, mientras combate los signos de envejecimiento y fatiga cutánea. Ingredientes claves: Zinc, colágeno hidrolizado, vitamina D, B Y E, péptidos, ceramidas.",
@@ -7420,7 +7573,7 @@
   {
     "id": "APLB-02",
     "referencia": "APLB-02",
-    "nombre": "Glutathione Niacinamide Beauty Tablet 30 unidades",
+    "nombre": "Glutathione Niacinamide Beauty Tablet",
     "marca": "APLB",
     "categoria": "Vitaminas",
     "descripcion": "Estas tabletas de belleza que contienen extracto de levadura L-glutatión y niacinamida para mejorar la elasticidad de la piel e iluminar su luminosidad. Estas tabletas de belleza respaldan diversas funciones corporales, como ayudar a estimular el metabolismo y la regeneración del sistema inmunológico celular. Ingredientes claves: vitaminas B2, B6, D3 y E, aceite de palma, niacinamida.",
@@ -7434,7 +7587,7 @@
   {
     "id": "APLB-03",
     "referencia": "APLB-03",
-    "nombre": "Glutathione Niacinamide Sheet Mask 35g",
+    "nombre": "Glutathione Niacinamide Sheet Mask",
     "marca": "APLB",
     "categoria": "Mascarillas",
     "descripcion": "Mascarilla en tela hidratante para todo tipo de piel, incluida la sensible, que hidrata la piel seca, unifica el tono, ilumina, ayuda con la pigmentación y calma la irritación. Se deja de 15 a 20 minutos y se masajea la esencia restante. Ingredientes claves: glutatión, niacinamida, centella asiática, ácido hialurónico, betaglucano, escualano y colágeno.",
@@ -7454,7 +7607,7 @@
   {
     "id": "APLB-04",
     "referencia": "APLB-04",
-    "nombre": "Hyaluronic Acid Ceramide Beauty Tablet 30 unidades",
+    "nombre": "Hyaluronic Acid Ceramide Beauty Tablet",
     "marca": "APLB",
     "categoria": "Vitaminas",
     "descripcion": "Suplemento de belleza formulado para mejorar la hidratación, elasticidad y resistencia cutánea. Una combinación precisa de ácido hialurónico, ceramidas y antioxidantes que trabajan en sinergia para mantener tu piel sana, jugosa y protegida a largo plazo. Ingredientes claves: Vitaminas B2, B6, D y E, zinc, selenio, ceramidas.",
@@ -7468,7 +7621,7 @@
   {
     "id": "APLB-05",
     "referencia": "APLB-05",
-    "nombre": "Retinol Vitamin C Vitamin E Beauty Tablet 30 unidades",
+    "nombre": "Retinol Vitamin C Vitamin E Beauty Tablet",
     "marca": "APLB",
     "categoria": "Vitaminas",
     "descripcion": "Suplemento oral en tabletas (30 tabletas de 500 mg) para el cuidado de la piel desde adentro: apoya una piel con apariencia más joven, luminosa y uniforme, con protección antioxidante. Tomar 1 tableta al día con agua, preferiblemente con una comida. Ingredientes claves: Retinol (vitamina A), vitamina C, vitamina E, zinc, selenio.",
@@ -7482,7 +7635,7 @@
   {
     "id": "APLB-06",
     "referencia": "APLB-06",
-    "nombre": "Retinol Vitamin C Vitamin E Sheet Mask 35g",
+    "nombre": "Retinol Vitamin C Vitamin E Sheet Mask",
     "marca": "APLB",
     "categoria": "Mascarillas",
     "descripcion": "Una mascarilla facial que contiene retinol, vitamina C y vitamina E para revitalizar la piel apagada. Enriquecida con extracto de centella asiática para calmar e hidratar la piel irritada. Ingredientes claves: Extracto de centella, té verde, extracto de fruta, colágeno, vitamina C.",
@@ -7500,7 +7653,7 @@
   {
     "id": "APLB-07",
     "referencia": "APLB-07",
-    "nombre": "Tranexamic Acid Niacinamide Sheet Mask 10 unidades",
+    "nombre": "Tranexamic Acid Niacinamide Sheet Mask",
     "marca": "APLB",
     "categoria": "Mascarillas",
     "descripcion": "Mascarilla en tela iluminadora que ayuda a atenuar la apariencia de las manchas, unificar el tono y calmar el enrojecimiento, mientras hidrata. Ingredientes claves: Ácido tranexámico, niacinamida, hialuronato de sodio, agua de centella asiática.",
@@ -7524,7 +7677,7 @@
     "categoria": "Sérum",
     "descripcion": "Producto diseñado para penetrar directamente los poros y mejorar la absorción, proporciona retinal profundamente en la piel para atacar las arrugas y los poros dilatados, promoviendo una piel más suave y firme. Ingredientes claves: Vitamina A, péptidos, niacinamida, ácido ascórbico, pantenol.",
     "imagen": "img/skink/CELI-01.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -7566,7 +7719,7 @@
     "categoria": "Sérum",
     "descripcion": "Ampolla ligera de rápida absorción, sin residuo, que ilumina el tono, calma, suaviza la textura áspera e hidrata en profundidad, además de apoyar la barrera y la elasticidad. Para todo tipo de piel. Ingredientes claves: Extracto de noni (71,77%), hialuronato de sodio, alantoína, adenosina.",
     "imagen": "img/skink/CELI-03.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -7617,7 +7770,7 @@
   {
     "id": "CELI-06",
     "referencia": "CELI-06",
-    "nombre": "Heart Pink Tone Up Sun Cream SPF50+ 40ml",
+    "nombre": "Heart Pink Tone Up Sun Cream 40ml",
     "marca": "CELIMAX",
     "categoria": "Protección Solar",
     "descripcion": "Protector solar SPF50+ PA++++ con efecto tone-up rosado que ilumina y unifica el tono mientras hidrata. Textura ligera y suave con acabado luminoso. Hipoalergénico, apto para todo tipo de piel, incluso sensible. Ingredientes claves: Dióxido de titanio, 10 tipos de ácido hialurónico, niacinamida, hoja de corazón, adenosina, pantenol.",
@@ -7678,7 +7831,7 @@
     "categoria": "Sérum",
     "descripcion": "Sérum iluminador que ayuda a reducir la apariencia de manchas e imperfecciones limitando la producción de melanina, y a minimizar los poros oscuros y dilatados. Se absorbe rápido sin hacer bolitas ni dejar sensación pegajosa; sin fragancia y apto para todo tipo de piel. Ingredientes claves: ácido tranexámico 3%, niacinamida 5%, Melazero V2 1% y ácido hialurónico vegetal.",
     "imagen": "img/skink/CELI-09.jpg",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Acné",
@@ -7711,7 +7864,7 @@
   {
     "id": "ELI-01",
     "referencia": "ELI-01",
-    "nombre": "Black Charcoal Honey Deep Power Ringer Mask 15ml",
+    "nombre": "Black Charcoal Honey Deep Power Ringer Mask Pack 1 unidad",
     "marca": "ELIZAVECCA",
     "categoria": "Mascarillas",
     "descripcion": "La máscara de celulosa ayuda a captar más nutrientes y humedad. Se adhiere estrechamente a la piel para aportar los nutrientes de forma eficaz. Ingredientes claves: Miel, carbón activado.",
@@ -7727,10 +7880,10 @@
   {
     "id": "ELI-02",
     "referencia": "ELI-02",
-    "nombre": "Honey Deep Power Ringer Mask 30g",
+    "nombre": "Centella Deep Power Ringer Mask Pack 1 unidad",
     "marca": "ELIZAVECCA",
     "categoria": "Mascarillas",
-    "descripcion": "Mascarilla en tela de celulosa de alta densidad y textura sedosa, empapada en esencia, que se adhiere bien al rostro para aportar nutrientes e hidratación. Se deja de 15 a 20 minutos después del tónico y se masajea la esencia restante. Ingrediente clave: miel.",
+    "descripcion": "Mascarilla en tela de celulosa de alta densidad y textura sedosa, empapada en esencia, que calma la irritación y apoya la barrera de la piel frente al estrés ambiental. Se deja de 15 a 20 minutos después del tónico y se masajea la esencia restante. Ingrediente clave: extracto de centella asiática.",
     "imagen": "img/skink/ELI-02.webp",
     "agotado": true,
     "nuevo": false,
@@ -7744,10 +7897,10 @@
   {
     "id": "ELI-03",
     "referencia": "ELI-03",
-    "nombre": "Hyaluronic Acid Water Deep Power Ringer Mask",
+    "nombre": "Honey Deep Power Ringer Mask Pack 1 unidad",
     "marca": "ELIZAVECCA",
     "categoria": "Mascarillas",
-    "descripcion": "Mascarilla en tela de celulosa de alta densidad y textura sedosa, empapada en esencia, que retiene la humedad en la piel para dejarla hidratada y rellena. Se deja de 15 a 20 minutos después del tónico y se masajea la esencia restante. Ingrediente clave: ácido hialurónico.",
+    "descripcion": "Mascarilla en tela de celulosa de alta densidad y textura sedosa, empapada en esencia, que se adhiere bien al rostro para aportar nutrientes e hidratación. Se deja de 15 a 20 minutos después del tónico y se masajea la esencia restante. Ingrediente clave: miel.",
     "imagen": "img/skink/ELI-03.jpg",
     "agotado": true,
     "nuevo": false,
@@ -7762,10 +7915,10 @@
   {
     "id": "ELI-04",
     "referencia": "ELI-04",
-    "nombre": "Centella Deep Power Ringer Mask",
+    "nombre": "Hyaluronic Acid Water Deep Power Ringer Mask Pack 1 unidad",
     "marca": "ELIZAVECCA",
     "categoria": "Mascarillas",
-    "descripcion": "Mascarilla en tela de celulosa de alta densidad y textura sedosa, empapada en esencia, que calma la irritación y apoya la barrera de la piel frente al estrés ambiental. Se deja de 15 a 20 minutos después del tónico y se masajea la esencia restante. Ingrediente clave: extracto de centella asiática.",
+    "descripcion": "Mascarilla en tela de celulosa de alta densidad y textura sedosa, empapada en esencia, que retiene la humedad en la piel para dejarla hidratada y rellena. Se deja de 15 a 20 minutos después del tónico y se masajea la esencia restante. Ingrediente clave: ácido hialurónico.",
     "imagen": "img/skink/ELI-04.jpg",
     "agotado": true,
     "nuevo": false,
@@ -7779,10 +7932,10 @@
   {
     "id": "ELI-05",
     "referencia": "ELI-05",
-    "nombre": "Red Ginseng Deep Power Ringer Mask 30g",
+    "nombre": "Milk Deep Power Ringer Mask Pack 1 unidad",
     "marca": "ELIZAVECCA",
     "categoria": "Mascarillas",
-    "descripcion": "Mascarilla en tela de celulosa de alta densidad y textura sedosa, empapada en esencia, que se adhiere bien al rostro para aportar nutrientes e hidratación. Se deja de 15 a 20 minutos después del tónico y se masajea la esencia restante. Ingrediente clave: ginseng rojo.",
+    "descripcion": "Mascarilla en tela de celulosa de alta densidad y textura sedosa, empapada en esencia, que se adhiere bien al rostro para aportar nutrientes e hidratación. Se deja de 15 a 20 minutos después del tónico y se masajea la esencia restante. Ingrediente clave: leche.",
     "imagen": "img/skink/ELI-05.jpg",
     "agotado": true,
     "nuevo": false,
@@ -7796,10 +7949,10 @@
   {
     "id": "ELI-06",
     "referencia": "ELI-06",
-    "nombre": "Tea Tree Deep Power Ringer Mask 30g",
+    "nombre": "Red Ginseng Deep Power Ringer Mask Pack 1 unidad",
     "marca": "ELIZAVECCA",
     "categoria": "Mascarillas",
-    "descripcion": "Mascarilla en tela de celulosa de alta densidad y textura sedosa, empapada en esencia, que se adhiere bien al rostro para aportar nutrientes e hidratación. Se deja de 15 a 20 minutos después del tónico y se masajea la esencia restante. Ingrediente clave: árbol de té.",
+    "descripcion": "Mascarilla en tela de celulosa de alta densidad y textura sedosa, empapada en esencia, que se adhiere bien al rostro para aportar nutrientes e hidratación. Se deja de 15 a 20 minutos después del tónico y se masajea la esencia restante. Ingrediente clave: ginseng rojo.",
     "imagen": "img/skink/ELI-06.jpg",
     "agotado": true,
     "nuevo": false,
@@ -7813,10 +7966,10 @@
   {
     "id": "ELI-07",
     "referencia": "ELI-07",
-    "nombre": "Milk Deep Power Ringer Mask 30g",
+    "nombre": "Tea Tree Deep Power Ringer Mask Pack 1 unidad",
     "marca": "ELIZAVECCA",
     "categoria": "Mascarillas",
-    "descripcion": "Mascarilla en tela de celulosa de alta densidad y textura sedosa, empapada en esencia, que se adhiere bien al rostro para aportar nutrientes e hidratación. Se deja de 15 a 20 minutos después del tónico y se masajea la esencia restante. Ingrediente clave: leche.",
+    "descripcion": "Mascarilla en tela de celulosa de alta densidad y textura sedosa, empapada en esencia, que se adhiere bien al rostro para aportar nutrientes e hidratación. Se deja de 15 a 20 minutos después del tónico y se masajea la esencia restante. Ingrediente clave: árbol de té.",
     "imagen": "img/skink/ELI-07.jpg",
     "agotado": true,
     "nuevo": false,
@@ -7834,7 +7987,7 @@
     "categoria": "Capilar",
     "descripcion": "Tratamiento para el cabello seco, con ingredientes que son excelentes para las puntas abiertas. Logra transformar un cabello dañado y partido, en uno suave y sedoso. Ayuda a reconstruir el cabello para que se vea suave, brillante y sin frizz. Ingredientes claves: Colágeno, queratina, proteína de trigo, extracto de arroz.",
     "imagen": "img/skink/ELI-08.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -7872,10 +8025,10 @@
     "referencia": "ELI-10",
     "nombre": "Milky Piggy Collagen Coating Protein Ion Injection 50ml",
     "marca": "ELIZAVECCA",
-    "categoria": "Sérum",
+    "categoria": "Capilar",
     "descripcion": "Tratamiento capilar rápido y sencillo, con resultado tipo salón, para cabello encrespado y áspero. Ingredientes claves: colágeno y proteínas.",
     "imagen": "img/skink/ELI-10.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -7891,7 +8044,7 @@
   {
     "id": "ELI-11",
     "referencia": "ELI-11",
-    "nombre": "Collagen Coating Hair Muscle Shampoo 120ml",
+    "nombre": "Collagen Coating Hair Muscle Shampoo (CER-100) 500ml",
     "marca": "ELIZAVECCA",
     "categoria": "Capilar",
     "descripcion": "Champú para cabello dañado por tintes y permanentes frecuentes, que ayuda a hidratar, fortalecer y nutrir el cabello. Ingrediente clave: colágeno.",
@@ -7911,7 +8064,7 @@
   {
     "id": "KSEC-01",
     "referencia": "KSEC-01",
-    "nombre": "Seoul 1988 Cream: Snail Mucin 93% + Rice 100ml",
+    "nombre": "Seoul 1988 Cream: Snail Mucin 93% + Rice",
     "marca": "KSECRET",
     "categoria": "Hidratación",
     "descripcion": "Esta crema enriquecida con un 93% de Filtrado de Secreción de Caracol y Filtrado de Fermento de Arroz (Sake) proporciona una hidratación profunda, ilumina la piel y efectos calmantes y ayuda a reforzar la barrera cutánea. Ingredientes claves: Filtrado de arroz, filtrado de baba de caracol, pantenol.",
@@ -7929,9 +8082,9 @@
   {
     "id": "KSEC-02",
     "referencia": "KSEC-02",
-    "nombre": "Seoul 1988 Eye Cream: Retinal Liposome 4% + Fermented Bean 35g",
+    "nombre": "Seoul 1988 Eye Cream: Retinal Liposome 4% + Fermented Bean",
     "marca": "KSECRET",
-    "categoria": "Labial",
+    "categoria": "Contorno de Ojos",
     "descripcion": "Crema de ojos de noche con retinal liposomado que ayuda a suavizar líneas finas y patas de gallo, atenuar ojeras y pigmentación y dar firmeza, con menos irritación que los retinoides tradicionales. Textura sedosa, no grasosa y de rápida absorción; empezar 2 a 3 veces por semana y usar protector solar al día siguiente. Ingredientes claves: retinal liposomado 4%, extracto de soya fermentada, bakuchiol, vitamina C, vitamina E y péptidos.",
     "imagen": "img/skink/KSEC-02.webp",
     "agotado": true,
@@ -7951,9 +8104,9 @@
   {
     "id": "KSEC-03",
     "referencia": "KSEC-03",
-    "nombre": "Seoul 1988 Serum: Retinal Liposome 2% + Black Ginseng 30ml",
+    "nombre": "Seoul 1988 Serum: Retinal Liposome 2% + Black Ginseng",
     "marca": "KSECRET",
-    "categoria": "Labial",
+    "categoria": "Sérum",
     "descripcion": "Sérum antiedad que mejora la textura, la hidratación, las arrugas y la luminosidad de la piel. Textura suave de rápida absorción; se usa de noche, aumentando la frecuencia de forma gradual. Hacer prueba de parche y evitar en embarazo o lactancia. Ingredientes claves: retinal liposomado 2%, extracto de ginseng negro, bakuchiol, vitamina C, niacinamida y péptidos.",
     "imagen": "img/skink/KSEC-03.webp",
     "agotado": true,
@@ -7972,12 +8125,12 @@
   {
     "id": "KSEC-04",
     "referencia": "KSEC-04",
-    "nombre": "Essence Snail Mucin + Rice 100ml",
+    "nombre": "Essence Snail Mucin 97% + Rice 100ml",
     "marca": "KSECRET",
     "categoria": "Esencia",
     "descripcion": "Esencia ligera de rápida absorción que hidrata, protege de la resequedad y mejora la textura, dejando la piel más luminosa, rellena y uniforme. Se aplica después del tónico, mañana y/o noche. Para piel seca, normal o sensible. Ingredientes claves: Filtrado de baba de caracol (97%), extracto de arroz, fermento de arroz (sake).",
     "imagen": "img/skink/KSEC-04.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -7991,7 +8144,7 @@
   {
     "id": "KSEC-05",
     "referencia": "KSEC-05",
-    "nombre": "Seoul 1988 Boosting Ball: Collagen 100% 35mg",
+    "nombre": "Seoul 1988 Boosting Ball: Collagen 100%",
     "marca": "KSECRET",
     "categoria": "Sérum",
     "descripcion": "Bola liofilizada de colágeno que se disuelve en el sérum o la esencia antes de aplicarla en rostro y cuello (nunca directamente en seco sobre la piel). Ayuda con la firmeza, la elasticidad, la hidratación y la apariencia de líneas finas y opacidad. Uso nocturno, ideal para piel seca, madura o deshidratada. Ingredientes claves: Colágeno hidrolizado.",
@@ -8011,12 +8164,12 @@
   {
     "id": "KSEC-06",
     "referencia": "KSEC-06",
-    "nombre": "Seoul 1988 Sun: Pine Tree + Ceramide SPF50+ 30ml",
+    "nombre": "Seoul 1988 Sun: Pine Tree + Ceramide",
     "marca": "KSECRET",
     "categoria": "Protección Solar",
     "descripcion": "Protector solar químico SPF50+ PA++++ con filtros de nueva generación que protege contra rayos UVA y UVB. Textura ultraligera de rápida absorción con acabado luminoso y sin rastro blanco; apto para todo tipo de piel. Ingredientes claves: extracto de brote de pino, ceramida NP, ocho péptidos, niacinamida y vitamina E.",
     "imagen": "img/skink/KSEC-06.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -8055,7 +8208,7 @@
     "categoria": "Segunda Limpieza",
     "descripcion": "Limpiador de textura cremosa tipo mochi que forma una espuma suave con agua. Retira suciedad, grasa y residuos mientras calma la piel, ayuda a reducir el enrojecimiento visible y exfolia suavemente, cuidando la barrera de hidratación. Para piel sensible, seca, normal y todo tipo de piel. Ingredientes claves: Hoja de corazón, extracto de flor de caléndula, polvo de arroz, glicerina.",
     "imagen": "img/skink/AREN-02.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Manchas e Hiperpigmentación",
@@ -8238,7 +8391,7 @@
   {
     "id": "ELROEL-04",
     "referencia": "ELROEL-04",
-    "nombre": "Blanc Cover Cream Stick V200 Fair 13g",
+    "nombre": "Blanc Cover Cream Stick V200 Fair",
     "marca": "ELROEL",
     "categoria": "Maquillaje",
     "descripcion": "Innovador stick que combina la hidratación de una crema lifting con la cobertura de una base de maquillaje, adaptándose al tono de tu piel. Su práctico diseño incluye una brocha de alta calidad para una aplicación fácil y precisa. Ingredientes claves: Aceites florales, Vitamina C, PDRN de salmón, complejo de joyas.",
@@ -8256,7 +8409,7 @@
     "referencia": "KAHI-01",
     "nombre": "Wrinkle Bounce Multi Balm 9g",
     "marca": "KAHI",
-    "categoria": "Primera Limpieza",
+    "categoria": "Hidratación",
     "descripcion": "Bounce Multi Balm contiene ingredientes naturales de alta calidad que no dañan la piel. Con una combinación de aceites nutritivos y potentes antioxidantes, este bálsamo ayuda a que su piel esté suave, flexible y protegida de las agresiones externas. Ingredientes claves: Semilla de girasol, Manteca de Karité, aceite de manzana, arroz, cúrcuma, colágeno, ADN sódico.",
     "imagen": "img/skink/KAHI-01.webp",
     "agotado": false,
@@ -8265,7 +8418,7 @@
       "Anti-edad",
       "Piel Sensible y Calmante"
     ],
-    "ficha": "img/fichas/KAHI01.png",
+    "ficha": "img/fichas/KAHI-01.png",
     "video": "img/videos/KAHI-01.mp4",
     "mas_vendido": false,
     "preventa": false
@@ -8290,12 +8443,12 @@
   {
     "id": "MOEV-01",
     "referencia": "MOEV-01",
-    "nombre": "Hair Steamer Pro (Cepillo capilar inalámbrico con microvibración)",
+    "nombre": "Hair Steamer Pro",
     "marca": "MOEV",
     "categoria": "Capilar",
     "descripcion": "Cabello brillante con un solo uso: hidrata y nutre el cabello dañado, dejándolo suave, brillante y sin enredos. El suave masaje de microvibración ayuda a tonificar y revitalizar el cuero cabelludo sin irritarlo. Cepillo inalámbrico ligero y compacto, fácil de usar en cualquier momento y lugar.",
     "imagen": "img/skink/MOEV-01.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Capilar"
@@ -8311,7 +8464,7 @@
     "categoria": "Capilar",
     "descripcion": "Esencia de aceite capilar nutritivo enriquecida con extracto de manzana y biotina para mejorar la elasticidad y el grosor del cabello, promoviendo su crecimiento. Formulada sin siliconas ni sulfatos potencialmente dañinos. Ingredientes clave: semilla de uva, aceite de camellia, aceite de coco, aceite de manzana, aceite de oliva, semilla de soja.",
     "imagen": "img/skink/MOEV-02.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Capilar"
@@ -8375,7 +8528,7 @@
     "categoria": "Capilar",
     "descripcion": "Set mini con Annurcatin Shampoo (50 ml) y Annurcatin Treatment (50 g) que fortalece el cabello, calma el cuero cabelludo, mejora la elasticidad y el grosor, suaviza la cutícula y reduce el frizz. Sin siliconas. Ingredientes claves: complejo Annurcatin (manzana Annurca, 22 aminoácidos y biotina), procianidina B2, proteína de trigo, niacinamida y cafeína.",
     "imagen": "img/skink/MOEV-06.jpg",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Capilar"
@@ -8391,7 +8544,7 @@
     "categoria": "Contorno de Ojos",
     "descripcion": "Crema para el contorno de ojos, enriquecida con ingredientes iluminadores y revitalizantes como la adenosina y la niacinamida. La urea proporciona una hidratación constante. Ofrece un doble efecto: antiarrugas y lifting instantáneo para combatir los signos del envejecimiento. Ingredientes claves: Ácido cítrico, extracto de onagra, ácido hialurónico, ceramidas, ácido esteárico.",
     "imagen": "img/skink/NINE04.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -8425,7 +8578,7 @@
     "referencia": "NINE06",
     "nombre": "Molecule-Clear Salicylic Acid Serum 30ml",
     "marca": "NINE LESS",
-    "categoria": "Exfoliante",
+    "categoria": "Sérum",
     "descripcion": "Sérum exfoliante de uso diario, ligero y sin fragancia, que limpia los poros, retira el exceso de grasa y las células muertas, y suaviza la textura áspera mientras hidrata. Ideal para piel grasa o mixta con tendencia al acné, puntos negros y poros dilatados. Ingredientes claves: Ácido salicílico (0,15%), betaína, pantenol.",
     "imagen": "img/skink/NINE06.webp",
     "agotado": false,
@@ -8511,7 +8664,7 @@
     "categoria": "Hidratación",
     "descripcion": "Es una crema antiedad de cuidado intensivo formulada con una alta concentración de activos derivados de Centella Asiática. Patentados en una estructura de 3 capas para una absorción profunda y rápida, mientras una fórmula rica en proteínas ayuda a mejorar elasticidad, firmeza e hidratación de la piel. Ingredientes claves: Pantenol, niacinamida, centella asiática, ácido madecásico, aceite de jojoba, glicerina.",
     "imagen": "img/skink/CENTELLIAN24-01.webp",
-    "agotado": true,
+    "agotado": false,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -8519,7 +8672,7 @@
       "Manchas e Hiperpigmentación",
       "Piel Sensible y Calmante"
     ],
-    "mas_vendido": false,
+    "mas_vendido": true,
     "preventa": false
   },
   {
@@ -8552,7 +8705,7 @@
     "categoria": "Hidratación",
     "descripcion": "Crema antiedad ligera para rostro y cuello, de base acuosa y sensación fresca no pegajosa, ideal para clima cálido y húmedo. Hidrata, calma la irritación, apoya la barrera y ayuda a mejorar la elasticidad, las líneas finas y la opacidad. Para todo tipo de piel, especialmente grasa o mixta y sensible. Ingredientes claves: Madecasósido, asiaticósido, centella asiática, niacinamida, pantenol, ácido hialurónico, ceramida NP, adenosina.",
     "imagen": "img/skink/CENTELLIAN24-06.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -8574,7 +8727,7 @@
     "categoria": "Sérum",
     "descripcion": "Sérum para líneas finas, arrugas, falta de firmeza, piel apagada y deshidratada; ideal para piel seca, normal o madura. Ayuda a una piel visiblemente más lisa, hidratada y firme en frente, contorno de ojos, boca y cuello. Contiene retinol: usar de noche, empezando 2 a 3 veces por semana, sin combinar con otros retinoides ni peelings fuertes. Ingredientes claves: Hyper PDRN, Ribbon Collagen, retinol, elastina, niacinamida, ceramida NP y adenosina.",
     "imagen": "img/skink/CENTELLIAN24-07.webp",
-    "agotado": true,
+    "agotado": false,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -8590,7 +8743,7 @@
     "referencia": "CENTELLIAN24-08",
     "nombre": "Madeca Mela Capture Ampoule Capsule Cream 55ml",
     "marca": "CENTELLIAN24",
-    "categoria": "Sérum",
+    "categoria": "Hidratación",
     "descripcion": "Crema en gel rosado y elástico con cápsulas blancas de ampolla que se mezclan al aplicarla como último paso de la rutina. Ayuda a mejorar las manchas superficiales y profundas, a iluminar la piel apagada y a unificar el tono, mejorando la elasticidad. Ingredientes claves: Activos iluminadores, 6 tipos de péptidos, 6 tipos de colágeno, PDRN, 8 tipos de ácido hialurónico.",
     "imagen": "img/skink/CENTELLIAN24-08.webp",
     "agotado": false,
@@ -8683,7 +8836,7 @@
     "categoria": "Sérum",
     "descripcion": "Sérum altamente concentrado de textura acuosa que ayuda a controlar el exceso de sebo y los poros, para una piel de apariencia más lisa. Se absorbe rápido sin sensación pegajosa y cuenta con prueba de irritación en piel sensible. Ingredientes claves: niacinamida, ácido tranexámico, glutatión, ácido hialurónico y escualano.",
     "imagen": "img/skink/JUMI-05.jpg",
-    "agotado": true,
+    "agotado": false,
     "nuevo": false,
     "tipos_piel": [
       "Manchas e Hiperpigmentación"
@@ -8936,7 +9089,7 @@
   {
     "id": "DR-MELAXIN02",
     "referencia": "DR-MELAXIN02",
-    "nombre": "Tranexamic Acid 35.000ppm Niacinamide 35.000ppm Cream 50g",
+    "nombre": "Tranexamic Acid 35.000ppm Niacinamide 35.000ppm 50g",
     "marca": "DR. MELAXIN",
     "categoria": "Hidratación",
     "descripcion": "Crema de textura suave que trabaja manchas, hiperpigmentación y tono desigual mientras hidrata y apoya la barrera cutánea, apta para piel sensible. Se usa mañana y noche como último paso antes del protector solar. Ingredientes claves: Ácido tranexámico, niacinamida, manteca de karité, ceramida NP, pantenol, glutatión.",
@@ -8952,7 +9105,7 @@
   {
     "id": "DR-MELAXIN03",
     "referencia": "DR-MELAXIN03",
-    "nombre": "Peel Shot Exfoliating White Ampoule 80ml",
+    "nombre": "Peel Shot Exfoliating White Rice Ampoule 80ml",
     "marca": "DR. MELAXIN",
     "categoria": "Exfoliante",
     "descripcion": "Ampolla exfoliante de enjuague que exfolia e hidrata en un paso: retira células muertas, puntos negros e impurezas, refina los poros e ilumina. Se masajea sobre el rostro, se deja actuar y se enjuaga. Ingredientes claves: agua de salvado de arroz 64%, complejo Pentarice, ácidos AHA, BHA y PHA, niacinamida y extracto de arroz blanco.",
@@ -9011,7 +9164,7 @@
     "categoria": "Hidratación",
     "descripcion": "Crema hidratante facial de uso diario para todo tipo de piel que hidrata en profundidad dejando la piel más rellena y lisa, y ayuda a un tono más uniforme y luminoso, más firmeza y calma. Textura ligera de rápida absorción. Ingredientes claves: niacinamida, varios tipos de ácido hialurónico, colágeno hidrolizado, adenosina, centella asiática e ingredientes fermentados.",
     "imagen": "img/skink/NIDA-01.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": true,
     "tipos_piel": [
       "Hidratación Profunda",
@@ -9023,7 +9176,7 @@
   {
     "id": "NIDA-02",
     "referencia": "NIDA-02",
-    "nombre": "Revive Eye Cream for Face and Neck 40ml",
+    "nombre": "Revive Eye Cream for Face and Neck",
     "marca": "NIDA",
     "categoria": "Contorno de Ojos",
     "descripcion": "Crema antiedad para contorno de ojos y cuello, apta para todo tipo de piel, que ayuda a suavizar líneas finas, disminuir ojeras, iluminar y dar una apariencia más firme mientras hidrata. Textura rica pero ligera, de rápida absorción y sin sensación grasosa. Ingredientes claves: retinol, complejo de péptidos, bakuchiol, fermentado de lactobacillus, ácido hialurónico y niacinamida.",
@@ -9104,7 +9257,7 @@
     "ficha": "img/fichas/DR-ALTHEA27.png",
     "video": "img/videos/DR-ALTHEA27.mp4",
     "mas_vendido": true,
-    "preventa": true
+    "preventa": false
   },
   {
     "id": "JUMI-07",
@@ -9156,7 +9309,7 @@
     "ficha": "img/fichas/MEDICUBE104.png",
     "video": "img/videos/MEDICUBE104.mp4",
     "mas_vendido": false,
-    "preventa": true
+    "preventa": false
   },
   {
     "id": "MEDICUBE100",
@@ -9166,7 +9319,7 @@
     "categoria": "Hidratación",
     "descripcion": "Crema para cuello con aplicador gua sha integrado, pensada para mandíbula, cuello, clavícula y escote. Ayuda a mejorar la apariencia de líneas finas y líneas horizontales del cuello y a que la piel luzca más firme; textura ligera y no pegajosa para masajear hacia arriba unos cinco minutos al día. Ingredientes claves: Volufiline 5%, PDRN, colágeno, niacinamida, ácido hialurónico y retinol.",
     "imagen": "img/skink/MEDICUBE100.webp",
-    "agotado": true,
+    "agotado": false,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad"
@@ -9219,7 +9372,7 @@
     "categoria": "Accesorios",
     "descripcion": "Dispositivo facial 7 en 1 con doble cabezal y el doble de potencia, para el cuidado de poros, firmeza y mejor absorción del skincare. Incluye los modos Booster, Air Shot, MC, Derma Shot, AI (con la app AGE-R), Dual y Mask, con seis niveles de intensidad y sensor que solo emite luz LED al contacto con la piel. Se usa después de aplicar el skincare, en sesiones de 5 a 10 minutos.",
     "imagen": "img/skink/MEDICUBE112.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": true,
     "tipos_piel": [],
     "ficha": "img/fichas/MEDICUBE112.png",
@@ -9235,7 +9388,7 @@
     "categoria": "Mascarillas",
     "descripcion": "Mascarilla en tela vegana para piel seca y sensible, empapada en una esencia tipo crema que nutre e hidrata intensamente y se absorbe sin dejar sensación pegajosa, dejando la piel suave y jugosa. Se deja de 10 a 15 minutos. Ingredientes claves: niacinamida, centella asiática, madecasósido, hialuronato, pantenol y ceramida NP.",
     "imagen": "img/skink/DR-ALTHEA29.webp",
-    "agotado": true,
+    "agotado": false,
     "nuevo": true,
     "tipos_piel": [
       "Piel Sensible y Calmante",
@@ -9289,7 +9442,7 @@
     "categoria": "Protección Solar",
     "descripcion": "Protector solar SPF 50 de amplio espectro (UVA/UVB) con textura ligera e hidratante que se difumina sin dejar rastro blanco y se puede usar bajo el maquillaje sin hacer bolitas. Además de proteger, hidrata y fortalece la barrera, ideal para piel con pérdida de firmeza, resequedad o tono apagado. Ingredientes claves: colágeno, péptidos, centella asiática, niacinamida, ceramida NP y ácido hialurónico.",
     "imagen": "img/skink/MEDICUBE115.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": true,
     "tipos_piel": [
       "Protección Solar",
@@ -9307,7 +9460,7 @@
     "categoria": "Sérum",
     "descripcion": "Loción bifásica de tratamiento localizado para la noche: con un copito se toma el polvo rosado del fondo (sin agitar) y se aplica sobre el granito. Ayuda a absorber el exceso de grasa y a calmar las imperfecciones que están saliendo. Se enjuaga en la mañana. No comedogénica. Ingredientes claves: Calamina, centella asiática, ácido salicílico, aceite de árbol de té, óxido de zinc.",
     "imagen": "img/skink/MEDICUBE87.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": true,
     "tipos_piel": [
       "Acné"
@@ -9323,7 +9476,7 @@
     "marca": "CENTELLIAN24",
     "categoria": "Hidratación",
     "descripcion": "Crema antiedad ligera y no pegajosa con 12 tipos de centella asiática que calma la piel sensible y ayuda a reducir arrugas y líneas finas, mejorando la elasticidad, la firmeza y la hidratación. Contiene retinol: usar de noche, empezando 2 a 3 veces por semana. Ingredientes claves: centella asiática, ácido madecásico, madecasósido, niacinamida, pantenol, retinol y ceramida NP.",
-    "imagen": "img/skink/CENTELLIAN24-11.webp",
+    "imagen": "img/skink/CENTELLIAN24-11.jpg",
     "agotado": false,
     "nuevo": true,
     "tipos_piel": [
@@ -9381,7 +9534,7 @@
     "categoria": "Exfoliante",
     "descripcion": "Spray exfoliante corporal que retira células muertas y suaviza la piel áspera para un aspecto más uniforme. Se rocía sobre la piel seca, se masajea suavemente y se enjuaga; usar de noche, empezando 1 a 2 veces por semana, y protector solar al día siguiente. Ingredientes claves: AHA, PHA, ácido kójico, cúrcuma, retinol, niacinamida.",
     "imagen": "img/skink/DR-MELAXIN01.jpg",
-    "agotado": false,
+    "agotado": true,
     "nuevo": true,
     "tipos_piel": [
       "Manchas e Hiperpigmentación",
@@ -9389,7 +9542,7 @@
     ],
     "ficha": "img/fichas/DR-MELAXIN01.png",
     "video": "img/videos/Dr-Melaxin01.mp4",
-    "mas_vendido": true,
+    "mas_vendido": false,
     "preventa": false
   },
   {
@@ -9400,7 +9553,7 @@
     "categoria": "Accesorios",
     "descripcion": "Dispositivo facial con electroporación, microcorriente, EMS, vibración sónica y luz LED. Su modo booster tiene tres colores: rojo para iluminar y unificar el tono, azul para calmar la piel sensible o seca y morado para potenciar la absorción y la luminosidad, cada uno con cinco niveles de intensidad. Se usa sobre un sérum, ampolla o gel.",
     "imagen": "img/skink/MEDICUBE111.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": true,
     "tipos_piel": [],
     "ficha": "img/fichas/MEDICUBE111.png",
@@ -9441,7 +9594,7 @@
     ],
     "ficha": "img/fichas/MEDICUBE105.png",
     "video": "img/videos/Medicube105.mp4",
-    "mas_vendido": true,
+    "mas_vendido": false,
     "preventa": false
   },
   {
@@ -9468,7 +9621,7 @@
     "referencia": "MEDICUBE133",
     "nombre": "[Renew] Hypochlorous Acid Daily Facial Spray 125ml",
     "marca": "MEDICUBE",
-    "categoria": "Sérum",
+    "categoria": "Bruma",
     "descripcion": "",
     "imagen": "img/skink/MEDICUBE133.jpg",
     "agotado": false,
@@ -9480,7 +9633,7 @@
     ],
     "ficha": "img/fichas/MEDICUBE133.png",
     "mas_vendido": false,
-    "preventa": true
+    "preventa": false
   },
   {
     "id": "NIDA-05",
@@ -9490,7 +9643,7 @@
     "categoria": "Sérum",
     "descripcion": "",
     "imagen": "img/skink/NIDA-05.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": true,
     "tipos_piel": [
       "Hidratación Profunda",
@@ -9498,7 +9651,7 @@
     ],
     "ficha": "img/fichas/NIDA-05.png",
     "mas_vendido": false,
-    "preventa": true
+    "preventa": false
   },
   {
     "id": "DR-ALTHEA23",
@@ -9518,7 +9671,7 @@
     ],
     "ficha": "img/fichas/DR-ALTHEA23.png",
     "mas_vendido": false,
-    "preventa": true
+    "preventa": false
   },
   {
     "id": "CENTELLIAN24-13",
@@ -9528,7 +9681,7 @@
     "categoria": "Sets y Kits",
     "descripcion": "",
     "imagen": "img/skink/CENTELLIAN24-13.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": true,
     "tipos_piel": [
       "Anti-edad",
@@ -9536,7 +9689,7 @@
     ],
     "ficha": "img/fichas/CENTELLIAN24-13.png",
     "mas_vendido": false,
-    "preventa": true
+    "preventa": false
   },
   {
     "id": "ANUA46",
@@ -9546,7 +9699,7 @@
     "categoria": "Hidratación",
     "descripcion": "",
     "imagen": "img/skink/ANUA46.jpg",
-    "agotado": false,
+    "agotado": true,
     "nuevo": true,
     "tipos_piel": [
       "Hidratación Profunda",
@@ -9554,7 +9707,7 @@
     ],
     "ficha": "img/fichas/ANUA46.png",
     "mas_vendido": false,
-    "preventa": true
+    "preventa": false
   },
   {
     "id": "ANUA45",
@@ -9564,7 +9717,7 @@
     "categoria": "Hidratación",
     "descripcion": "",
     "imagen": "img/skink/ANUA45.jpg",
-    "agotado": false,
+    "agotado": true,
     "nuevo": true,
     "tipos_piel": [
       "Hidratación Profunda",
@@ -9572,7 +9725,7 @@
     ],
     "ficha": "img/fichas/ANUA45.png",
     "mas_vendido": false,
-    "preventa": true
+    "preventa": false
   },
   {
     "id": "ANUA44",
@@ -9582,7 +9735,7 @@
     "categoria": "Hidratación",
     "descripcion": "",
     "imagen": "img/skink/ANUA44.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": true,
     "tipos_piel": [
       "Hidratación Profunda",
@@ -9590,7 +9743,7 @@
     ],
     "ficha": "img/fichas/ANUA44.png",
     "mas_vendido": false,
-    "preventa": true
+    "preventa": false
   },
   {
     "id": "MEDICUBE130",
@@ -9600,7 +9753,7 @@
     "categoria": "Tónico",
     "descripcion": "",
     "imagen": "img/skink/MEDICUBE130.jpg",
-    "agotado": false,
+    "agotado": true,
     "nuevo": true,
     "tipos_piel": [
       "Piel Grasa y Poros",
@@ -9608,7 +9761,7 @@
     ],
     "ficha": "img/fichas/MEDICUBE130.png",
     "mas_vendido": false,
-    "preventa": true
+    "preventa": false
   },
   {
     "id": "MEDICUBE117",
@@ -9618,7 +9771,7 @@
     "categoria": "Tónico",
     "descripcion": "",
     "imagen": "img/skink/MEDICUBE117.jpg",
-    "agotado": false,
+    "agotado": true,
     "nuevo": true,
     "tipos_piel": [
       "Piel Grasa y Poros",
@@ -9626,7 +9779,7 @@
     ],
     "ficha": "img/fichas/MEDICUBE117.png",
     "mas_vendido": false,
-    "preventa": true
+    "preventa": false
   },
   {
     "id": "DR-ALTHEA33",
@@ -9636,7 +9789,7 @@
     "categoria": "Tónico",
     "descripcion": "",
     "imagen": "img/skink/DR-ALTHEA33.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": true,
     "tipos_piel": [
       "Acné",
@@ -9644,7 +9797,7 @@
     ],
     "ficha": "img/fichas/DR-ALTHEA33.png",
     "mas_vendido": false,
-    "preventa": true
+    "preventa": false
   },
   {
     "id": "DR-ALTHEA31",
@@ -9662,7 +9815,7 @@
     ],
     "ficha": "img/fichas/DR-ALTHEA31.png",
     "mas_vendido": false,
-    "preventa": true
+    "preventa": false
   },
   {
     "id": "DR-ALTHEA32",
@@ -9680,7 +9833,7 @@
     ],
     "ficha": "img/fichas/DR-ALTHEA32.png",
     "mas_vendido": false,
-    "preventa": true
+    "preventa": false
   },
   {
     "id": "MEDICUBE129",
@@ -9690,7 +9843,7 @@
     "categoria": "Exfoliante",
     "descripcion": "",
     "imagen": "img/skink/MEDICUBE129.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": true,
     "tipos_piel": [
       "Acné",
@@ -9698,7 +9851,7 @@
     ],
     "ficha": "img/fichas/MEDICUBE129.png",
     "mas_vendido": false,
-    "preventa": true
+    "preventa": false
   },
   {
     "id": "ANUA47",
@@ -9708,14 +9861,32 @@
     "categoria": "Parches",
     "descripcion": "",
     "imagen": "img/skink/ANUA47.png",
-    "agotado": false,
+    "agotado": true,
     "nuevo": true,
     "tipos_piel": [
       "Acné"
     ],
     "ficha": "img/fichas/ANUA47.png",
     "mas_vendido": false,
-    "preventa": true
+    "preventa": false
+  },
+  {
+    "id": "ANUA33",
+    "referencia": "ANUA33",
+    "nombre": "Collagen Retinol Refining Gua Sha Cream",
+    "marca": "ANUA",
+    "categoria": "Hidratación",
+    "descripcion": "",
+    "imagen": "img/skink/ANUA33.webp",
+    "agotado": false,
+    "nuevo": true,
+    "tipos_piel": [
+      "Anti-edad",
+      "Hidratación Profunda"
+    ],
+    "ficha": "img/fichas/ANUA33.png",
+    "mas_vendido": true,
+    "preventa": false
   },
   {
     "id": "DR-ALTHEA34",
@@ -9725,14 +9896,14 @@
     "categoria": "Labial",
     "descripcion": "",
     "imagen": "img/skink/DR-ALTHEA34.jpg",
-    "agotado": false,
+    "agotado": true,
     "nuevo": true,
     "tipos_piel": [
       "Hidratación Profunda"
     ],
     "ficha": "img/fichas/DR-ALTHEA34.png",
     "mas_vendido": false,
-    "preventa": true
+    "preventa": false
   },
   {
     "id": "Dr Reju-01",
@@ -9742,7 +9913,7 @@
     "categoria": "Labial",
     "descripcion": "",
     "imagen": "img/skink/Dr Reju-01.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": true,
     "tipos_piel": [
       "Hidratación Profunda",
@@ -9750,7 +9921,7 @@
     ],
     "ficha": "img/fichas/Dr Reju-01.png",
     "mas_vendido": false,
-    "preventa": true
+    "preventa": false
   },
   {
     "id": "MEDICUBE134",
@@ -9760,14 +9931,14 @@
     "categoria": "Labial",
     "descripcion": "",
     "imagen": "img/skink/MEDICUBE134.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": true,
     "tipos_piel": [
       "Hidratación Profunda"
     ],
     "ficha": "img/fichas/MEDICUBE134.png",
     "mas_vendido": false,
-    "preventa": true
+    "preventa": false
   },
   {
     "id": "TOCOBO69",
@@ -9784,7 +9955,42 @@
     ],
     "ficha": "img/fichas/TOCOBO69.png",
     "mas_vendido": false,
-    "preventa": true
+    "preventa": false
+  },
+  {
+    "id": "TOCOBO71",
+    "referencia": "TOCOBO71",
+    "nombre": "(Pouch Sample) Cica Calming Aqua Toner 2ml",
+    "marca": "TOCOBO",
+    "categoria": "Tónico",
+    "descripcion": "",
+    "imagen": "img/skink/TOCOBO71.webp",
+    "agotado": false,
+    "nuevo": true,
+    "tipos_piel": [
+      "Hidratación Profunda",
+      "Piel Sensible y Calmante"
+    ],
+    "ficha": "img/fichas/TOCOBO71.png",
+    "mas_vendido": false,
+    "preventa": false
+  },
+  {
+    "id": "TOCOBO70",
+    "referencia": "TOCOBO70",
+    "nombre": "(Pouch Sample) Cica Calming Serum 1.5ml",
+    "marca": "TOCOBO",
+    "categoria": "Sérum",
+    "descripcion": "",
+    "imagen": "img/skink/TOCOBO70.webp",
+    "agotado": false,
+    "nuevo": true,
+    "tipos_piel": [
+      "Piel Sensible y Calmante"
+    ],
+    "ficha": "img/fichas/TOCOBO70.png",
+    "mas_vendido": false,
+    "preventa": false
   },
   {
     "id": "MEDICUBE101",
@@ -9801,7 +10007,7 @@
     ],
     "ficha": "img/fichas/MEDICUBE101.png",
     "mas_vendido": false,
-    "preventa": true
+    "preventa": false
   },
   {
     "id": "MEDICUBE120",
@@ -9811,14 +10017,14 @@
     "categoria": "Capilar",
     "descripcion": "",
     "imagen": "img/skink/MEDICUBE120.png",
-    "agotado": false,
+    "agotado": true,
     "nuevo": true,
     "tipos_piel": [
       "Capilar"
     ],
     "ficha": "img/fichas/MEDICUBE120.png",
     "mas_vendido": false,
-    "preventa": true
+    "preventa": false
   },
   {
     "id": "MOEV-07",
@@ -9828,14 +10034,14 @@
     "categoria": "Capilar",
     "descripcion": "",
     "imagen": "img/skink/MOEV-07.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": true,
     "tipos_piel": [
       "Capilar"
     ],
     "ficha": "img/fichas/MOEV-07.png",
     "mas_vendido": false,
-    "preventa": true
+    "preventa": false
   },
   {
     "id": "BAREN-01",
@@ -9845,14 +10051,14 @@
     "categoria": "Accesorios",
     "descripcion": "",
     "imagen": "img/skink/BAREN-01.jpg",
-    "agotado": false,
+    "agotado": true,
     "nuevo": true,
     "tipos_piel": [
       "Universal"
     ],
     "ficha": "img/fichas/BAREN-01.png",
     "mas_vendido": false,
-    "preventa": true
+    "preventa": false
   },
   {
     "id": "BAREN-02",
@@ -9862,13 +10068,356 @@
     "categoria": "Accesorios",
     "descripcion": "",
     "imagen": "img/skink/BAREN-02.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": true,
     "tipos_piel": [
       "Universal"
     ],
     "ficha": "img/fichas/BAREN-02.png",
     "mas_vendido": false,
-    "preventa": true
+    "preventa": false
+  },
+  {
+    "id": "ANUA41",
+    "referencia": "ANUA41",
+    "nombre": "Niacinamide 5 TXA Brightening Pad 210ml (60 unidades)",
+    "marca": "ANUA",
+    "categoria": "Tónico",
+    "descripcion": "",
+    "imagen": "img/skink/ANUA41.jpg",
+    "agotado": true,
+    "nuevo": true,
+    "tipos_piel": [
+      "Manchas e Hiperpigmentación",
+      "Brillo y Luminosidad"
+    ],
+    "ficha": "img/fichas/ANUA41.png",
+    "mas_vendido": false,
+    "preventa": false
+  },
+  {
+    "id": "ANUA43",
+    "referencia": "ANUA43",
+    "nombre": "PDRN 100 Hyaluronic Acid Booster Toner 250ml",
+    "marca": "ANUA",
+    "categoria": "Tónico",
+    "descripcion": "",
+    "imagen": "img/skink/ANUA43.webp",
+    "agotado": true,
+    "nuevo": true,
+    "tipos_piel": [
+      "Hidratación Profunda",
+      "Anti-edad"
+    ],
+    "ficha": "img/fichas/ANUA43.png",
+    "mas_vendido": false,
+    "preventa": false
+  },
+  {
+    "id": "ANUA40",
+    "referencia": "ANUA40",
+    "nombre": "PDRN Hyaluronic Acid Hydrating Capsule Mist 30ml",
+    "marca": "ANUA",
+    "categoria": "Bruma",
+    "descripcion": "",
+    "imagen": "img/skink/ANUA40.png",
+    "agotado": false,
+    "nuevo": true,
+    "tipos_piel": [
+      "Hidratación Profunda"
+    ],
+    "ficha": "img/fichas/ANUA40.png",
+    "mas_vendido": false,
+    "preventa": false
+  },
+  {
+    "id": "BIODANCE8",
+    "referencia": "BIODANCE8",
+    "nombre": "Collagen Peptide Jelly Serum Mist 50ml",
+    "marca": "BIODANCE",
+    "categoria": "Bruma",
+    "descripcion": "",
+    "imagen": "img/skink/BIODANCE8.jpg",
+    "agotado": true,
+    "nuevo": true,
+    "tipos_piel": [
+      "Hidratación Profunda",
+      "Anti-edad"
+    ],
+    "ficha": "img/fichas/BIODANCE8.png",
+    "mas_vendido": false,
+    "preventa": false
+  },
+  {
+    "id": "BIODANCE7",
+    "referencia": "BIODANCE7",
+    "nombre": "Caviar PDRN Jelly Serum Mist 50ml",
+    "marca": "BIODANCE",
+    "categoria": "Bruma",
+    "descripcion": "",
+    "imagen": "img/skink/BIODANCE7.webp",
+    "agotado": true,
+    "nuevo": true,
+    "tipos_piel": [
+      "Hidratación Profunda",
+      "Anti-edad"
+    ],
+    "ficha": "img/fichas/BIODANCE7.png",
+    "mas_vendido": false,
+    "preventa": false
+  },
+  {
+    "id": "BIODANCE6",
+    "referencia": "BIODANCE6",
+    "nombre": "Collagen Peptide Eye Patches (30 unidades)",
+    "marca": "BIODANCE",
+    "categoria": "Parches",
+    "descripcion": "",
+    "imagen": "img/skink/BIODANCE6.webp",
+    "agotado": true,
+    "nuevo": true,
+    "tipos_piel": [
+      "Contorno de Ojos",
+      "Anti-edad"
+    ],
+    "ficha": "img/fichas/BIODANCE6.png",
+    "mas_vendido": false,
+    "preventa": false
+  },
+  {
+    "id": "BIODANCE9",
+    "referencia": "BIODANCE9",
+    "nombre": "Caviar PDRN Eye Patches (30 unidades)",
+    "marca": "BIODANCE",
+    "categoria": "Parches",
+    "descripcion": "",
+    "imagen": "img/skink/BIODANCE9.webp",
+    "agotado": true,
+    "nuevo": true,
+    "tipos_piel": [
+      "Contorno de Ojos",
+      "Anti-edad"
+    ],
+    "ficha": "img/fichas/BIODANCE9.png",
+    "mas_vendido": false,
+    "preventa": false
+  },
+  {
+    "id": "VT-COS24",
+    "referencia": "VT-COS24",
+    "nombre": "PDRN Essence Stick Balm",
+    "marca": "VT COSMETICS",
+    "categoria": "Hidratación",
+    "descripcion": "",
+    "imagen": "img/skink/VT-COS24.jpg",
+    "agotado": true,
+    "nuevo": true,
+    "tipos_piel": [
+      "Anti-edad",
+      "Hidratación Profunda"
+    ],
+    "ficha": "img/fichas/VT-COS24.png",
+    "mas_vendido": false,
+    "preventa": false
+  },
+  {
+    "id": "DR-MELAXIN09",
+    "referencia": "DR-MELAXIN09",
+    "nombre": "Cemenrete Cyano Pink Spicule Serum 30ml",
+    "marca": "DR. MELAXIN",
+    "categoria": "Sérum",
+    "descripcion": "",
+    "imagen": "img/skink/DR-MELAXIN09.webp",
+    "agotado": true,
+    "nuevo": true,
+    "tipos_piel": [
+      "Anti-edad",
+      "Brillo y Luminosidad"
+    ],
+    "ficha": "img/fichas/DR-MELAXIN09.png",
+    "mas_vendido": false,
+    "preventa": false
+  },
+  {
+    "id": "DR-MELAXIN08",
+    "referencia": "DR-MELAXIN08",
+    "nombre": "Cemenrete Calcium Volume Eye Patch 60 unidades",
+    "marca": "DR. MELAXIN",
+    "categoria": "Parches",
+    "descripcion": "",
+    "imagen": "img/skink/DR-MELAXIN08.webp",
+    "agotado": false,
+    "nuevo": true,
+    "tipos_piel": [
+      "Contorno de Ojos",
+      "Anti-edad"
+    ],
+    "ficha": "img/fichas/DR-MELAXIN08.png",
+    "mas_vendido": false,
+    "preventa": false
+  },
+  {
+    "id": "MEDICUBE135",
+    "referencia": "MEDICUBE135",
+    "nombre": "Kojic Acid Turmeric Retinal Eye Patch 60 unidades",
+    "marca": "MEDICUBE",
+    "categoria": "Parches",
+    "descripcion": "",
+    "imagen": "img/skink/MEDICUBE135.webp",
+    "agotado": true,
+    "nuevo": true,
+    "tipos_piel": [
+      "Contorno de Ojos",
+      "Manchas e Hiperpigmentación",
+      "Anti-edad"
+    ],
+    "ficha": "img/fichas/MEDICUBE135.png",
+    "mas_vendido": false,
+    "preventa": false
+  },
+  {
+    "id": "MEDICUBE131",
+    "referencia": "MEDICUBE131",
+    "nombre": "Kojic Brightening Essentials Kit",
+    "marca": "MEDICUBE",
+    "categoria": "Sets y Kits",
+    "descripcion": "",
+    "imagen": "img/skink/MEDICUBE131.jpg",
+    "agotado": false,
+    "nuevo": true,
+    "tipos_piel": [
+      "Manchas e Hiperpigmentación",
+      "Brillo y Luminosidad"
+    ],
+    "ficha": "img/fichas/MEDICUBE131.png",
+    "mas_vendido": false,
+    "preventa": false
+  },
+  {
+    "id": "MEDICUBE125",
+    "referencia": "MEDICUBE125",
+    "nombre": "Vita A Retinal Volume Booster 15ml",
+    "marca": "MEDICUBE",
+    "categoria": "Sérum",
+    "descripcion": "",
+    "imagen": "img/skink/MEDICUBE125.png",
+    "agotado": true,
+    "nuevo": true,
+    "tipos_piel": [
+      "Anti-edad"
+    ],
+    "ficha": "img/fichas/MEDICUBE125.png",
+    "mas_vendido": false,
+    "preventa": false
+  },
+  {
+    "id": "MEDICUBE122",
+    "referencia": "MEDICUBE122",
+    "nombre": "PDRN Pink Peptide Serum Mask",
+    "marca": "MEDICUBE",
+    "categoria": "Mascarillas",
+    "descripcion": "",
+    "imagen": "img/skink/MEDICUBE122.webp",
+    "agotado": false,
+    "nuevo": true,
+    "tipos_piel": [
+      "Anti-edad",
+      "Hidratación Profunda"
+    ],
+    "ficha": "img/fichas/MEDICUBE122.png",
+    "mas_vendido": false,
+    "preventa": false
+  },
+  {
+    "id": "MEDICUBE128",
+    "referencia": "MEDICUBE128",
+    "nombre": "Hypochlorous Acid Peel Mask",
+    "marca": "MEDICUBE",
+    "categoria": "Mascarillas",
+    "descripcion": "",
+    "imagen": "img/skink/MEDICUBE128.webp",
+    "agotado": false,
+    "nuevo": true,
+    "tipos_piel": [
+      "Piel Sensible y Calmante",
+      "Piel Grasa y Poros"
+    ],
+    "ficha": "img/fichas/MEDICUBE128.png",
+    "mas_vendido": false,
+    "preventa": false
+  },
+  {
+    "id": "MEDICUBE123",
+    "referencia": "MEDICUBE123",
+    "nombre": "PDRN Pink Collagen Jelly Eye Mask (28 sobres)",
+    "marca": "MEDICUBE",
+    "categoria": "Parches",
+    "descripcion": "",
+    "imagen": "img/skink/MEDICUBE123.webp",
+    "agotado": false,
+    "nuevo": true,
+    "tipos_piel": [
+      "Anti-edad",
+      "Contorno de Ojos",
+      "Hidratación Profunda"
+    ],
+    "ficha": "img/fichas/MEDICUBE123.png",
+    "mas_vendido": false,
+    "preventa": false
+  },
+  {
+    "id": "MEDICUBE124",
+    "referencia": "MEDICUBE124",
+    "nombre": "PDRN Pink Collagen Jelly Eye Mask (50 sobres)",
+    "marca": "MEDICUBE",
+    "categoria": "Parches",
+    "descripcion": "",
+    "imagen": "img/skink/MEDICUBE124.jpg",
+    "agotado": false,
+    "nuevo": true,
+    "tipos_piel": [
+      "Anti-edad",
+      "Contorno de Ojos",
+      "Hidratación Profunda"
+    ],
+    "ficha": "img/fichas/MEDICUBE124.png",
+    "mas_vendido": false,
+    "preventa": false
+  },
+  {
+    "id": "Deark-01",
+    "referencia": "Deark-01",
+    "nombre": "(Mini) Daily Defense Supple Blemish Cream Ivory Beige SPF40 PA+++ 10g",
+    "marca": "DEARK",
+    "categoria": "Protección Solar",
+    "descripcion": "",
+    "imagen": "img/skink/Deark-01.webp",
+    "agotado": false,
+    "nuevo": true,
+    "tipos_piel": [
+      "Protección Solar",
+      "Universal"
+    ],
+    "ficha": "img/fichas/Deark-01.png",
+    "mas_vendido": false,
+    "preventa": false
+  },
+  {
+    "id": "NUMBUZIN-04",
+    "referencia": "NUMBUZIN-04",
+    "nombre": "No.1 Pantothenic B5 Hyaluronic Active Clear Mask (1 unidad)",
+    "marca": "NUMBUZIN",
+    "categoria": "Mascarillas",
+    "descripcion": "",
+    "imagen": "img/skink/NUMBUZIN-04.webp",
+    "agotado": false,
+    "nuevo": true,
+    "tipos_piel": [
+      "Hidratación Profunda",
+      "Piel Sensible y Calmante"
+    ],
+    "ficha": "img/fichas/NUMBUZIN-04.png",
+    "mas_vendido": false,
+    "preventa": false
   }
 ]
