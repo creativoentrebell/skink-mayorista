@@ -1528,7 +1528,7 @@
     "marca": "MIXSOON",
     "categoria": "Sérum",
     "descripcion": "",
-    "imagen": "img/skink/MIXSOON54.jpg",
+    "imagen": "",
     "agotado": false,
     "nuevo": true,
     "tipos_piel": [
@@ -1562,7 +1562,7 @@
     "marca": "MIXSOON",
     "categoria": "Maquillaje",
     "descripcion": "",
-    "imagen": "img/skink/MIXSOON55.webp",
+    "imagen": "",
     "agotado": false,
     "nuevo": true,
     "tipos_piel": [
@@ -1580,7 +1580,7 @@
     "marca": "MIXSOON",
     "categoria": "Maquillaje",
     "descripcion": "",
-    "imagen": "img/skink/MIXSOON56.webp",
+    "imagen": "",
     "agotado": false,
     "nuevo": true,
     "tipos_piel": [
@@ -1598,7 +1598,7 @@
     "marca": "MIXSOON",
     "categoria": "Maquillaje",
     "descripcion": "",
-    "imagen": "img/skink/MIXSOON57.webp",
+    "imagen": "",
     "agotado": false,
     "nuevo": true,
     "tipos_piel": [
@@ -1616,7 +1616,7 @@
     "marca": "MIXSOON",
     "categoria": "Maquillaje",
     "descripcion": "",
-    "imagen": "img/skink/MIXSOON58.webp",
+    "imagen": "",
     "agotado": false,
     "nuevo": true,
     "tipos_piel": [
@@ -6089,7 +6089,7 @@
     "marca": "SKIN 1004",
     "categoria": "Sérum",
     "descripcion": "",
-    "imagen": "img/skink/SKIN1004-102.webp",
+    "imagen": "",
     "agotado": false,
     "nuevo": true,
     "tipos_piel": [
@@ -6127,7 +6127,7 @@
     "marca": "SKIN 1004",
     "categoria": "Segunda Limpieza",
     "descripcion": "",
-    "imagen": "img/skink/SKIN1004-93.webp",
+    "imagen": "",
     "agotado": false,
     "nuevo": true,
     "tipos_piel": [
@@ -6145,7 +6145,7 @@
     "marca": "SKIN 1004",
     "categoria": "Tónico",
     "descripcion": "",
-    "imagen": "img/skink/SKIN1004-103.webp",
+    "imagen": "",
     "agotado": false,
     "nuevo": true,
     "tipos_piel": [
@@ -9964,7 +9964,7 @@
     "marca": "TOCOBO",
     "categoria": "Tónico",
     "descripcion": "",
-    "imagen": "img/skink/TOCOBO71.webp",
+    "imagen": "",
     "agotado": false,
     "nuevo": true,
     "tipos_piel": [
@@ -9982,7 +9982,7 @@
     "marca": "TOCOBO",
     "categoria": "Sérum",
     "descripcion": "",
-    "imagen": "img/skink/TOCOBO70.webp",
+    "imagen": "",
     "agotado": false,
     "nuevo": true,
     "tipos_piel": [
